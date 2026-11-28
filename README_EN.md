@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 <strong>50</strong> companies · <strong>3320</strong> remote jobs · Updated every 30 min
+  📊 <strong>50</strong> companies · <strong>3321</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（7 featured jobs）
+## 🆕 Latest Updates（12 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| AI Infrastructure Operations, Demand Planning | On-site | [View →](https://www.remotejobscan.com/job/12804/ai-infrastructure-operations-demand-planning/) |
+| Infrastructure Capacity Planner, Demand Planning | On-site | [View →](https://www.remotejobscan.com/job/12805/infrastructure-capacity-planner-demand-planning/) |
+| Principal Engineer Capacity/Compute | On-site | [View →](https://www.remotejobscan.com/job/20130/principal-engineer-capacitycompute/) |
 | Back End Developer (Java) | On-site | [View →](https://www.remotejobscan.com/job/20361/back-end-developer-java/) |
 | B2B Marketing - France | Remote | [View →](https://www.remotejobscan.com/job/20360/b2b-marketing-france/) |
 | Product Manager II, Growth - Notifications | Remote | [View →](https://www.remotejobscan.com/job/16318/product-manager-ii-growth-notifications/) |
@@ -94,6 +97,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-28 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-28 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

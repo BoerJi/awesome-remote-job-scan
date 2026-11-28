@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>50</strong> 家公司 · <strong>3320</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>50</strong> 家公司 · <strong>3321</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（7 个精选职位）
+## 🆕 今日更新（12 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| AI基础设施运营、需求规划 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/12804/ai-infrastructure-operations-demand-planning/) |
+| 基础设施容量规划师，需求规划 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/12805/infrastructure-capacity-planner-demand-planning/) |
+| 计算能力首席工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20130/principal-engineer-capacitycompute/) |
 | 后端开发工程师（Java） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20361/back-end-developer-java/) |
 | B2B营销 - 法国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20360/b2b-marketing-france/) |
 | 增长产品经理II - 通知 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/16318/product-manager-ii-growth-notifications/) |
@@ -94,6 +97,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-28 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-28 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
