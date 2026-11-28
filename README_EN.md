@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（8 featured jobs）
+## 🆕 Latest Updates（7 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -30,7 +30,6 @@
 | Program Manager, Recruiting Events | Hybrid | [View →](https://www.remotejobscan.com/job/20358/program-manager-recruiting-events/) |
 | Developer Advocate | Remote | [View →](https://www.remotejobscan.com/job/20357/developer-advocate/) |
 | Engineering Manager - Frontend - Consumer | Remote | [View →](https://www.remotejobscan.com/job/20356/engineering-manager-frontend-consumer/) |
-| Assistant VIP Relationship Manager | Remote | [View →](https://www.remotejobscan.com/job/20324/assistant-vip-relationship-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -95,6 +94,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-28 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-28 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（8 个精选职位）
+## 🆕 今日更新（7 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -30,7 +30,6 @@
 | 招聘活动项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20358/program-manager-recruiting-events/) |
 | 开发者布道师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20357/developer-advocate/) |
 | 前端工程经理 - 消费者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20356/engineering-manager-frontend-consumer/) |
-| 高级VIP关系经理助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20324/assistant-vip-relationship-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -95,6 +94,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-28 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-28 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
