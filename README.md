@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（9 个精选职位）
+## 🆕 今日更新（8 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -29,7 +29,6 @@
 | 后端开发工程师（Java） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20361/back-end-developer-java/) |
 | B2B营销 - 法国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20360/b2b-marketing-france/) |
 | 增长产品经理II - 通知 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/16318/product-manager-ii-growth-notifications/) |
-| 模型交付工程程序经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20359/engineering-program-manager-model-delivery/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -94,6 +93,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-28 20:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-28 20:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

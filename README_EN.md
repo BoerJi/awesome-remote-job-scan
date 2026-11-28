@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（9 featured jobs）
+## 🆕 Latest Updates（8 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -29,7 +29,6 @@
 | Back End Developer (Java) | On-site | [View →](https://www.remotejobscan.com/job/20361/back-end-developer-java/) |
 | B2B Marketing - France | Remote | [View →](https://www.remotejobscan.com/job/20360/b2b-marketing-france/) |
 | Product Manager II, Growth - Notifications | Remote | [View →](https://www.remotejobscan.com/job/16318/product-manager-ii-growth-notifications/) |
-| Engineering Program Manager, Model Delivery | Remote | [View →](https://www.remotejobscan.com/job/20359/engineering-program-manager-model-delivery/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -94,6 +93,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-28 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-28 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
