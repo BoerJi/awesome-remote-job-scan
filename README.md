@@ -19,14 +19,9 @@
 
 ---
 
-## 🆕 今日更新（5 个精选职位）
+## 🆕 今日更新（0 个精选职位）
 
-| 职位 | 地点 | 详情 |
-|---|---|---|
-| AI基础设施运营、需求规划 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/12804/ai-infrastructure-operations-demand-planning/) |
-| 基础设施容量规划师，需求规划 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/12805/infrastructure-capacity-planner-demand-planning/) |
-| 计算能力首席工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20130/principal-engineer-capacitycompute/) |
-[📋 查看全部职位 →](https://www.remotejobscan.com)
+> 过去 24 小时暂无新增职位。[查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
@@ -90,6 +85,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-29 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-29 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

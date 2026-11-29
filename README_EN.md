@@ -19,14 +19,9 @@
 
 ---
 
-## 🆕 Latest Updates（5 featured jobs）
+## 🆕 Latest Updates（0 featured jobs）
 
-| Position | Location | Details |
-|---|---|---|
-| AI Infrastructure Operations, Demand Planning | On-site | [View →](https://www.remotejobscan.com/job/12804/ai-infrastructure-operations-demand-planning/) |
-| Infrastructure Capacity Planner, Demand Planning | On-site | [View →](https://www.remotejobscan.com/job/12805/infrastructure-capacity-planner-demand-planning/) |
-| Principal Engineer Capacity/Compute | On-site | [View →](https://www.remotejobscan.com/job/20130/principal-engineer-capacitycompute/) |
-[📋 Browse all jobs →](https://www.remotejobscan.com)
+> No new jobs in the past 24 hours. [Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
@@ -90,6 +85,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-29 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-29 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
