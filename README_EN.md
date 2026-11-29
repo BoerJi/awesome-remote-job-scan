@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>50</strong> companies · <strong>3320</strong> remote jobs · Updated every 30 min
+  📊 <strong>50</strong> companies · <strong>3321</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（2 featured jobs）
+## 🆕 Latest Updates（3 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Area Lead, Data Center Security Operations (NORAM - North East) | On-site | [View →](https://www.remotejobscan.com/job/20298/area-lead-data-center-security-operations-noram-north-east/) |
 | Government Affairs Lead – Germany (Berlin-Based) | Hybrid | [View →](https://www.remotejobscan.com/job/20364/government-affairs-lead-germany-berlin-based/) |
 | Creative Director, Digital Platforms | Hybrid | [View →](https://www.remotejobscan.com/job/20363/creative-director-digital-platforms/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
@@ -89,6 +90,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-29 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-29 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
