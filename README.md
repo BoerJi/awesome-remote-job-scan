@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（8 个精选职位）
+## 🆕 今日更新（7 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -28,7 +28,6 @@
 | 计算能力首席工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20130/principal-engineer-capacitycompute/) |
 | 后端开发工程师（Java） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20361/back-end-developer-java/) |
 | B2B营销 - 法国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20360/b2b-marketing-france/) |
-| 增长产品经理II - 通知 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/16318/product-manager-ii-growth-notifications/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -93,6 +92,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-29 09:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-29 09:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
