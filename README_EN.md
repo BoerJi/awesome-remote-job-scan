@@ -19,10 +19,11 @@
 
 ---
 
-## 🆕 Latest Updates（3 featured jobs）
+## 🆕 Latest Updates（4 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Forward Deployed Engineer | On-site | [View →](https://www.remotejobscan.com/job/13529/forward-deployed-engineer/) |
 | Area Lead, Data Center Security Operations (NORAM - North East) | On-site | [View →](https://www.remotejobscan.com/job/20298/area-lead-data-center-security-operations-noram-north-east/) |
 | Government Affairs Lead – Germany (Berlin-Based) | Hybrid | [View →](https://www.remotejobscan.com/job/20364/government-affairs-lead-germany-berlin-based/) |
 | Creative Director, Digital Platforms | Hybrid | [View →](https://www.remotejobscan.com/job/20363/creative-director-digital-platforms/) |
@@ -90,6 +91,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-30 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-30 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

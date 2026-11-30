@@ -19,10 +19,11 @@
 
 ---
 
-## 🆕 今日更新（3 个精选职位）
+## 🆕 今日更新（4 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 前沿部署工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/13529/forward-deployed-engineer/) |
 | 区域数据中心安全运营负责人（北美东北部） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20298/area-lead-data-center-security-operations-noram-north-east/) |
 | 德国政府事务负责人（柏林办公室） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20364/government-affairs-lead-germany-berlin-based/) |
 | 数字平台创意总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20363/creative-director-digital-platforms/) |
@@ -90,6 +91,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-30 00:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-11-30 00:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
