@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>61</strong> companies · <strong>3387</strong> remote jobs · Updated every 30 min
+  📊 <strong>61</strong> companies · <strong>3385</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -38,10 +38,10 @@
 | Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
 | Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
 | Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Senior/Staff Engineer, P2P Trading | On-site | [View →](https://www.remotejobscan.com/job/20989/seniorstaff-engineer-p2p-trading/) |
+| Member of Technical Staff (Software Engineer, Training Infrastructure) | On-site | [View →](https://www.remotejobscan.com/job/20988/member-of-technical-staff-software-engineer-training-infrastructure/) |
+| Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | On-site | [View →](https://www.remotejobscan.com/job/20987/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
+| Member of Technical Staff (Secure Intelligence Institute) | On-site | [View →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -117,6 +117,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-30 07:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-30 07:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
