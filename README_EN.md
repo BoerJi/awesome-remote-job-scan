@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>61</strong> companies · <strong>3341</strong> remote jobs · Updated every 30 min
+  📊 <strong>61</strong> companies · <strong>3363</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -39,9 +39,9 @@
 | Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
 | Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
 | Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| GTM Lead - Outbound & Prospecting | Remote | [View →](https://www.remotejobscan.com/job/20981/gtm-lead-outbound-prospecting/) |
-| Senior/Staff Software Engineer, Liquidity Platform | On-site | [View →](https://www.remotejobscan.com/job/20980/seniorstaff-software-engineer-liquidity-platform/) |
-| SRE Engineer SRE工程师（监控日志中间件） | Remote | [View →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -117,6 +117,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-30 04:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-11-30 05:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
