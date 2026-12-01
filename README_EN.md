@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>60</strong> companies · <strong>3236</strong> remote jobs · Updated every 30 min
+  📊 <strong>60</strong> companies · <strong>3253</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -41,7 +41,7 @@
 | Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
 | Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
 | Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
-| Compliance Engineer | Remote | [View →](https://www.remotejobscan.com/job/21051/compliance-engineer/) |
+| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-01 03:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-01 04:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
