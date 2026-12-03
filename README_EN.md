@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>60</strong> companies · <strong>3941</strong> remote jobs · Updated every 30 min
+  📊 <strong>60</strong> companies · <strong>3940</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -41,7 +41,7 @@
 | Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
 | Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
 | Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Applied AI Architect, Beneficial Deployment | On-site | [View →](https://www.remotejobscan.com/job/20244/applied-ai-architect-beneficial-deployment/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 04:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 04:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
