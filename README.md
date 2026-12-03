@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>59</strong> 家公司 · <strong>4028</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>58</strong> 家公司 · <strong>3955</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 创意原型师，商业营销 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21276/creative-prototyper-business-marketing/) |
+| 合规项目监督与战略合作总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21273/director-compliance-programs-oversight-strategic-partnerships/) |
+| 东价值工程主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21274/value-engineering-lead-east/) |
+| 公共部门合作伙伴关系项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21275/public-sector-partnerships-program-manager/) |
+| 高级人力资源业务合作伙伴 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19626/senior-hr-business-partner/) |
 | 反洗钱网络威胁情报分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21272/threat-intelligence-analyst-money-laundering-networks/) |
 | AI自动化专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21271/ai-automation-specialist/) |
 | 保险行业首席专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20182/industry-principal-insurance/) |
@@ -38,16 +43,11 @@
 | 保加利亚薪酬专家（产假覆盖2年） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21000/payroll-specialist-bulgaria-maternity-cover-2-years/) |
 | AFC分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21263/afc-analyst/) |
 | 财务与战略、亚太区交易策略 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21262/finance-strategy-deal-strategy-apac/) |
-| AFC专员（KYT和交易监控） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
-| 业务拓展经理，有益部署 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21258/account-executive-beneficial-deployments/) |
-| Front-end Architect 前端架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21257/front-end-architect/) |
-| VIP RM-MY | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19807/vip-rm-my/) |
-| 高级资深工程师，Xengine | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8875/senior-staff-engineer-xengine/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 已收录公司（59 家）
+## 🏢 已收录公司（58 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
@@ -83,7 +83,6 @@
 | <img src="images/layerzero.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="LayerZero"> | <a href="https://layerzero.network">LayerZero</a> | [查看职位 →](https://www.remotejobscan.com/?company=layerzero) |
 | <img src="images/lbank.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Lbank"> | <a href="https://www.lbank.com/">Lbank</a> | [查看职位 →](https://www.remotejobscan.com/?company=lbank) |
 | <img src="images/lista-dao.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Lista DAO"> | <a href="https://lista.org">Lista DAO</a> | [查看职位 →](https://www.remotejobscan.com/?company=lista-dao) |
-| <img src="images/n8n.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="n8n"> | <a href="https://n8n.io">n8n</a> | [查看职位 →](https://www.remotejobscan.com/?company=n8n) |
 | <img src="images/nodereal.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="NodeReal"> | <a href="https://nodereal.io">NodeReal</a> | [查看职位 →](https://www.remotejobscan.com/?company=nodereal) |
 | <img src="images/offchainlabs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OffchainLabs"> | <a href="https://www.offchainlabs.com/">OffchainLabs</a> | [查看职位 →](https://www.remotejobscan.com/?company=offchainlabs) |
 | <img src="images/okx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OKX"> | <a href="http://okx.com/">OKX</a> | [查看职位 →](https://www.remotejobscan.com/?company=okx) |
@@ -116,6 +115,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>59</strong> companies · <strong>4028</strong> remote jobs · Updated every 30 min
+  📊 <strong>58</strong> companies · <strong>3955</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Creative Prototyper, Business Marketing | Hybrid | [View →](https://www.remotejobscan.com/job/21276/creative-prototyper-business-marketing/) |
+| Director, Compliance Programs Oversight & Strategic Partnerships | Hybrid | [View →](https://www.remotejobscan.com/job/21273/director-compliance-programs-oversight-strategic-partnerships/) |
+| Value Engineering Lead, East | Hybrid | [View →](https://www.remotejobscan.com/job/21274/value-engineering-lead-east/) |
+| Public Sector Partnerships Program Manager | Hybrid | [View →](https://www.remotejobscan.com/job/21275/public-sector-partnerships-program-manager/) |
+| Senior HR Business Partner | Hybrid | [View →](https://www.remotejobscan.com/job/19626/senior-hr-business-partner/) |
 | Threat Intelligence Analyst, Money Laundering Networks | Remote | [View →](https://www.remotejobscan.com/job/21272/threat-intelligence-analyst-money-laundering-networks/) |
 | AI Automation Specialist | Remote | [View →](https://www.remotejobscan.com/job/21271/ai-automation-specialist/) |
 | Industry Principal, Insurance | On-site | [View →](https://www.remotejobscan.com/job/20182/industry-principal-insurance/) |
@@ -38,16 +43,11 @@
 | Payroll Specialist, Bulgaria (Maternity Cover 2 years) | On-site | [View →](https://www.remotejobscan.com/job/21000/payroll-specialist-bulgaria-maternity-cover-2-years/) |
 | AFC Analyst | Remote | [View →](https://www.remotejobscan.com/job/21263/afc-analyst/) |
 | Finance & Strategy, Deal Strategy - APAC | On-site | [View →](https://www.remotejobscan.com/job/21262/finance-strategy-deal-strategy-apac/) |
-| AFC Officer (KYT and Transaction Monitoring) | Remote | [View →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
-| Account Executive, Beneficial Deployments | On-site | [View →](https://www.remotejobscan.com/job/21258/account-executive-beneficial-deployments/) |
-| Front-end Architect 前端架构师 | Remote | [View →](https://www.remotejobscan.com/job/21257/front-end-architect/) |
-| VIP RM-MY | Remote | [View →](https://www.remotejobscan.com/job/19807/vip-rm-my/) |
-| Senior Staff Engineer, Xengine | On-site | [View →](https://www.remotejobscan.com/job/8875/senior-staff-engineer-xengine/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（59 companies）
+## 🏢 Companies Tracked（58 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -83,7 +83,6 @@
 | <img src="images/layerzero.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="LayerZero"> | <a href="https://layerzero.network">LayerZero</a> | [View jobs →](https://www.remotejobscan.com/?company=layerzero) |
 | <img src="images/lbank.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Lbank"> | <a href="https://www.lbank.com/">Lbank</a> | [View jobs →](https://www.remotejobscan.com/?company=lbank) |
 | <img src="images/lista-dao.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Lista DAO"> | <a href="https://lista.org">Lista DAO</a> | [View jobs →](https://www.remotejobscan.com/?company=lista-dao) |
-| <img src="images/n8n.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="n8n"> | <a href="https://n8n.io">n8n</a> | [View jobs →](https://www.remotejobscan.com/?company=n8n) |
 | <img src="images/nodereal.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="NodeReal"> | <a href="https://nodereal.io">NodeReal</a> | [View jobs →](https://www.remotejobscan.com/?company=nodereal) |
 | <img src="images/offchainlabs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OffchainLabs"> | <a href="https://www.offchainlabs.com/">OffchainLabs</a> | [View jobs →](https://www.remotejobscan.com/?company=offchainlabs) |
 | <img src="images/okx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OKX"> | <a href="http://okx.com/">OKX</a> | [View jobs →](https://www.remotejobscan.com/?company=okx) |
@@ -116,6 +115,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
