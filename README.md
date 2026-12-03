@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>59</strong> 家公司 · <strong>4030</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>59</strong> 家公司 · <strong>4025</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Perp DEX Product Manager Perp DEX产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
 | 全球社交媒体负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21265/global-social-media-lead/) |
 | Benelux/Nordics合作伙伴账户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21264/partner-account-manager-beneluxnordics/) |
 | 保加利亚薪酬专家（产假覆盖2年） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21000/payroll-specialist-bulgaria-maternity-cover-2-years/) |
@@ -42,7 +43,6 @@
 | 合作伙伴运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21251/partnerships-operations-associate/) |
 | 应用AI工程师，初创企业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21250/applied-ai-engineer-startups/) |
 | 应用AI架构师，有益部署 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20244/applied-ai-architect-beneficial-deployment/) |
-| 部署架构师，专业服务（旧金山） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21248/deployed-architect-professional-services-san-francisco/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
