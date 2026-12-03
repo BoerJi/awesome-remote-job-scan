@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>58</strong> companies · <strong>3955</strong> remote jobs · Updated every 30 min
+  📊 <strong>60</strong> companies · <strong>3985</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,31 +23,30 @@
 
 | Position | Location | Details |
 |---|---|---|
-| Creative Prototyper, Business Marketing | Hybrid | [View →](https://www.remotejobscan.com/job/21276/creative-prototyper-business-marketing/) |
-| Director, Compliance Programs Oversight & Strategic Partnerships | Hybrid | [View →](https://www.remotejobscan.com/job/21273/director-compliance-programs-oversight-strategic-partnerships/) |
-| Value Engineering Lead, East | Hybrid | [View →](https://www.remotejobscan.com/job/21274/value-engineering-lead-east/) |
-| Public Sector Partnerships Program Manager | Hybrid | [View →](https://www.remotejobscan.com/job/21275/public-sector-partnerships-program-manager/) |
-| Senior HR Business Partner | Hybrid | [View →](https://www.remotejobscan.com/job/19626/senior-hr-business-partner/) |
-| Threat Intelligence Analyst, Money Laundering Networks | Remote | [View →](https://www.remotejobscan.com/job/21272/threat-intelligence-analyst-money-laundering-networks/) |
-| AI Automation Specialist | Remote | [View →](https://www.remotejobscan.com/job/21271/ai-automation-specialist/) |
-| Industry Principal, Insurance | On-site | [View →](https://www.remotejobscan.com/job/20182/industry-principal-insurance/) |
-| Detection & Response Lead | Remote | [View →](https://www.remotejobscan.com/job/21270/detection-response-lead/) |
-| Workforce Transformation Program Manager | On-site | [View →](https://www.remotejobscan.com/job/21269/workforce-transformation-program-manager/) |
-| Software Engineer, Wallets, Liquidity and Bridging Team | Remote | [View →](https://www.remotejobscan.com/job/19552/software-engineer-wallets-liquidity-and-bridging-team/) |
-| Enterprise Account Executive, DNB | On-site | [View →](https://www.remotejobscan.com/job/21268/enterprise-account-executive-dnb/) |
-| Head of Revenue Operations | Remote | [View →](https://www.remotejobscan.com/job/21266/head-of-revenue-operations/) |
-| Software Engineering Manager, AI Observability & Evals Platform (SF) | On-site | [View →](https://www.remotejobscan.com/job/21267/software-engineering-manager-ai-observability-evals-platform-sf/) |
-| Perp DEX Product Manager Perp DEX产品经理 | Remote | [View →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
-| Global Social Media Lead | Remote | [View →](https://www.remotejobscan.com/job/21265/global-social-media-lead/) |
-| Partner Account Manager, Benelux/Nordics | On-site | [View →](https://www.remotejobscan.com/job/21264/partner-account-manager-beneluxnordics/) |
-| Payroll Specialist, Bulgaria (Maternity Cover 2 years) | On-site | [View →](https://www.remotejobscan.com/job/21000/payroll-specialist-bulgaria-maternity-cover-2-years/) |
-| AFC Analyst | Remote | [View →](https://www.remotejobscan.com/job/21263/afc-analyst/) |
-| Finance & Strategy, Deal Strategy - APAC | On-site | [View →](https://www.remotejobscan.com/job/21262/finance-strategy-deal-strategy-apac/) |
+| Corporate Communications Director | Remote | [View →](https://www.remotejobscan.com/job/7913/corporate-communications-director/) |
+| Corporate Spokesperson | Remote | [View →](https://www.remotejobscan.com/job/7912/corporate-spokesperson/) |
+| Community Operation | Remote | [View →](https://www.remotejobscan.com/job/7911/community-operation/) |
+| Research & Investment Internship | Remote | [View →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
+| Content Editor/SEO Specialist | Remote | [View →](https://www.remotejobscan.com/job/7909/content-editorseo-specialist/) |
+| Global Marketing Manager | Remote | [View →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
+| Community Specialist/Manager | Remote | [View →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
+| Creative Copywriter | Remote | [View →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
+| Data Warehouse Engineer | Remote | [View →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
+| Senior Deep Learning Engineer | Remote | [View →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
+| Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
+| Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
+| Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
+| Customer Service Representative | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative/) |
+| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（58 companies）
+## 🏢 Companies Tracked（60 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -57,6 +56,7 @@
 | <img src="images/aptos-labs.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aptos Labs"> | <a href="https://aptoslabs.com/">Aptos Labs</a> | [View jobs →](https://www.remotejobscan.com/?company=aptos-labs) |
 | <img src="images/aster.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aster"> | <a href="https://asterdex.com">Aster</a> | [View jobs →](https://www.remotejobscan.com/?company=aster) |
 | <img src="images/binance.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Binance"> | <a href="https://www.binance.com">Binance</a> | [View jobs →](https://www.remotejobscan.com/?company=binance) |
+| <img src="images/bingx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BingX"> | <a href="https://bingx.com/">BingX</a> | [View jobs →](https://www.remotejobscan.com/?company=bingx) |
 | <img src="images/bitget.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bitget"> | <a href="https://www.bitget.com/">Bitget</a> | [View jobs →](https://www.remotejobscan.com/?company=bitget) |
 | <img src="images/bnb-chain.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BNB Chain"> | <a href="https://www.bnbchain.org">BNB Chain</a> | [View jobs →](https://www.remotejobscan.com/?company=bnb-chain) |
 | <img src="images/bybit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bybit"> | <a href="https://bybitglobal.com/">Bybit</a> | [View jobs →](https://www.remotejobscan.com/?company=bybit) |
@@ -83,6 +83,7 @@
 | <img src="images/layerzero.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="LayerZero"> | <a href="https://layerzero.network">LayerZero</a> | [View jobs →](https://www.remotejobscan.com/?company=layerzero) |
 | <img src="images/lbank.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Lbank"> | <a href="https://www.lbank.com/">Lbank</a> | [View jobs →](https://www.remotejobscan.com/?company=lbank) |
 | <img src="images/lista-dao.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Lista DAO"> | <a href="https://lista.org">Lista DAO</a> | [View jobs →](https://www.remotejobscan.com/?company=lista-dao) |
+| <img src="images/n8n.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="n8n"> | <a href="https://n8n.io">n8n</a> | [View jobs →](https://www.remotejobscan.com/?company=n8n) |
 | <img src="images/nodereal.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="NodeReal"> | <a href="https://nodereal.io">NodeReal</a> | [View jobs →](https://www.remotejobscan.com/?company=nodereal) |
 | <img src="images/offchainlabs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OffchainLabs"> | <a href="https://www.offchainlabs.com/">OffchainLabs</a> | [View jobs →](https://www.remotejobscan.com/?company=offchainlabs) |
 | <img src="images/okx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OKX"> | <a href="http://okx.com/">OKX</a> | [View jobs →](https://www.remotejobscan.com/?company=okx) |
@@ -115,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
