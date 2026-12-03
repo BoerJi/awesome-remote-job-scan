@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 劳动力转型项目经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21269/workforce-transformation-program-manager/) |
+| 软件工程师，钱包、流动性与跨链团队 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19552/software-engineer-wallets-liquidity-and-bridging-team/) |
+| 企业客户经理，DNB | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21268/enterprise-account-executive-dnb/) |
 | 收入运营负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21266/head-of-revenue-operations/) |
 | 软件工程经理，AI可观测性与评估平台（旧金山） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21267/software-engineering-manager-ai-observability-evals-platform-sf/) |
 | Perp DEX Product Manager Perp DEX产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
@@ -40,9 +43,6 @@
 | 法律助理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21256/legal-associate/) |
 | 社交与动态品牌设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21255/social-motion-brand-designer/) |
 | AFC专员（KYC/KYB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
-| 生命科学领域研究工程师/科学家 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21254/research-engineer-research-scientist-life-sciences/) |
-| 应用科学家，生命科学 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21253/applied-scientist-life-sciences/) |
-| 合作伙伴运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21251/partnerships-operations-associate/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

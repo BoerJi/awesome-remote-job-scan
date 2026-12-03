@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Workforce Transformation Program Manager | On-site | [View →](https://www.remotejobscan.com/job/21269/workforce-transformation-program-manager/) |
+| Software Engineer, Wallets, Liquidity and Bridging Team | Remote | [View →](https://www.remotejobscan.com/job/19552/software-engineer-wallets-liquidity-and-bridging-team/) |
+| Enterprise Account Executive, DNB | On-site | [View →](https://www.remotejobscan.com/job/21268/enterprise-account-executive-dnb/) |
 | Head of Revenue Operations | Remote | [View →](https://www.remotejobscan.com/job/21266/head-of-revenue-operations/) |
 | Software Engineering Manager, AI Observability & Evals Platform (SF) | On-site | [View →](https://www.remotejobscan.com/job/21267/software-engineering-manager-ai-observability-evals-platform-sf/) |
 | Perp DEX Product Manager Perp DEX产品经理 | Remote | [View →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
@@ -40,9 +43,6 @@
 | Legal Associate | Hybrid | [View →](https://www.remotejobscan.com/job/21256/legal-associate/) |
 | Social & Motion Brand Designer | Remote | [View →](https://www.remotejobscan.com/job/21255/social-motion-brand-designer/) |
 | AFC Officer (KYC/KYB) | Remote | [View →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
-| Research Engineer / Research Scientist, Life Sciences | Hybrid | [View →](https://www.remotejobscan.com/job/21254/research-engineer-research-scientist-life-sciences/) |
-| Applied Scientist, Life Sciences | Hybrid | [View →](https://www.remotejobscan.com/job/21253/applied-scientist-life-sciences/) |
-| Partnerships Operations Associate | Remote | [View →](https://www.remotejobscan.com/job/21251/partnerships-operations-associate/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
