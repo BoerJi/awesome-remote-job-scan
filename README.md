@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>59</strong> 家公司 · <strong>4025</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>59</strong> 家公司 · <strong>4028</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 反洗钱网络威胁情报分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21272/threat-intelligence-analyst-money-laundering-networks/) |
+| AI自动化专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21271/ai-automation-specialist/) |
+| 保险行业首席专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20182/industry-principal-insurance/) |
+| 检测与响应主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21270/detection-response-lead/) |
 | 劳动力转型项目经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21269/workforce-transformation-program-manager/) |
 | 软件工程师，钱包、流动性与跨链团队 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19552/software-engineer-wallets-liquidity-and-bridging-team/) |
 | 企业客户经理，DNB | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21268/enterprise-account-executive-dnb/) |
@@ -39,10 +43,6 @@
 | Front-end Architect 前端架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21257/front-end-architect/) |
 | VIP RM-MY | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19807/vip-rm-my/) |
 | 高级资深工程师，Xengine | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8875/senior-staff-engineer-xengine/) |
-| API Product Manager API产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
-| 法律助理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21256/legal-associate/) |
-| 社交与动态品牌设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21255/social-motion-brand-designer/) |
-| AFC专员（KYC/KYB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

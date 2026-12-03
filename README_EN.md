@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>59</strong> companies · <strong>4025</strong> remote jobs · Updated every 30 min
+  📊 <strong>59</strong> companies · <strong>4028</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Threat Intelligence Analyst, Money Laundering Networks | Remote | [View →](https://www.remotejobscan.com/job/21272/threat-intelligence-analyst-money-laundering-networks/) |
+| AI Automation Specialist | Remote | [View →](https://www.remotejobscan.com/job/21271/ai-automation-specialist/) |
+| Industry Principal, Insurance | On-site | [View →](https://www.remotejobscan.com/job/20182/industry-principal-insurance/) |
+| Detection & Response Lead | Remote | [View →](https://www.remotejobscan.com/job/21270/detection-response-lead/) |
 | Workforce Transformation Program Manager | On-site | [View →](https://www.remotejobscan.com/job/21269/workforce-transformation-program-manager/) |
 | Software Engineer, Wallets, Liquidity and Bridging Team | Remote | [View →](https://www.remotejobscan.com/job/19552/software-engineer-wallets-liquidity-and-bridging-team/) |
 | Enterprise Account Executive, DNB | On-site | [View →](https://www.remotejobscan.com/job/21268/enterprise-account-executive-dnb/) |
@@ -39,10 +43,6 @@
 | Front-end Architect 前端架构师 | Remote | [View →](https://www.remotejobscan.com/job/21257/front-end-architect/) |
 | VIP RM-MY | Remote | [View →](https://www.remotejobscan.com/job/19807/vip-rm-my/) |
 | Senior Staff Engineer, Xengine | On-site | [View →](https://www.remotejobscan.com/job/8875/senior-staff-engineer-xengine/) |
-| API Product Manager API产品经理 | Remote | [View →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
-| Legal Associate | Hybrid | [View →](https://www.remotejobscan.com/job/21256/legal-associate/) |
-| Social & Motion Brand Designer | Remote | [View →](https://www.remotejobscan.com/job/21255/social-motion-brand-designer/) |
-| AFC Officer (KYC/KYB) | Remote | [View →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
