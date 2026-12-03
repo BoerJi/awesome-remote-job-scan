@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>59</strong> companies · <strong>4028</strong> remote jobs · Updated every 30 min
+  📊 <strong>59</strong> companies · <strong>4029</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Partner Sales Manager, Beneficial Deployments | On-site | [View →](https://www.remotejobscan.com/job/21312/partner-sales-manager-beneficial-deployments/) |
+| Senior Software Engineer, Test Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/21311/senior-software-engineer-test-infrastructure/) |
+| Risk & Monitoring Analyst III | Remote | [View →](https://www.remotejobscan.com/job/20309/risk-monitoring-analyst-iii/) |
+| Software Engineer, Wallets, Liquidity and Bridging Team | Remote | [View →](https://www.remotejobscan.com/job/19552/software-engineer-wallets-liquidity-and-bridging-team/) |
+| Enterprise Account Executive, Public Sector | On-site | [View →](https://www.remotejobscan.com/job/19034/enterprise-account-executive-public-sector/) |
+| Senior Staff Software Engineer - Blockchain Platform | Remote | [View →](https://www.remotejobscan.com/job/9293/senior-staff-software-engineer-blockchain-platform/) |
 | Creative Strategy and Operations Manager | Hybrid | [View →](https://www.remotejobscan.com/job/21310/creative-strategy-and-operations-manager/) |
 | Program Manager, Technology Capital Builds | Hybrid | [View →](https://www.remotejobscan.com/job/21309/program-manager-technology-capital-builds/) |
 | Senior Data Scientist, Platform | Remote | [View →](https://www.remotejobscan.com/job/21308/senior-data-scientist-platform/) |
@@ -37,12 +43,6 @@
 | Senior Product Manager, Payments | Remote | [View →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
 | Legal Operations Specialist | Remote | [View →](https://www.remotejobscan.com/job/21305/legal-operations-specialist/) |
 | Strategic Account Executive, Semiconductors & High Tech | On-site | [View →](https://www.remotejobscan.com/job/21301/strategic-account-executive-semiconductors-high-tech/) |
-| Strategic Account Executive, Manufacturing | On-site | [View →](https://www.remotejobscan.com/job/21300/strategic-account-executive-manufacturing/) |
-| Strategic Account Executive, Energy & Resources | On-site | [View →](https://www.remotejobscan.com/job/21298/strategic-account-executive-energy-resources/) |
-| Strategic Account Executive, Industrials | On-site | [View →](https://www.remotejobscan.com/job/21299/strategic-account-executive-industrials/) |
-| Legal Operations Lead | On-site | [View →](https://www.remotejobscan.com/job/17650/legal-operations-lead/) |
-| Staff Product Designer, Equities & Options | Remote | [View →](https://www.remotejobscan.com/job/21296/staff-product-designer-equities-options/) |
-| Client Engagement Specialist, VIP Clients | Remote | [View →](https://www.remotejobscan.com/job/21303/client-engagement-specialist-vip-clients/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 23:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 23:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

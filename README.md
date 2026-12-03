@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>59</strong> 家公司 · <strong>4028</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>59</strong> 家公司 · <strong>4029</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 合作伙伴销售经理，有益部署 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21312/partner-sales-manager-beneficial-deployments/) |
+| 高级软件工程师，测试基础设施 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21311/senior-software-engineer-test-infrastructure/) |
+| 风险与监控分析师III | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20309/risk-monitoring-analyst-iii/) |
+| 软件工程师，钱包、流动性与桥接团队 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19552/software-engineer-wallets-liquidity-and-bridging-team/) |
+| 公共部门企业客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19034/enterprise-account-executive-public-sector/) |
+| 区块链平台高级Staff软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9293/senior-staff-software-engineer-blockchain-platform/) |
 | 创意策略与运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21310/creative-strategy-and-operations-manager/) |
 | 技术资本建设项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21309/program-manager-technology-capital-builds/) |
 | 高级数据科学家，平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21308/senior-data-scientist-platform/) |
@@ -37,12 +43,6 @@
 | 高级支付产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
 | 法律运营专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21305/legal-operations-specialist/) |
 | 半导体与高科技战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21301/strategic-account-executive-semiconductors-high-tech/) |
-| 制造行业战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21300/strategic-account-executive-manufacturing/) |
-| 能源与资源战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21298/strategic-account-executive-energy-resources/) |
-| 工业领域战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21299/strategic-account-executive-industrials/) |
-| 法律运营主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17650/legal-operations-lead/) |
-| 股票与期权高级产品设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21296/staff-product-designer-equities-options/) |
-| VIP客户客户关系专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21303/client-engagement-specialist-vip-clients/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 23:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 23:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
