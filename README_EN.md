@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>59</strong> companies · <strong>4029</strong> remote jobs · Updated every 30 min
+  📊 <strong>59</strong> companies · <strong>4030</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Global Social Media Lead | Remote | [View →](https://www.remotejobscan.com/job/21265/global-social-media-lead/) |
+| Partner Account Manager, Benelux/Nordics | On-site | [View →](https://www.remotejobscan.com/job/21264/partner-account-manager-beneluxnordics/) |
 | Payroll Specialist, Bulgaria (Maternity Cover 2 years) | On-site | [View →](https://www.remotejobscan.com/job/21000/payroll-specialist-bulgaria-maternity-cover-2-years/) |
 | AFC Analyst | Remote | [View →](https://www.remotejobscan.com/job/21263/afc-analyst/) |
 | Finance & Strategy, Deal Strategy - APAC | On-site | [View →](https://www.remotejobscan.com/job/21262/finance-strategy-deal-strategy-apac/) |
@@ -39,10 +41,8 @@
 | Applied Scientist, Life Sciences | Hybrid | [View →](https://www.remotejobscan.com/job/21253/applied-scientist-life-sciences/) |
 | Partnerships Operations Associate | Remote | [View →](https://www.remotejobscan.com/job/21251/partnerships-operations-associate/) |
 | Applied AI Engineer, Startups | Hybrid | [View →](https://www.remotejobscan.com/job/21250/applied-ai-engineer-startups/) |
-| Perp DEX Product Manager Perp DEX产品经理 | Remote | [View →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
 | Applied AI Architect, Beneficial Deployment | On-site | [View →](https://www.remotejobscan.com/job/20244/applied-ai-architect-beneficial-deployment/) |
 | Deployed Architect, Professional Services (San Francisco) | On-site | [View →](https://www.remotejobscan.com/job/21248/deployed-architect-professional-services-san-francisco/) |
-| Applied AI Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/21247/applied-ai-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
