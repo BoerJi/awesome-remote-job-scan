@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>60</strong> companies · <strong>4062</strong> remote jobs · Updated every 30 min
+  📊 <strong>59</strong> companies · <strong>4028</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,30 +23,31 @@
 
 | Position | Location | Details |
 |---|---|---|
-| Corporate Communications Director | Remote | [View →](https://www.remotejobscan.com/job/7913/corporate-communications-director/) |
-| Corporate Spokesperson | Remote | [View →](https://www.remotejobscan.com/job/7912/corporate-spokesperson/) |
-| Community Operation | Remote | [View →](https://www.remotejobscan.com/job/7911/community-operation/) |
-| Research & Investment Internship | Remote | [View →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
-| Content Editor/SEO Specialist | Remote | [View →](https://www.remotejobscan.com/job/7909/content-editorseo-specialist/) |
-| Global Marketing Manager | Remote | [View →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
-| Community Specialist/Manager | Remote | [View →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
-| Creative Copywriter | Remote | [View →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
-| Data Warehouse Engineer | Remote | [View →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
-| Senior Deep Learning Engineer | Remote | [View →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
-| Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
-| Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Creative Strategy and Operations Manager | Hybrid | [View →](https://www.remotejobscan.com/job/21310/creative-strategy-and-operations-manager/) |
+| Program Manager, Technology Capital Builds | Hybrid | [View →](https://www.remotejobscan.com/job/21309/program-manager-technology-capital-builds/) |
+| Senior Data Scientist, Platform | Remote | [View →](https://www.remotejobscan.com/job/21308/senior-data-scientist-platform/) |
+| Member of Technical Staff, Financial Data | Hybrid | [View →](https://www.remotejobscan.com/job/18646/member-of-technical-staff-financial-data/) |
+| Data Center Electrical Engineer | On-site | [View →](https://www.remotejobscan.com/job/21307/data-center-electrical-engineer/) |
+| Cyber Defense & Response Engineer | Remote | [View →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
+| Senior Product Manager, Simple Trading | Remote | [View →](https://www.remotejobscan.com/job/19652/senior-product-manager-simple-trading/) |
+| Product Manager II, Advanced Trading | Remote | [View →](https://www.remotejobscan.com/job/18156/product-manager-ii-advanced-trading/) |
+| Senior Software Engineer, Backend (Retail Spot) | Remote | [View →](https://www.remotejobscan.com/job/17438/senior-software-engineer-backend-retail-spot/) |
+| Strategic Account Executive, Hedge Funds | On-site | [View →](https://www.remotejobscan.com/job/20122/strategic-account-executive-hedge-funds/) |
+| Staff Software Engineer, Finance Engineering | On-site | [View →](https://www.remotejobscan.com/job/18600/staff-software-engineer-finance-engineering/) |
+| Senior Product Manager, Payments | Remote | [View →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
+| Legal Operations Specialist | Remote | [View →](https://www.remotejobscan.com/job/21305/legal-operations-specialist/) |
+| Strategic Account Executive, Semiconductors & High Tech | On-site | [View →](https://www.remotejobscan.com/job/21301/strategic-account-executive-semiconductors-high-tech/) |
+| Strategic Account Executive, Manufacturing | On-site | [View →](https://www.remotejobscan.com/job/21300/strategic-account-executive-manufacturing/) |
+| Strategic Account Executive, Energy & Resources | On-site | [View →](https://www.remotejobscan.com/job/21298/strategic-account-executive-energy-resources/) |
+| Strategic Account Executive, Industrials | On-site | [View →](https://www.remotejobscan.com/job/21299/strategic-account-executive-industrials/) |
+| Legal Operations Lead | On-site | [View →](https://www.remotejobscan.com/job/17650/legal-operations-lead/) |
+| Staff Product Designer, Equities & Options | Remote | [View →](https://www.remotejobscan.com/job/21296/staff-product-designer-equities-options/) |
+| Client Engagement Specialist, VIP Clients | Remote | [View →](https://www.remotejobscan.com/job/21303/client-engagement-specialist-vip-clients/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（60 companies）
+## 🏢 Companies Tracked（59 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -56,7 +57,6 @@
 | <img src="images/aptos-labs.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aptos Labs"> | <a href="https://aptoslabs.com/">Aptos Labs</a> | [View jobs →](https://www.remotejobscan.com/?company=aptos-labs) |
 | <img src="images/aster.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aster"> | <a href="https://asterdex.com">Aster</a> | [View jobs →](https://www.remotejobscan.com/?company=aster) |
 | <img src="images/binance.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Binance"> | <a href="https://www.binance.com">Binance</a> | [View jobs →](https://www.remotejobscan.com/?company=binance) |
-| <img src="images/bingx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BingX"> | <a href="https://bingx.com/">BingX</a> | [View jobs →](https://www.remotejobscan.com/?company=bingx) |
 | <img src="images/bitget.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bitget"> | <a href="https://www.bitget.com/">Bitget</a> | [View jobs →](https://www.remotejobscan.com/?company=bitget) |
 | <img src="images/bnb-chain.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BNB Chain"> | <a href="https://www.bnbchain.org">BNB Chain</a> | [View jobs →](https://www.remotejobscan.com/?company=bnb-chain) |
 | <img src="images/bybit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bybit"> | <a href="https://bybitglobal.com/">Bybit</a> | [View jobs →](https://www.remotejobscan.com/?company=bybit) |
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

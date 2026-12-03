@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>60</strong> 家公司 · <strong>4062</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>59</strong> 家公司 · <strong>4028</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,30 +23,31 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
-| 企业传播总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7913/corporate-communications-director/) |
-| 企业发言人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7912/corporate-spokesperson/) |
-| 社区运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7911/community-operation/) |
-| 研究与投资实习 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
-| 内容编辑/SEO专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7909/content-editorseo-specialist/) |
-| 全球营销经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
-| 社区专员/经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
-| 创意文案策划师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
-| 数据仓库工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
-| 高级深度学习工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
-| 研究分析师实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
-| 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| 业务发展与战略合作经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| 客户服务代表（英文） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 创意策略与运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21310/creative-strategy-and-operations-manager/) |
+| 技术资本建设项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21309/program-manager-technology-capital-builds/) |
+| 高级数据科学家，平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21308/senior-data-scientist-platform/) |
+| 财务数据技术专家 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/18646/member-of-technical-staff-financial-data/) |
+| 数据中心电气工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21307/data-center-electrical-engineer/) |
+| 网络安全防御与响应工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
+| 高级产品经理，简易交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19652/senior-product-manager-simple-trading/) |
+| 高级交易产品经理 II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18156/product-manager-ii-advanced-trading/) |
+| 高级软件工程师，后端（零售现货） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17438/senior-software-engineer-backend-retail-spot/) |
+| 对冲基金战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20122/strategic-account-executive-hedge-funds/) |
+| 财务工程高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18600/staff-software-engineer-finance-engineering/) |
+| 高级支付产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
+| 法律运营专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21305/legal-operations-specialist/) |
+| 半导体与高科技战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21301/strategic-account-executive-semiconductors-high-tech/) |
+| 制造行业战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21300/strategic-account-executive-manufacturing/) |
+| 能源与资源战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21298/strategic-account-executive-energy-resources/) |
+| 工业领域战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21299/strategic-account-executive-industrials/) |
+| 法律运营主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17650/legal-operations-lead/) |
+| 股票与期权高级产品设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21296/staff-product-designer-equities-options/) |
+| VIP客户客户关系专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21303/client-engagement-specialist-vip-clients/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 已收录公司（60 家）
+## 🏢 已收录公司（59 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
@@ -56,7 +57,6 @@
 | <img src="images/aptos-labs.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aptos Labs"> | <a href="https://aptoslabs.com/">Aptos Labs</a> | [查看职位 →](https://www.remotejobscan.com/?company=aptos-labs) |
 | <img src="images/aster.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aster"> | <a href="https://asterdex.com">Aster</a> | [查看职位 →](https://www.remotejobscan.com/?company=aster) |
 | <img src="images/binance.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Binance"> | <a href="https://www.binance.com">Binance</a> | [查看职位 →](https://www.remotejobscan.com/?company=binance) |
-| <img src="images/bingx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BingX"> | <a href="https://bingx.com/">BingX</a> | [查看职位 →](https://www.remotejobscan.com/?company=bingx) |
 | <img src="images/bitget.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bitget"> | <a href="https://www.bitget.com/">Bitget</a> | [查看职位 →](https://www.remotejobscan.com/?company=bitget) |
 | <img src="images/bnb-chain.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BNB Chain"> | <a href="https://www.bnbchain.org">BNB Chain</a> | [查看职位 →](https://www.remotejobscan.com/?company=bnb-chain) |
 | <img src="images/bybit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bybit"> | <a href="https://bybitglobal.com/">Bybit</a> | [查看职位 →](https://www.remotejobscan.com/?company=bybit) |
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
