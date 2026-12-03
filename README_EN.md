@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Head of Revenue Operations | Remote | [View →](https://www.remotejobscan.com/job/21266/head-of-revenue-operations/) |
+| Software Engineering Manager, AI Observability & Evals Platform (SF) | On-site | [View →](https://www.remotejobscan.com/job/21267/software-engineering-manager-ai-observability-evals-platform-sf/) |
 | Perp DEX Product Manager Perp DEX产品经理 | Remote | [View →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
 | Global Social Media Lead | Remote | [View →](https://www.remotejobscan.com/job/21265/global-social-media-lead/) |
 | Partner Account Manager, Benelux/Nordics | On-site | [View →](https://www.remotejobscan.com/job/21264/partner-account-manager-beneluxnordics/) |
@@ -41,8 +43,6 @@
 | Research Engineer / Research Scientist, Life Sciences | Hybrid | [View →](https://www.remotejobscan.com/job/21254/research-engineer-research-scientist-life-sciences/) |
 | Applied Scientist, Life Sciences | Hybrid | [View →](https://www.remotejobscan.com/job/21253/applied-scientist-life-sciences/) |
 | Partnerships Operations Associate | Remote | [View →](https://www.remotejobscan.com/job/21251/partnerships-operations-associate/) |
-| Applied AI Engineer, Startups | Hybrid | [View →](https://www.remotejobscan.com/job/21250/applied-ai-engineer-startups/) |
-| Applied AI Architect, Beneficial Deployment | On-site | [View →](https://www.remotejobscan.com/job/20244/applied-ai-architect-beneficial-deployment/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

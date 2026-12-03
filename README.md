@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 收入运营负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21266/head-of-revenue-operations/) |
+| 软件工程经理，AI可观测性与评估平台（旧金山） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21267/software-engineering-manager-ai-observability-evals-platform-sf/) |
 | Perp DEX Product Manager Perp DEX产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
 | 全球社交媒体负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21265/global-social-media-lead/) |
 | Benelux/Nordics合作伙伴账户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21264/partner-account-manager-beneluxnordics/) |
@@ -41,8 +43,6 @@
 | 生命科学领域研究工程师/科学家 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21254/research-engineer-research-scientist-life-sciences/) |
 | 应用科学家，生命科学 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21253/applied-scientist-life-sciences/) |
 | 合作伙伴运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21251/partnerships-operations-associate/) |
-| 应用AI工程师，初创企业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21250/applied-ai-engineer-startups/) |
-| 应用AI架构师，有益部署 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20244/applied-ai-architect-beneficial-deployment/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 13:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 13:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
