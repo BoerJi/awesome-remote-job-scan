@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>59</strong> companies · <strong>4023</strong> remote jobs · Updated every 30 min
+  📊 <strong>59</strong> companies · <strong>4029</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Payroll Specialist, Bulgaria (Maternity Cover 2 years) | On-site | [View →](https://www.remotejobscan.com/job/21000/payroll-specialist-bulgaria-maternity-cover-2-years/) |
+| AFC Analyst | Remote | [View →](https://www.remotejobscan.com/job/21263/afc-analyst/) |
+| Finance & Strategy, Deal Strategy - APAC | On-site | [View →](https://www.remotejobscan.com/job/21262/finance-strategy-deal-strategy-apac/) |
+| AFC Officer (KYT and Transaction Monitoring) | Remote | [View →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
+| Account Executive, Beneficial Deployments | On-site | [View →](https://www.remotejobscan.com/job/21258/account-executive-beneficial-deployments/) |
 | Front-end Architect 前端架构师 | Remote | [View →](https://www.remotejobscan.com/job/21257/front-end-architect/) |
 | VIP RM-MY | Remote | [View →](https://www.remotejobscan.com/job/19807/vip-rm-my/) |
 | Senior Staff Engineer, Xengine | On-site | [View →](https://www.remotejobscan.com/job/8875/senior-staff-engineer-xengine/) |
@@ -38,11 +43,6 @@
 | Applied AI Architect, Beneficial Deployment | On-site | [View →](https://www.remotejobscan.com/job/20244/applied-ai-architect-beneficial-deployment/) |
 | Deployed Architect, Professional Services (San Francisco) | On-site | [View →](https://www.remotejobscan.com/job/21248/deployed-architect-professional-services-san-francisco/) |
 | Applied AI Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/21247/applied-ai-engineer/) |
-| Senior Architect of the Securities Trading System 证券交易系统资深架构师 | Remote | [View →](https://www.remotejobscan.com/job/12085/senior-architect-of-the-securities-trading-system/) |
-| AI Outcomes Manager, Life Sciences | On-site | [View →](https://www.remotejobscan.com/job/21243/ai-outcomes-manager-life-sciences/) |
-| Member of Technical Staff, Financial Data | Hybrid | [View →](https://www.remotejobscan.com/job/18646/member-of-technical-staff-financial-data/) |
-| Sales Compensation Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/21246/sales-compensation-operations-analyst/) |
-| Senior Compliance Analyst, Special Investigations | On-site | [View →](https://www.remotejobscan.com/job/21245/senior-compliance-analyst-special-investigations/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-03 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>59</strong> 家公司 · <strong>4023</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>59</strong> 家公司 · <strong>4029</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 保加利亚薪酬专家（产假覆盖2年） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21000/payroll-specialist-bulgaria-maternity-cover-2-years/) |
+| AFC分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21263/afc-analyst/) |
+| 财务与战略、亚太区交易策略 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21262/finance-strategy-deal-strategy-apac/) |
+| AFC专员（KYT和交易监控） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
+| 业务拓展经理，有益部署 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21258/account-executive-beneficial-deployments/) |
 | Front-end Architect 前端架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21257/front-end-architect/) |
 | VIP RM-MY | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19807/vip-rm-my/) |
 | 高级资深工程师，Xengine | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8875/senior-staff-engineer-xengine/) |
@@ -38,11 +43,6 @@
 | 应用AI架构师，有益部署 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20244/applied-ai-architect-beneficial-deployment/) |
 | 部署架构师，专业服务（旧金山） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21248/deployed-architect-professional-services-san-francisco/) |
 | 应用AI工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21247/applied-ai-engineer/) |
-| Senior Architect of the Securities Trading System 证券交易系统资深架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/12085/senior-architect-of-the-securities-trading-system/) |
-| AI成果经理，生命科学 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21243/ai-outcomes-manager-life-sciences/) |
-| 财务数据技术专家 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/18646/member-of-technical-staff-financial-data/) |
-| 销售薪酬运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21246/sales-compensation-operations-analyst/) |
-| 高级合规分析师，特别调查 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21245/senior-compliance-analyst-special-investigations/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 10:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-03 10:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
