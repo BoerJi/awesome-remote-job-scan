@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4105</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4122</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -39,8 +39,9 @@
 | Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
 | Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
 | Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Strategic Account Executive - ANZ | Remote | [View →](https://www.remotejobscan.com/job/22162/strategic-account-executive-anz/) |
-| Complaints Analyst III | Remote | [View →](https://www.remotejobscan.com/job/22158/complaints-analyst-iii/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -125,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 05:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 06:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
