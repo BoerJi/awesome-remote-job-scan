@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>70</strong> 家公司 · <strong>4089</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>70</strong> 家公司 · <strong>4111</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -35,14 +35,13 @@
 | 高级深度学习工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
 | 研究分析师实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| 高级软件工程师，测试基础设施 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21311/senior-software-engineer-test-infrastructure/) |
-| 销售经理赋能负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/14049/sales-manager-enablement-lead/) |
-| 软件工程师，可观测性 - 日志 (日本，新加坡) | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22191/software-engineer-observability-logging-japan-singapore/) |
-| 美国消费类联盟营销经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22190/affiliate-marketing-manager-consumer-us/) |
-| 全源威胁情报分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22187/threat-intelligence-analyst-all-source/) |
-| 巴西 - 中市场 - 账户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22186/account-executive-brazil-mid-market/) |
-| 威胁情报分析师，资产追踪师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22188/threat-intelligence-analyst-asset-tracer/) |
-| 高级支付产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
+| 业务拓展与战略合作伙伴经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
+| 客户服务代表（英文） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
+| 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 15:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 16:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
