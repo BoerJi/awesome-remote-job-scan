@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4167</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4151</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -35,13 +35,13 @@
 | Senior Deep Learning Engineer | Remote | [View →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
 | Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Manager, Strategic Account Executive, Semiconductors & High Tech | On-site | [View →](https://www.remotejobscan.com/job/22228/manager-strategic-account-executive-semiconductors-high-tech/) |
+| Senior Staff SRE, Architecture Engineering: Hosted Runners | Remote | [View →](https://www.remotejobscan.com/job/22224/senior-staff-sre-architecture-engineering-hosted-runners/) |
+| Frontend Chip Design Engineer | On-site | [View →](https://www.remotejobscan.com/job/22222/frontend-chip-design-engineer/) |
+| Security Software Engineer, Claude Code | On-site | [View →](https://www.remotejobscan.com/job/22205/security-software-engineer-claude-code/) |
+| Red Team Engineer, Safeguards | On-site | [View →](https://www.remotejobscan.com/job/22219/red-team-engineer-safeguards/) |
+| Business Operations, Senior Associate | Remote | [View →](https://www.remotejobscan.com/job/9194/business-operations-senior-associate/) |
+| Product Manager, ChatGPT Sites | On-site | [View →](https://www.remotejobscan.com/job/22221/product-manager-chatgpt-sites/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -126,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
