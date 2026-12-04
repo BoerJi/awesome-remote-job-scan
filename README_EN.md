@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>59</strong> companies · <strong>4025</strong> remote jobs · Updated every 30 min
+  📊 <strong>59</strong> companies · <strong>4028</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Developer Productivity Engineer | On-site | [View →](https://www.remotejobscan.com/job/9853/senior-developer-productivity-engineer/) |
+| Global Entity Expansion Lead | On-site | [View →](https://www.remotejobscan.com/job/21231/global-entity-expansion-lead/) |
+| Site Selection Lead | Hybrid | [View →](https://www.remotejobscan.com/job/21317/site-selection-lead/) |
+| Legal Operations Manager, Outside Counsel Management | On-site | [View →](https://www.remotejobscan.com/job/21314/legal-operations-manager-outside-counsel-management/) |
+| Executive Sourcer | Hybrid | [View →](https://www.remotejobscan.com/job/21315/executive-sourcer/) |
+| Device Fingerprint - Researcher | Remote | [View →](https://www.remotejobscan.com/job/21316/device-fingerprint-researcher/) |
 | Associate Sales Development Manager | On-site | [View →](https://www.remotejobscan.com/job/21313/associate-sales-development-manager/) |
 | Analyst II, Treasury Operations | Remote | [View →](https://www.remotejobscan.com/job/21236/analyst-ii-treasury-operations/) |
 | Partner Sales Manager, Beneficial Deployments | On-site | [View →](https://www.remotejobscan.com/job/21312/partner-sales-manager-beneficial-deployments/) |
@@ -37,12 +43,6 @@
 | Member of Technical Staff, Financial Data | Hybrid | [View →](https://www.remotejobscan.com/job/18646/member-of-technical-staff-financial-data/) |
 | Data Center Electrical Engineer | On-site | [View →](https://www.remotejobscan.com/job/21307/data-center-electrical-engineer/) |
 | Cyber Defense & Response Engineer | Remote | [View →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
-| Senior Product Manager, Simple Trading | Remote | [View →](https://www.remotejobscan.com/job/19652/senior-product-manager-simple-trading/) |
-| Product Manager II, Advanced Trading | Remote | [View →](https://www.remotejobscan.com/job/18156/product-manager-ii-advanced-trading/) |
-| Senior Software Engineer, Backend (Retail Spot) | Remote | [View →](https://www.remotejobscan.com/job/17438/senior-software-engineer-backend-retail-spot/) |
-| Strategic Account Executive, Hedge Funds | On-site | [View →](https://www.remotejobscan.com/job/20122/strategic-account-executive-hedge-funds/) |
-| Staff Software Engineer, Finance Engineering | On-site | [View →](https://www.remotejobscan.com/job/18600/staff-software-engineer-finance-engineering/) |
-| Senior Product Manager, Payments | Remote | [View →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 01:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 01:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

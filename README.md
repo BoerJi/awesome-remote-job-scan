@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>59</strong> 家公司 · <strong>4025</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>59</strong> 家公司 · <strong>4028</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级开发者生产力工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9853/senior-developer-productivity-engineer/) |
+| 全球实体拓展负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21231/global-entity-expansion-lead/) |
+| 选址主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21317/site-selection-lead/) |
+| 法务运营经理，外部律师管理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21314/legal-operations-manager-outside-counsel-management/) |
+| 高管招聘专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21315/executive-sourcer/) |
+| 设备指纹研究员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21316/device-fingerprint-researcher/) |
 | 高级销售发展经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21313/associate-sales-development-manager/) |
 | 财富管理运营分析师II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21236/analyst-ii-treasury-operations/) |
 | 合作伙伴销售经理，有益部署 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21312/partner-sales-manager-beneficial-deployments/) |
@@ -37,12 +43,6 @@
 | 财务数据技术专家 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/18646/member-of-technical-staff-financial-data/) |
 | 数据中心电气工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21307/data-center-electrical-engineer/) |
 | 网络安全防御与响应工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
-| 高级产品经理，简易交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19652/senior-product-manager-simple-trading/) |
-| 高级交易产品经理 II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18156/product-manager-ii-advanced-trading/) |
-| 高级软件工程师，后端（零售现货） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17438/senior-software-engineer-backend-retail-spot/) |
-| 对冲基金战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20122/strategic-account-executive-hedge-funds/) |
-| 财务工程高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18600/staff-software-engineer-finance-engineering/) |
-| 高级支付产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 01:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 01:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
