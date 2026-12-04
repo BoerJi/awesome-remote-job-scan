@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4113</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4132</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -37,12 +37,11 @@
 | Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
 | Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
 | Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Director, Tax Policy and Special Projects | On-site | [View →](https://www.remotejobscan.com/job/22200/director-tax-policy-and-special-projects/) |
-| Strategic CSM (East Coast) | Remote | [View →](https://www.remotejobscan.com/job/22199/strategic-csm-east-coast/) |
-| Software Engineer | Remote | [View →](https://www.remotejobscan.com/job/22198/software-engineer/) |
-| Compliance Investigations Associate | Remote | [View →](https://www.remotejobscan.com/job/19879/compliance-investigations-associate/) |
-| Embedded Engineer [Office of the CTO] | Remote | [View →](https://www.remotejobscan.com/job/12052/embedded-engineer-office-of-the-cto/) |
-| Forward Deployed Engineer, Finance [Office of the CTO] | Remote | [View →](https://www.remotejobscan.com/job/11463/forward-deployed-engineer-finance-office-of-the-cto/) |
+| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 17:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 18:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

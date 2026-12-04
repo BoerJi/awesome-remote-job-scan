@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>70</strong> 家公司 · <strong>4113</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>70</strong> 家公司 · <strong>4132</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -37,12 +37,11 @@
 | 业务拓展与战略合作经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
 | 客户服务代表（英文） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
 | 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| 税务政策与特别项目总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22200/director-tax-policy-and-special-projects/) |
-| 战略客户成功经理（东海岸） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22199/strategic-csm-east-coast/) |
-| 软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22198/software-engineer/) |
-| 合规调查专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19879/compliance-investigations-associate/) |
-| 嵌入式工程师 [首席技术官办公室] | 远程 | [查看详情 →](https://www.remotejobscan.com/job/12052/embedded-engineer-office-of-the-cto/) |
-| 财务前部署工程师 [首席技术官办公室] | 远程 | [查看详情 →](https://www.remotejobscan.com/job/11463/forward-deployed-engineer-finance-office-of-the-cto/) |
+| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 数据分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7893/data-analyst/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 17:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 18:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
