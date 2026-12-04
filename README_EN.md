@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>59</strong> companies · <strong>4028</strong> remote jobs · Updated every 30 min
+  📊 <strong>59</strong> companies · <strong>4025</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Associate Sales Development Manager | On-site | [View →](https://www.remotejobscan.com/job/21313/associate-sales-development-manager/) |
+| Analyst II, Treasury Operations | Remote | [View →](https://www.remotejobscan.com/job/21236/analyst-ii-treasury-operations/) |
 | Partner Sales Manager, Beneficial Deployments | On-site | [View →](https://www.remotejobscan.com/job/21312/partner-sales-manager-beneficial-deployments/) |
 | Senior Software Engineer, Test Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/21311/senior-software-engineer-test-infrastructure/) |
 | Risk & Monitoring Analyst III | Remote | [View →](https://www.remotejobscan.com/job/20309/risk-monitoring-analyst-iii/) |
@@ -41,8 +43,6 @@
 | Strategic Account Executive, Hedge Funds | On-site | [View →](https://www.remotejobscan.com/job/20122/strategic-account-executive-hedge-funds/) |
 | Staff Software Engineer, Finance Engineering | On-site | [View →](https://www.remotejobscan.com/job/18600/staff-software-engineer-finance-engineering/) |
 | Senior Product Manager, Payments | Remote | [View →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
-| Legal Operations Specialist | Remote | [View →](https://www.remotejobscan.com/job/21305/legal-operations-specialist/) |
-| Strategic Account Executive, Semiconductors & High Tech | On-site | [View →](https://www.remotejobscan.com/job/21301/strategic-account-executive-semiconductors-high-tech/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
