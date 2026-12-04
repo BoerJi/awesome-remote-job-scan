@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4110</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4130</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -36,13 +36,12 @@
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
 | Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
 | Customer Service Representative | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative/) |
-| Research Scientist, Life Sciences (Chemistry) | On-site | [View →](https://www.remotejobscan.com/job/13373/research-scientist-life-sciences-chemistry/) |
-| Senior Counsel, Product & Data | Remote | [View →](https://www.remotejobscan.com/job/22180/senior-counsel-product-data/) |
-| Regional Growth Marketing Leader, EMEA | Remote | [View →](https://www.remotejobscan.com/job/22179/regional-growth-marketing-leader-emea/) |
-| Machine Learning Engineer, CX Intelligence | Remote | [View →](https://www.remotejobscan.com/job/9227/machine-learning-engineer-cx-intelligence/) |
-| Manager, Enterprise Sales, Automotive | On-site | [View →](https://www.remotejobscan.com/job/22177/manager-enterprise-sales-automotive/) |
-| Head of Finance - Dubai | Remote | [View →](https://www.remotejobscan.com/job/22178/head-of-finance-dubai/) |
-| Applied AI Architect, Industries | On-site | [View →](https://www.remotejobscan.com/job/22176/applied-ai-architect-industries/) |
+| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| Backend Developer Engineer (Java) | Remote | [View →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 12:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 13:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
