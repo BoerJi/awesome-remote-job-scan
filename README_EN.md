@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4171</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4160</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -36,12 +36,13 @@
 | Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
 | Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| Customer Service Representative | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative/) |
-| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Data Scientist, Experimentation Partnerships | Hybrid | [View →](https://www.remotejobscan.com/job/22231/data-scientist-experimentation-partnerships/) |
+| Strategic Account Executive, Gaming | On-site | [View →](https://www.remotejobscan.com/job/22230/strategic-account-executive-gaming/) |
+| Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff) | Remote | [View →](https://www.remotejobscan.com/job/22229/site-reliability-engineer-infrastructure-platforms-intermediate-to-staff/) |
+| Manager, Strategic Account Executive, Semiconductors & High Tech | On-site | [View →](https://www.remotejobscan.com/job/22228/manager-strategic-account-executive-semiconductors-high-tech/) |
+| Manager, Strategic Account Executive, Manufacturing | On-site | [View →](https://www.remotejobscan.com/job/22227/manager-strategic-account-executive-manufacturing/) |
+| Manager, Strategic Account Executive, Energy & Resources | On-site | [View →](https://www.remotejobscan.com/job/22225/manager-strategic-account-executive-energy-resources/) |
+| Senior Staff SRE, Architecture Engineering: Hosted Runners | Remote | [View →](https://www.remotejobscan.com/job/22224/senior-staff-sre-architecture-engineering-hosted-runners/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -126,6 +127,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 23:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 23:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
