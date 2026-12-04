@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>70</strong> 家公司 · <strong>4151</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>70</strong> 家公司 · <strong>4171</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -35,13 +35,13 @@
 | 高级深度学习工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
 | 研究分析师实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| 半导体与高科技战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22228/manager-strategic-account-executive-semiconductors-high-tech/) |
-| 高级资深站点可靠性工程师，架构工程：托管运行器 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22224/senior-staff-sre-architecture-engineering-hosted-runners/) |
-| 前端芯片设计工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22222/frontend-chip-design-engineer/) |
-| 安全软件工程师，Claude Code | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22205/security-software-engineer-claude-code/) |
-| 安全防护红队工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22219/red-team-engineer-safeguards/) |
-| 业务运营高级助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9194/business-operations-senior-associate/) |
-| ChatGPT站点产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22221/product-manager-chatgpt-sites/) |
+| 业务拓展与战略合作经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
+| 客户服务代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7900/customer-service-representative/) |
+| 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -126,6 +126,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 22:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 23:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
