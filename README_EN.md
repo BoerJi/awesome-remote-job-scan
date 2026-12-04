@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4126</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4146</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -36,13 +36,12 @@
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
 | Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
 | Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| Manager, Customer Success | On-site | [View →](https://www.remotejobscan.com/job/21180/manager-customer-success/) |
-| Full-Stack Software Engineer, Child Safety Tools & Systems (London) | Hybrid | [View →](https://www.remotejobscan.com/job/19580/full-stack-software-engineer-child-safety-tools-systems-london/) |
-| Full-Stack Software Engineer, Child Safety Tools & Systems | Hybrid | [View →](https://www.remotejobscan.com/job/19579/full-stack-software-engineer-child-safety-tools-systems/) |
-| Design Communications Editor | Hybrid | [View →](https://www.remotejobscan.com/job/22201/design-communications-editor/) |
-| People Technology Analyst | Spain | Remote | Remote | [View →](https://www.remotejobscan.com/job/22204/people-technology-analyst-spain-remote/) |
-| People Technology Analyst | Germany | Remote | Remote | [View →](https://www.remotejobscan.com/job/22202/people-technology-analyst-germany-remote/) |
-| Director, Tax Policy and Special Projects | On-site | [View →](https://www.remotejobscan.com/job/22200/director-tax-policy-and-special-projects/) |
+| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 18:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 19:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
