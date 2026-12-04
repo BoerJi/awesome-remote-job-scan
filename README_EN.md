@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4084</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4102</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -33,16 +33,15 @@
 | Data Warehouse Engineer | Remote | [View →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
 | Senior Deep Learning Engineer | Remote | [View →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
 | Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
-| Senior Product Manager, Payments | Remote | [View →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
-| Regional Sales Director, Growth (Germany) | Remote | [View →](https://www.remotejobscan.com/job/22185/regional-sales-director-growth-germany/) |
-| Sales Development - ANZ | Remote | [View →](https://www.remotejobscan.com/job/22184/sales-development-anz/) |
-| Strategic Pursuits Lead - APAC | On-site | [View →](https://www.remotejobscan.com/job/22183/strategic-pursuits-lead-apac/) |
-| Strategic Account Executive, Hedge Funds | On-site | [View →](https://www.remotejobscan.com/job/20122/strategic-account-executive-hedge-funds/) |
-| Ecosystem Startups, Account Director | Hybrid | [View →](https://www.remotejobscan.com/job/22182/ecosystem-startups-account-director/) |
-| Research Scientist, Life Sciences (Chemistry) | On-site | [View →](https://www.remotejobscan.com/job/13373/research-scientist-life-sciences-chemistry/) |
-| Senior Counsel, Product & Data | Remote | [View →](https://www.remotejobscan.com/job/22180/senior-counsel-product-data/) |
-| Regional Growth Marketing Leader, EMEA | Remote | [View →](https://www.remotejobscan.com/job/22179/regional-growth-marketing-leader-emea/) |
-| Machine Learning Engineer, CX Intelligence | Remote | [View →](https://www.remotejobscan.com/job/9227/machine-learning-engineer-cx-intelligence/) |
+| Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
+| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| Backend Developer Engineer (Java) | Remote | [View →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Golang Engineer | Remote | [View →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 14:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 15:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

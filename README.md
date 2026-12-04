@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>70</strong> 家公司 · <strong>4084</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>70</strong> 家公司 · <strong>4102</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -33,16 +33,15 @@
 | 数据仓库工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
 | 高级深度学习工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
 | 研究分析师实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
-| 高级支付产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
-| 德国增长区域销售总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22185/regional-sales-director-growth-germany/) |
-| 销售发展 - 澳大利亚与新西兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22184/sales-development-anz/) |
-| 亚太战略项目主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22183/strategic-pursuits-lead-apac/) |
-| 对冲基金战略客户经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20122/strategic-account-executive-hedge-funds/) |
-| 生态初创团队，客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22182/ecosystem-startups-account-director/) |
-| 生命科学（化学）研究科学家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/13373/research-scientist-life-sciences-chemistry/) |
-| 产品与数据高级律师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22180/senior-counsel-product-data/) |
-| 区域增长营销负责人，欧洲、中东、非洲地区 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22179/regional-growth-marketing-leader-emea/) |
-| 机器学习工程师，客户体验智能 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9227/machine-learning-engineer-cx-intelligence/) |
+| 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
+| 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 数据分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| 后端开发工程师（Java） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 14:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 15:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
