@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>59</strong> 家公司 · <strong>4028</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>59</strong> 家公司 · <strong>4030</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 安全防护执行分析师，诚信与真实性评估 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21319/safeguards-enforcement-analyst-integrity-authenticity-evaluations/) |
+| CBRNE评估安全执行分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21318/safeguards-enforcement-analyst-cbrne-evaluations/) |
+| 硬件设计工程师，AI芯片设计 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21320/hardware-design-engineer-ai-for-chip-design/) |
 | 高级开发者生产力工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9853/senior-developer-productivity-engineer/) |
 | 全球实体拓展负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21231/global-entity-expansion-lead/) |
 | 选址主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21317/site-selection-lead/) |
@@ -40,9 +43,6 @@
 | 创意策略与运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21310/creative-strategy-and-operations-manager/) |
 | 技术资本建设项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/21309/program-manager-technology-capital-builds/) |
 | 高级数据科学家，平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21308/senior-data-scientist-platform/) |
-| 财务数据技术专家 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/18646/member-of-technical-staff-financial-data/) |
-| 数据中心电气工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21307/data-center-electrical-engineer/) |
-| 网络安全防御与响应工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 02:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 02:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>59</strong> companies · <strong>4028</strong> remote jobs · Updated every 30 min
+  📊 <strong>59</strong> companies · <strong>4030</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations | On-site | [View →](https://www.remotejobscan.com/job/21319/safeguards-enforcement-analyst-integrity-authenticity-evaluations/) |
+| Safeguards Enforcement Analyst, CBRNE Evaluations | On-site | [View →](https://www.remotejobscan.com/job/21318/safeguards-enforcement-analyst-cbrne-evaluations/) |
+| Hardware Design Engineer, AI for Chip Design | Hybrid | [View →](https://www.remotejobscan.com/job/21320/hardware-design-engineer-ai-for-chip-design/) |
 | Senior Developer Productivity Engineer | On-site | [View →](https://www.remotejobscan.com/job/9853/senior-developer-productivity-engineer/) |
 | Global Entity Expansion Lead | On-site | [View →](https://www.remotejobscan.com/job/21231/global-entity-expansion-lead/) |
 | Site Selection Lead | Hybrid | [View →](https://www.remotejobscan.com/job/21317/site-selection-lead/) |
@@ -40,9 +43,6 @@
 | Creative Strategy and Operations Manager | Hybrid | [View →](https://www.remotejobscan.com/job/21310/creative-strategy-and-operations-manager/) |
 | Program Manager, Technology Capital Builds | Hybrid | [View →](https://www.remotejobscan.com/job/21309/program-manager-technology-capital-builds/) |
 | Senior Data Scientist, Platform | Remote | [View →](https://www.remotejobscan.com/job/21308/senior-data-scientist-platform/) |
-| Member of Technical Staff, Financial Data | Hybrid | [View →](https://www.remotejobscan.com/job/18646/member-of-technical-staff-financial-data/) |
-| Data Center Electrical Engineer | On-site | [View →](https://www.remotejobscan.com/job/21307/data-center-electrical-engineer/) |
-| Cyber Defense & Response Engineer | Remote | [View →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -116,6 +116,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 02:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 02:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
