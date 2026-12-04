@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4111</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4105</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -36,12 +36,13 @@
 | Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
 | Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Product Manager II, FP&A | Remote | [View →](https://www.remotejobscan.com/job/18976/product-manager-ii-fpa/) |
+| Sales Manager, Startups | UK&I | Hybrid | [View →](https://www.remotejobscan.com/job/22196/sales-manager-startups-uki/) |
+| Affiliate Operations Specialist, Consumer | Remote | [View →](https://www.remotejobscan.com/job/22195/affiliate-operations-specialist-consumer/) |
+| Manager, Account Executive - Strategic AI Native Businesses | On-site | [View →](https://www.remotejobscan.com/job/22193/manager-account-executive-strategic-ai-native-businesses/) |
+| Policy Communications Manager, DC | On-site | [View →](https://www.remotejobscan.com/job/22194/policy-communications-manager-dc/) |
+| Senior Software Engineer, Test Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/21311/senior-software-engineer-test-infrastructure/) |
+| Director, Partner Solution Engineer | Remote | [View →](https://www.remotejobscan.com/job/22192/director-partner-solution-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -126,6 +127,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
