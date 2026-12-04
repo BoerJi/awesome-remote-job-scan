@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4102</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4089</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -28,20 +28,21 @@
 | Community Operation | Remote | [View →](https://www.remotejobscan.com/job/7911/community-operation/) |
 | Research & Investment Internship | Remote | [View →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
 | Content Editor/SEO Specialist | Remote | [View →](https://www.remotejobscan.com/job/7909/content-editorseo-specialist/) |
+| Global Marketing Manager | Remote | [View →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
 | Community Specialist/Manager | Remote | [View →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
 | Creative Copywriter | Remote | [View →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
 | Data Warehouse Engineer | Remote | [View →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
 | Senior Deep Learning Engineer | Remote | [View →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
 | Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
-| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
-| Backend Developer Engineer (Java) | Remote | [View →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
-| Golang Engineer | Remote | [View →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| Senior Software Engineer, Test Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/21311/senior-software-engineer-test-infrastructure/) |
+| Sales Manager Enablement Lead | On-site | [View →](https://www.remotejobscan.com/job/14049/sales-manager-enablement-lead/) |
+| Software Engineer, Observability - Logging (Japan, Singapore) | Remote | [View →](https://www.remotejobscan.com/job/22191/software-engineer-observability-logging-japan-singapore/) |
+| Affiliate Marketing Manager - Consumer (US) | Remote | [View →](https://www.remotejobscan.com/job/22190/affiliate-marketing-manager-consumer-us/) |
+| Threat Intelligence Analyst, All Source | Remote | [View →](https://www.remotejobscan.com/job/22187/threat-intelligence-analyst-all-source/) |
+| Account Executive - Brazil - Mid Market | Remote | [View →](https://www.remotejobscan.com/job/22186/account-executive-brazil-mid-market/) |
+| Threat Intelligence Analyst, Asset Tracer | Remote | [View →](https://www.remotejobscan.com/job/22188/threat-intelligence-analyst-asset-tracer/) |
+| Senior Product Manager, Payments | Remote | [View →](https://www.remotejobscan.com/job/19367/senior-product-manager-payments/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -126,6 +127,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
