@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4144</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4167</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -36,13 +36,12 @@
 | Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
 | Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| Red Team Engineer, Safeguards | On-site | [View →](https://www.remotejobscan.com/job/22219/red-team-engineer-safeguards/) |
-| Senior/Staff Software Engineer, Search | On-site | [View →](https://www.remotejobscan.com/job/16132/seniorstaff-software-engineer-search/) |
-| Product Policy Manager, Access Programs | On-site | [View →](https://www.remotejobscan.com/job/21140/product-policy-manager-access-programs/) |
-| Product Policy Manager, Product Risk | On-site | [View →](https://www.remotejobscan.com/job/21141/product-policy-manager-product-risk/) |
-| Product Manager II, Growth - Notifications | Remote | [View →](https://www.remotejobscan.com/job/16318/product-manager-ii-growth-notifications/) |
-| Senior Product Designer, Coinbase One | Remote | [View →](https://www.remotejobscan.com/job/12237/senior-product-designer-coinbase-one/) |
-| Enterprise Account Executive, Public Sector | On-site | [View →](https://www.remotejobscan.com/job/19034/enterprise-account-executive-public-sector/) |
+| Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
+| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 21:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 22:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
