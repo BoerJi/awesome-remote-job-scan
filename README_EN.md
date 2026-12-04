@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4159</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4138</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -32,16 +32,17 @@
 | Community Specialist/Manager | Remote | [View →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
 | Creative Copywriter | Remote | [View →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
 | Data Warehouse Engineer | Remote | [View →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
-| Senior Deep Learning Engineer | Remote | [View →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
-| Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
-| Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Business Development Executive, US Defense | Remote | [View →](https://www.remotejobscan.com/job/22217/business-development-executive-us-defense/) |
+| Strategic Intelligence Analyst, Model Behavior and Alignment | Hybrid | [View →](https://www.remotejobscan.com/job/22209/strategic-intelligence-analyst-model-behavior-and-alignment/) |
+| Strategic Intelligence Analyst, Weapons and Violent Activities | Hybrid | [View →](https://www.remotejobscan.com/job/22211/strategic-intelligence-analyst-weapons-and-violent-activities/) |
+| M&A Recruiter, People | Hybrid | [View →](https://www.remotejobscan.com/job/22208/ma-recruiter-people/) |
+| Lead, Cash Planning & Strategic Operations | Hybrid | [View →](https://www.remotejobscan.com/job/22210/lead-cash-planning-strategic-operations/) |
+| Forward Deployed Engineer (FDE), Legal-SF | On-site | [View →](https://www.remotejobscan.com/job/14753/forward-deployed-engineer-fde-legal-sf/) |
+| Senior Customer Success Manager - EMEA (Remote) | Remote | [View →](https://www.remotejobscan.com/job/22207/senior-customer-success-manager-emea-remote/) |
+| B2B Partnerships, Business Development | Hybrid | [View →](https://www.remotejobscan.com/job/20103/b2b-partnerships-business-development/) |
+| Strategic Customer Success Manager (DACH) - Remote | Remote | [View →](https://www.remotejobscan.com/job/22206/strategic-customer-success-manager-dach-remote/) |
+| Manager, Customer Success | On-site | [View →](https://www.remotejobscan.com/job/21180/manager-customer-success/) |
+| Security Software Engineer, Claude Code | On-site | [View →](https://www.remotejobscan.com/job/22205/security-software-engineer-claude-code/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -126,6 +127,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-04 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

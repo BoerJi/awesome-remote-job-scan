@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>70</strong> 家公司 · <strong>4159</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>70</strong> 家公司 · <strong>4138</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,25 +23,26 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
-| 企业传播总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7913/corporate-communications-director/) |
+| 企业通信总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7913/corporate-communications-director/) |
 | 企业发言人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7912/corporate-spokesperson/) |
 | 社区运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7911/community-operation/) |
-| 研究与投资实习 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
+| 研究投资实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
 | 内容编辑/SEO专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7909/content-editorseo-specialist/) |
 | 全球营销经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
 | 社区专员/经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
 | 创意文案策划师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
 | 数据仓库工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
-| 高级深度学习工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
-| 研究分析师实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
-| 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| 业务拓展与战略合作伙伴经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| 客户服务代表（英文） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 美国国防业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22217/business-development-executive-us-defense/) |
+| 战略情报分析师，模型行为与对齐 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22209/strategic-intelligence-analyst-model-behavior-and-alignment/) |
+| 战略情报分析师，武器与暴力活动 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22211/strategic-intelligence-analyst-weapons-and-violent-activities/) |
+| 并购招聘专员，人力资源 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22208/ma-recruiter-people/) |
+| 首席现金规划与战略运营官 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22210/lead-cash-planning-strategic-operations/) |
+| Forward Deployed Engineer (FDE), Legal-SF | 实地 | [查看详情 →](https://www.remotejobscan.com/job/14753/forward-deployed-engineer-fde-legal-sf/) |
+| 高级客户成功经理 - EMEA（远程） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22207/senior-customer-success-manager-emea-remote/) |
+| B2B合作伙伴关系、业务发展 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20103/b2b-partnerships-business-development/) |
+| DACH战略客户成功经理（远程） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22206/strategic-customer-success-manager-dach-remote/) |
+| 客户成功经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21180/manager-customer-success/) |
+| 安全软件工程师，Claude Code | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22205/security-software-engineer-claude-code/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -126,6 +127,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 20:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-04 20:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
