@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4256</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4269</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -37,11 +37,11 @@
 | Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
 | Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 | Backend Developer Engineer (Java) | Remote | [View →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Frontend Developer Engineer | Remote | [View →](https://www.remotejobscan.com/job/7890/frontend-developer-engineer/) |
+| iOS Engineer | Remote | [View →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
 | Senior / Staff Engineer, Frontend Liquidity Platform | On-site | [View →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
 | Global Partner Community & Engagement Lead | On-site | [View →](https://www.remotejobscan.com/job/22246/global-partner-community-engagement-lead/) |
 | Staff+ Software Engineer, Platform Safety | On-site | [View →](https://www.remotejobscan.com/job/18493/staff-software-engineer-platform-safety/) |
-| Sales - Pro Trader Acquisition | Hybrid | [View →](https://www.remotejobscan.com/job/22243/sales-pro-trader-acquisition/) |
-| Safeguards Enforcement Analyst, Child Safety Evaluations | On-site | [View →](https://www.remotejobscan.com/job/22240/safeguards-enforcement-analyst-child-safety-evaluations/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -126,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 04:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 05:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
