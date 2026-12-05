@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4172</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4195</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -33,16 +33,15 @@
 | Creative Copywriter | Remote | [View →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
 | Data Warehouse Engineer | Remote | [View →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
 | Senior Deep Learning Engineer | Remote | [View →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
-| Product Policy Manager, Technical Policy | On-site | [View →](https://www.remotejobscan.com/job/22237/product-policy-manager-technical-policy/) |
-| Offensive Hardware Security Engineer, Platform Security | On-site | [View →](https://www.remotejobscan.com/job/22235/offensive-hardware-security-engineer-platform-security/) |
-| Integrated Campaigns Manager | Hybrid | [View →](https://www.remotejobscan.com/job/11875/integrated-campaigns-manager/) |
-| Marketing Operations Manager | Hybrid | [View →](https://www.remotejobscan.com/job/22236/marketing-operations-manager/) |
-| Engineering Manager, AI for Law | Hybrid | [View →](https://www.remotejobscan.com/job/22234/engineering-manager-ai-for-law/) |
-| Commercial Counsel, Procurement | On-site | [View →](https://www.remotejobscan.com/job/22232/commercial-counsel-procurement/) |
-| Software Engineer, Safety Data Flywheel | Hybrid | [View →](https://www.remotejobscan.com/job/22233/software-engineer-safety-data-flywheel/) |
-| Data Scientist, Experimentation Partnerships | Hybrid | [View →](https://www.remotejobscan.com/job/22231/data-scientist-experimentation-partnerships/) |
-| Strategic Account Executive, Gaming | On-site | [View →](https://www.remotejobscan.com/job/22230/strategic-account-executive-gaming/) |
-| Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff) | Remote | [View →](https://www.remotejobscan.com/job/22229/site-reliability-engineer-infrastructure-platforms-intermediate-to-staff/) |
+| Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
+| Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
+| Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
+| Customer Service Representative | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative/) |
+| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 00:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 01:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
