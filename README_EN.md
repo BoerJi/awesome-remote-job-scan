@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4277</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4290</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -35,13 +35,13 @@
 | Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
 | Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 | Golang Engineer | Remote | [View →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| iOS Engineer | Remote | [View →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
+| Senior International Recruiter | Remote | [View →](https://www.remotejobscan.com/job/7886/senior-international-recruiter/) |
 | Senior / Staff Engineer, Frontend Liquidity Platform | On-site | [View →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
 | Global Partner Community & Engagement Lead | On-site | [View →](https://www.remotejobscan.com/job/22246/global-partner-community-engagement-lead/) |
 | Staff+ Software Engineer, Platform Safety | On-site | [View →](https://www.remotejobscan.com/job/18493/staff-software-engineer-platform-safety/) |
 | Sales - Pro Trader Acquisition | Hybrid | [View →](https://www.remotejobscan.com/job/22243/sales-pro-trader-acquisition/) |
 | Safeguards Enforcement Analyst, Child Safety Evaluations | On-site | [View →](https://www.remotejobscan.com/job/22240/safeguards-enforcement-analyst-child-safety-evaluations/) |
-| Safeguards Enforcement Analyst, Elections | On-site | [View →](https://www.remotejobscan.com/job/22241/safeguards-enforcement-analyst-elections/) |
-| Senior Field & Event Marketing Manager | On-site | [View →](https://www.remotejobscan.com/job/22244/senior-field-event-marketing-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -126,6 +126,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 05:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 06:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
