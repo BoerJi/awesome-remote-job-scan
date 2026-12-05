@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>79</strong> 家公司 · <strong>3762</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>79</strong> 家公司 · <strong>3776</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -36,13 +36,13 @@
 | 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 | 数据分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7893/data-analyst/) |
 | 后端开发工程师（Java） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| 前端开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7890/frontend-developer-engineer/) |
+| 安卓工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7889/android-engineer/) |
+| iOS工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
+| 软件测试开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7887/software-testing-developer/) |
 | 高级软件工程师（机构，FCM） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
 | 前端流动性平台高级/资深工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
-| 销售 - 专业交易员获取 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22243/sales-pro-trader-acquisition/) |
-| 高级现场与活动营销经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22244/senior-field-event-marketing-manager/) |
-| 企业客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22238/account-director-enterprise/) |
-| 整合营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/11875/integrated-campaigns-manager/) |
-| 市场运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22236/marketing-operations-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -136,6 +136,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-05 11:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-05 12:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
