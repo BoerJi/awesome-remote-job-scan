@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>79</strong> 家公司 · <strong>3945</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>79</strong> 家公司 · <strong>3938</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -28,20 +28,21 @@
 | 社区运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7911/community-operation/) |
 | 研究与投资实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
 | 内容编辑/SEO专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7909/content-editorseo-specialist/) |
-| 全球营销经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
+| 全球市场经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
 | 社区专员/经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
 | 创意文案撰稿人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
 | 数据仓库工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
 | 高级深度学习工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
 | 研究分析师实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
-| 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| 业务拓展与战略合作伙伴经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| 客户服务代表（英文） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 高级软件工程师（机构，FCM） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
+| 前端流动性平台高级/资深工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
+| 销售 - 专业交易员获取 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22243/sales-pro-trader-acquisition/) |
+| 高级现场与活动营销经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22244/senior-field-event-marketing-manager/) |
+| 企业客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22238/account-director-enterprise/) |
+| 整合营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/11875/integrated-campaigns-manager/) |
+| 市场运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22236/marketing-operations-manager/) |
+| AI法律工程经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22234/engineering-manager-ai-for-law/) |
+| 安全数据飞轮软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22233/software-engineer-safety-data-flywheel/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -135,6 +136,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-05 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-05 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
