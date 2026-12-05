@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>70</strong> 家公司 · <strong>4342</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>70</strong> 家公司 · <strong>4360</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -34,15 +34,14 @@
 | 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
 | 业务拓展与战略合作经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
 | 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| 平台产品营销经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/16258/product-marketing-manager-platform/) |
-| 前端流动性平台高级/资深工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
-| 全球合作伙伴社区与互动负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22246/global-partner-community-engagement-lead/) |
-| 高级平台安全软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18493/staff-software-engineer-platform-safety/) |
-| 销售 - 专业交易员获取 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22243/sales-pro-trader-acquisition/) |
-| 安全保护分析师，儿童安全评估 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22240/safeguards-enforcement-analyst-child-safety-evaluations/) |
-| 选举安全执行分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22241/safeguards-enforcement-analyst-elections/) |
-| 高级现场与活动营销经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22244/senior-field-event-marketing-manager/) |
-| 诚信与真实性保护执行主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22242/safeguards-enforcement-lead-integrity-authenticity/) |
+| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 数据分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| 后端开发工程师（Java） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| iOS工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +126,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-05 08:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-05 09:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
