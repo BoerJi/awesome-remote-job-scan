@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4339</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4342</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -24,7 +24,6 @@
 | Position | Location | Details |
 |---|---|---|
 | Corporate Communications Director | Remote | [View →](https://www.remotejobscan.com/job/7913/corporate-communications-director/) |
-| Community Operation | Remote | [View →](https://www.remotejobscan.com/job/7911/community-operation/) |
 | Research & Investment Internship | Remote | [View →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
 | Content Editor/SEO Specialist | Remote | [View →](https://www.remotejobscan.com/job/7909/content-editorseo-specialist/) |
 | Global Marketing Manager | Remote | [View →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
@@ -33,16 +32,17 @@
 | Data Warehouse Engineer | Remote | [View →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
 | Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7898/partnerships-business-development-manager/) |
-| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
-| Golang Engineer | Remote | [View →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
-| Frontend Developer Engineer | Remote | [View →](https://www.remotejobscan.com/job/7890/frontend-developer-engineer/) |
-| iOS Engineer | Remote | [View →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
-| Software Testing Developer | Remote | [View →](https://www.remotejobscan.com/job/7887/software-testing-developer/) |
+| Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
+| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| Product Marketing Manager, Platform | On-site | [View →](https://www.remotejobscan.com/job/16258/product-marketing-manager-platform/) |
+| Senior / Staff Engineer, Frontend Liquidity Platform | On-site | [View →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
+| Global Partner Community & Engagement Lead | On-site | [View →](https://www.remotejobscan.com/job/22246/global-partner-community-engagement-lead/) |
+| Staff+ Software Engineer, Platform Safety | On-site | [View →](https://www.remotejobscan.com/job/18493/staff-software-engineer-platform-safety/) |
+| Sales - Pro Trader Acquisition | Hybrid | [View →](https://www.remotejobscan.com/job/22243/sales-pro-trader-acquisition/) |
+| Safeguards Enforcement Analyst, Child Safety Evaluations | On-site | [View →](https://www.remotejobscan.com/job/22240/safeguards-enforcement-analyst-child-safety-evaluations/) |
+| Safeguards Enforcement Analyst, Elections | On-site | [View →](https://www.remotejobscan.com/job/22241/safeguards-enforcement-analyst-elections/) |
+| Senior Field & Event Marketing Manager | On-site | [View →](https://www.remotejobscan.com/job/22244/senior-field-event-marketing-manager/) |
+| Safeguards Enforcement Lead, Integrity & Authenticity | On-site | [View →](https://www.remotejobscan.com/job/22242/safeguards-enforcement-lead-integrity-authenticity/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +127,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 08:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 08:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
