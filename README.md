@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>70</strong> 家公司 · <strong>4191</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>70</strong> 家公司 · <strong>4208</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -32,17 +32,17 @@
 | 社区专员/经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
 | 数据仓库工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
 | 高级深度学习工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
+| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| 后端开发工程师（Java） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| 安卓工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7889/android-engineer/) |
+| iOS工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
+| 软件测试开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7887/software-testing-developer/) |
+| 高级国际招聘专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7886/senior-international-recruiter/) |
 | 销售 - 专业交易员获取 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22243/sales-pro-trader-acquisition/) |
 | 安全保护分析师，儿童安全评估 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22240/safeguards-enforcement-analyst-child-safety-evaluations/) |
-| 合作伙伴销售经理，有益部署 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21312/partner-sales-manager-beneficial-deployments/) |
-| 企业客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22238/account-director-enterprise/) |
-| 技术政策产品政策经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22237/product-policy-manager-technical-policy/) |
-| 进攻性硬件安全工程师，平台安全 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22235/offensive-hardware-security-engineer-platform-security/) |
-| 整合营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/11875/integrated-campaigns-manager/) |
-| 市场运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22236/marketing-operations-manager/) |
-| AI法律工程经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22234/engineering-manager-ai-for-law/) |
-| 采购商业法律顾问 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22232/commercial-counsel-procurement/) |
-| 安全数据飞轮软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22233/software-engineer-safety-data-flywheel/) |
+| 选举安全执行分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22241/safeguards-enforcement-analyst-elections/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +127,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-05 01:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-05 02:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

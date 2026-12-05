@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>70</strong> companies · <strong>4191</strong> remote jobs · Updated every 30 min
+  📊 <strong>70</strong> companies · <strong>4208</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -32,17 +32,17 @@
 | Community Specialist/Manager | Remote | [View →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
 | Data Warehouse Engineer | Remote | [View →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
 | Senior Deep Learning Engineer | Remote | [View →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Backend Developer Engineer (Java) | Remote | [View →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Golang Engineer | Remote | [View →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| Android Engineer | Remote | [View →](https://www.remotejobscan.com/job/7889/android-engineer/) |
+| iOS Engineer | Remote | [View →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
+| Software Testing Developer | Remote | [View →](https://www.remotejobscan.com/job/7887/software-testing-developer/) |
+| Senior International Recruiter | Remote | [View →](https://www.remotejobscan.com/job/7886/senior-international-recruiter/) |
 | Sales - Pro Trader Acquisition | Hybrid | [View →](https://www.remotejobscan.com/job/22243/sales-pro-trader-acquisition/) |
 | Safeguards Enforcement Analyst, Child Safety Evaluations | On-site | [View →](https://www.remotejobscan.com/job/22240/safeguards-enforcement-analyst-child-safety-evaluations/) |
-| Partner Sales Manager, Beneficial Deployments | On-site | [View →](https://www.remotejobscan.com/job/21312/partner-sales-manager-beneficial-deployments/) |
-| Account Director, Enterprise | Hybrid | [View →](https://www.remotejobscan.com/job/22238/account-director-enterprise/) |
-| Product Policy Manager, Technical Policy | On-site | [View →](https://www.remotejobscan.com/job/22237/product-policy-manager-technical-policy/) |
-| Offensive Hardware Security Engineer, Platform Security | On-site | [View →](https://www.remotejobscan.com/job/22235/offensive-hardware-security-engineer-platform-security/) |
-| Integrated Campaigns Manager | Hybrid | [View →](https://www.remotejobscan.com/job/11875/integrated-campaigns-manager/) |
-| Marketing Operations Manager | Hybrid | [View →](https://www.remotejobscan.com/job/22236/marketing-operations-manager/) |
-| Engineering Manager, AI for Law | Hybrid | [View →](https://www.remotejobscan.com/job/22234/engineering-manager-ai-for-law/) |
-| Commercial Counsel, Procurement | On-site | [View →](https://www.remotejobscan.com/job/22232/commercial-counsel-procurement/) |
-| Software Engineer, Safety Data Flywheel | Hybrid | [View →](https://www.remotejobscan.com/job/22233/software-engineer-safety-data-flywheel/) |
+| Safeguards Enforcement Analyst, Elections | On-site | [View →](https://www.remotejobscan.com/job/22241/safeguards-enforcement-analyst-elections/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -127,6 +127,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 01:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-05 02:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
