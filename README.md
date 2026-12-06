@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>79</strong> 家公司 · <strong>4217</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>79</strong> 家公司 · <strong>4234</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（18 个精选职位）
+## 🆕 今日更新（20 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -35,12 +35,14 @@
 | 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
 | 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 | 数据分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| 后端开发工程师（Java） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| iOS工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
+| 软件测试开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7887/software-testing-developer/) |
+| 高级国际招聘专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7886/senior-international-recruiter/) |
 | Derivatives Trading Expert 衍生品交易专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22535/derivatives-trading-expert/) |
 | 技术专家成员（软件工程师，AI政策与战略倡议） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20987/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
 | 工程经理（智能体引擎） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
-| 技术专家 (AI软件工程师，智能体引擎) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20985/member-of-technical-staff-ai-software-engineer-agent-engine/) |
-| 伦敦研究站点负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20097/research-site-lead-london/) |
-| 高级软件工程师（机构，FCM） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -134,6 +136,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-06 09:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-06 10:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
