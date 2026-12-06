@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>89</strong> companies · <strong>4320</strong> remote jobs · Updated every 30 min
+  📊 <strong>89</strong> companies · <strong>4324</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -41,7 +41,7 @@
 | Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
 | Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
 | Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Derivatives Trading Expert 衍生品交易专家 | Remote | [View →](https://www.remotejobscan.com/job/22535/derivatives-trading-expert/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-06 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-06 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
