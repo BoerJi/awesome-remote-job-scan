@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>79</strong> companies · <strong>4081</strong> remote jobs · Updated every 30 min
+  📊 <strong>79</strong> companies · <strong>4102</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（20 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -36,12 +36,12 @@
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
 | Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
 | Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | On-site | [View →](https://www.remotejobscan.com/job/20987/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
-| Engineering Manager (Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
-| Member of Technical Staff (AI Software Engineer, Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/20985/member-of-technical-staff-ai-software-engineer-agent-engine/) |
-| Research Site Lead (London) | On-site | [View →](https://www.remotejobscan.com/job/20097/research-site-lead-london/) |
-| Staff Software Engineer (Institutional, FCM) | Remote | [View →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
-| Senior / Staff Engineer, Frontend Liquidity Platform | On-site | [View →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Institutional Clients Growth Manager | Remote | [View →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| Backend Developer Engineer (Java) | Remote | [View →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Frontend Developer Engineer | Remote | [View →](https://www.remotejobscan.com/job/7890/frontend-developer-engineer/) |
+| Android Engineer | Remote | [View →](https://www.remotejobscan.com/job/7889/android-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -135,6 +135,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-06 03:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-06 04:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
