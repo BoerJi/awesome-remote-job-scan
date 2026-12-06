@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>79</strong> companies · <strong>4185</strong> remote jobs · Updated every 30 min
+  📊 <strong>79</strong> companies · <strong>4201</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（20 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -35,12 +35,13 @@
 | Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
 | Backend Developer Engineer (Java) | Remote | [View →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
 | Golang Engineer | Remote | [View →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| Android Engineer | Remote | [View →](https://www.remotejobscan.com/job/7889/android-engineer/) |
+| Senior International Recruiter | Remote | [View →](https://www.remotejobscan.com/job/7886/senior-international-recruiter/) |
 | Derivatives Trading Expert 衍生品交易专家 | Remote | [View →](https://www.remotejobscan.com/job/22535/derivatives-trading-expert/) |
 | Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | On-site | [View →](https://www.remotejobscan.com/job/20987/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
 | Engineering Manager (Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
 | Member of Technical Staff (AI Software Engineer, Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/20985/member-of-technical-staff-ai-software-engineer-agent-engine/) |
 | Research Site Lead (London) | On-site | [View →](https://www.remotejobscan.com/job/20097/research-site-lead-london/) |
-| Staff Software Engineer (Institutional, FCM) | Remote | [View →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -134,6 +135,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-06 08:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-06 09:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
