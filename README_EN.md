@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>88</strong> companies · <strong>4845</strong> remote jobs · Updated every 30 min
+  📊 <strong>88</strong> companies · <strong>4838</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Software Engineer - Platform InfraSec | Canada | Remote | Remote | [View →](https://www.remotejobscan.com/job/23197/senior-software-engineer-platform-infrasec-canada-remote/) |
+| Senior Software Engineer - Platform InfraSec | US | Remote | Remote | [View →](https://www.remotejobscan.com/job/23198/senior-software-engineer-platform-infrasec-us-remote/) |
+| Blockchain & DeFi Partnerships Manager - RWAs (100% REMOTE) | Remote | [View →](https://www.remotejobscan.com/job/23195/blockchain-defi-partnerships-manager-rwas-100-remote/) |
 | Executive Assistant (100% remote) | Remote | [View →](https://www.remotejobscan.com/job/23194/executive-assistant-100-remote/) |
 | Institution Growth & Business Management Manager | Remote | [View →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
 | VIP Relationship Manager, Northeast Asia | Remote | [View →](https://www.remotejobscan.com/job/23191/vip-relationship-manager-northeast-asia/) |
@@ -40,9 +43,6 @@
 | Senior SRE Engineer 资深SRE工程师 | Remote | [View →](https://www.remotejobscan.com/job/23180/senior-sre-engineer-sre/) |
 | Applied AI Delivery Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23182/applied-ai-delivery-lead/) |
 | Enablement Lead - Tokyo | On-site | [View →](https://www.remotejobscan.com/job/23181/enablement-lead-tokyo/) |
-| SRE Engineer SRE工程师（监控日志中间件） | Remote | [View →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
-| Senior SRE Engineer 高级SRE工程师 | Remote | [View →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
-| Finance Director | Remote | [View →](https://www.remotejobscan.com/job/20033/finance-director/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

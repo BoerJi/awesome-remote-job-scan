@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>88</strong> 家公司 · <strong>4845</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>88</strong> 家公司 · <strong>4838</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级软件工程师 - 平台基础设施安全 | 加拿大 | 远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23197/senior-software-engineer-platform-infrasec-canada-remote/) |
+| 高级软件工程师 - 平台基础设施安全 | 美国 | 远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23198/senior-software-engineer-platform-infrasec-us-remote/) |
+| 区块链与DeFi合作经理 - 真实世界资产（100%远程） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23195/blockchain-defi-partnerships-manager-rwas-100-remote/) |
 | 高级助理（100%远程） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23194/executive-assistant-100-remote/) |
 | 机构增长与业务管理经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
 | 大中华区VIP关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23191/vip-relationship-manager-northeast-asia/) |
@@ -40,9 +43,6 @@
 | Senior SRE Engineer 资深SRE工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23180/senior-sre-engineer-sre/) |
 | 应用AI交付负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23182/applied-ai-delivery-lead/) |
 | 东京赋能负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23181/enablement-lead-tokyo/) |
-| SRE Engineer SRE工程师（监控日志中间件） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
-| Senior SRE Engineer 高级SRE工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
-| 财务总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20033/finance-director/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +145,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
