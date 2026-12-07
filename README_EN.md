@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>89</strong> companies · <strong>4836</strong> remote jobs · Updated every 30 min
+  📊 <strong>89</strong> companies · <strong>4812</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -24,7 +24,7 @@
 | Position | Location | Details |
 |---|---|---|
 | Corporate Communications Director | Remote | [View →](https://www.remotejobscan.com/job/7913/corporate-communications-director/) |
-| Corporate Spokesperson | Remote | [View →](https://www.remotejobscan.com/job/7912/corporate-spokesperson/) |
+| Community Operation | Remote | [View →](https://www.remotejobscan.com/job/7911/community-operation/) |
 | Research & Investment Internship | Remote | [View →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
 | Content Editor/SEO Specialist | Remote | [View →](https://www.remotejobscan.com/job/7909/content-editorseo-specialist/) |
 | Global Marketing Manager | Remote | [View →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
@@ -32,16 +32,17 @@
 | Creative Copywriter | Remote | [View →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
 | Data Warehouse Engineer | Remote | [View →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
 | Senior Deep Learning Engineer | Remote | [View →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
-| Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
-| Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
-| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
-| Backend Developer Engineer (Java) | Remote | [View →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Staff Security Engineer, IAM | Remote | [View →](https://www.remotejobscan.com/job/23237/staff-security-engineer-iam/) |
+| Strategic Finance Lead, GTM | Hybrid | [View →](https://www.remotejobscan.com/job/23231/strategic-finance-lead-gtm/) |
+| HR Business Partner | Remote | [View →](https://www.remotejobscan.com/job/23230/hr-business-partner/) |
+| Senior Data Scientist, Product | Remote | [View →](https://www.remotejobscan.com/job/16433/senior-data-scientist-product/) |
+| Software Engineer, Platform | Hybrid | [View →](https://www.remotejobscan.com/job/16406/software-engineer-platform/) |
+| Manufacturing Optical Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/23228/manufacturing-optical-engineer/) |
+| Software Engineer, Compute | Hybrid | [View →](https://www.remotejobscan.com/job/19212/software-engineer-compute/) |
+| Marketing Technology & Operations Lead, EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23227/marketing-technology-operations-lead-emea/) |
+| Software Engineer, AI Gateway | Hybrid | [View →](https://www.remotejobscan.com/job/19486/software-engineer-ai-gateway/) |
+| Senior Manager, Financial Reporting | Hybrid | [View →](https://www.remotejobscan.com/job/23225/senior-manager-financial-reporting/) |
+| Event Design Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23226/event-design-lead/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +146,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
