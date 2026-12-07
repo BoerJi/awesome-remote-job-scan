@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>89</strong> 家公司 · <strong>4842</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>89</strong> 家公司 · <strong>4860</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -35,14 +35,14 @@
 | 高级深度学习工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
 | 研究分析师实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | 客户服务代表（英文） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| 高级助理（100%远程） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23194/executive-assistant-100-remote/) |
-| 机构增长与业务管理经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
-| 大中华区VIP关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23191/vip-relationship-manager-northeast-asia/) |
-| 高级业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15729/senior-business-development-manager/) |
-| 高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23189/senior-product-manager/) |
-| EMEA产品市场经理，ChatGPT | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23190/emea-product-marketing-manager-chatgpt/) |
-| 前沿代理研究实习生（2027年夏季） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23185/research-intern-frontier-agents-summer-2027/) |
-| 推理研究实习生（2027年夏季） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23186/research-intern-inference-summer-2027/) |
+| 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 数据分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| 后端开发工程师（Java） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| 前端开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7890/frontend-developer-engineer/) |
+| iOS工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
+| 高级国际招聘专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7886/senior-international-recruiter/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -146,6 +146,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 13:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 14:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
