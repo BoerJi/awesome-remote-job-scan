@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>89</strong> companies · <strong>4819</strong> remote jobs · Updated every 30 min
+  📊 <strong>89</strong> companies · <strong>4836</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -35,14 +35,13 @@
 | Research Analyst Intern | Remote | [View →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
 | Trading Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
 | Business Development and Strategic Partnership Manager | Remote | [View →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| Senior Data Scientist, Product | Remote | [View →](https://www.remotejobscan.com/job/16433/senior-data-scientist-product/) |
-| Software Engineer, Platform | Hybrid | [View →](https://www.remotejobscan.com/job/16406/software-engineer-platform/) |
-| Manufacturing Optical Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/23228/manufacturing-optical-engineer/) |
-| Software Engineer, Compute | Hybrid | [View →](https://www.remotejobscan.com/job/19212/software-engineer-compute/) |
-| Marketing Technology & Operations Lead, EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23227/marketing-technology-operations-lead-emea/) |
-| Software Engineer, AI Gateway | Hybrid | [View →](https://www.remotejobscan.com/job/19486/software-engineer-ai-gateway/) |
-| Senior Manager, Financial Reporting | Hybrid | [View →](https://www.remotejobscan.com/job/23225/senior-manager-financial-reporting/) |
-| Event Design Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23226/event-design-lead/) |
+| Customer Service Representative (English) | Remote | [View →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
+| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| Head of Business Development | Remote | [View →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Data Product Manager | Remote | [View →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| Data Analyst | Remote | [View →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| Backend Developer Engineer (Java) | Remote | [View →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -146,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 20:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 21:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
