@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>89</strong> 家公司 · <strong>4826</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>89</strong> 家公司 · <strong>4845</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -34,14 +34,14 @@
 | 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
 | 业务拓展与战略合作经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
 | 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| 技术团队成员，语音产品软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23222/member-of-technical-staff-software-engineer-voice-products/) |
-| API平台工程经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23219/engineering-manager-api-platform/) |
-| 软件工程架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23217/architect-software-engineering/) |
-| 知识工程师，客户教育 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23216/knowledge-engineer-customer-education/) |
-| 客户体验运营负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23212/customer-experience-operations-lead/) |
-| 云联盟负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23211/head-of-cloud-alliances/) |
-| 开发者体验经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
-| 技术客户管理经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20210/manager-technical-account-management/) |
+| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 数据分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| 后端开发工程师（Java） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7892/backend-developer-engineer-java/) |
+| Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| 前端开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7890/frontend-developer-engineer/) |
+| 安卓工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7889/android-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +145,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 19:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 20:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
