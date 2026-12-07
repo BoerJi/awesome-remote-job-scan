@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>89</strong> 家公司 · <strong>4829</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>89</strong> 家公司 · <strong>4844</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -36,13 +36,13 @@
 | 业务拓展与战略合作经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
 | 客户服务代表（英文） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
 | 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| 开发者体验经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
-| 技术客户管理经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20210/manager-technical-account-management/) |
-| 合作伙伴营销总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20149/director-partner-marketing/) |
-| 初创企业销售经理 - 安装基础 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19373/manager-startup-sales-install-base/) |
-| 绿野初创销售经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19370/manager-startup-sales-greenfield/) |
-| IT运维经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23206/it-operations-manager/) |
-| 技术业务发展代表 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19104/technical-business-development-representative/) |
+| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
+| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 数据分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7893/data-analyst/) |
+| Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| 前端开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7890/frontend-developer-engineer/) |
+| 安卓工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7889/android-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -146,6 +146,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 18:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 19:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
