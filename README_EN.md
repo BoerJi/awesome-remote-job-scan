@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>89</strong> companies · <strong>4514</strong> remote jobs · Updated every 30 min
+  📊 <strong>89</strong> companies · <strong>4528</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -145,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-06 23:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 00:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
