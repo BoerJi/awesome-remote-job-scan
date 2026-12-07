@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>88</strong> 家公司 · <strong>4838</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>88</strong> 家公司 · <strong>4833</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 核心基础设施与可靠性集团产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9214/group-product-manager-core-infrastructure-reliability/) |
+| 战略企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23202/strategic-enterprise-account-executive/) |
+| 私客与专业交易员销售 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/22243/private-clients-pro-trader-sales/) |
+| 地质工程师，数据中心开发 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23200/geotechnical-engineer-data-center-development/) |
+| 发电与微电网控制工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23201/controls-engineer-power-generation-microgrid/) |
 | 高级软件工程师 - 平台基础设施安全 | 加拿大 | 远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23197/senior-software-engineer-platform-infrasec-canada-remote/) |
 | 高级软件工程师 - 平台基础设施安全 | 美国 | 远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23198/senior-software-engineer-platform-infrasec-us-remote/) |
 | 区块链与DeFi合作经理 - 真实世界资产（100%远程） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23195/blockchain-defi-partnerships-manager-rwas-100-remote/) |
@@ -38,11 +43,6 @@
 | 系统研究工程师实习生 - GPU编程（2027年夏季） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23188/systems-research-engineer-intern-gpu-programming-summer-2027/) |
 | 运营审计 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19676/job-19676/) |
 | Risk Control Algorithm Engineer 风控算法工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20178/risk-control-algorithm-engineer/) |
-| 技术SEO经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23183/technical-seo-manager/) |
-| 技术账户经理架构师 - EMEA（法国） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23184/technical-account-manager-architect-emea-france/) |
-| Senior SRE Engineer 资深SRE工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23180/senior-sre-engineer-sre/) |
-| 应用AI交付负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23182/applied-ai-delivery-lead/) |
-| 东京赋能负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23181/enablement-lead-tokyo/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +145,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-07 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

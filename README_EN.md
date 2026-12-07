@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>88</strong> companies · <strong>4838</strong> remote jobs · Updated every 30 min
+  📊 <strong>88</strong> companies · <strong>4833</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Group Product Manager, Core Infrastructure & Reliability | Remote | [View →](https://www.remotejobscan.com/job/9214/group-product-manager-core-infrastructure-reliability/) |
+| Strategic Enterprise Account Executive | Remote | [View →](https://www.remotejobscan.com/job/23202/strategic-enterprise-account-executive/) |
+| Private Clients & Pro Trader Sales | Hybrid | [View →](https://www.remotejobscan.com/job/22243/private-clients-pro-trader-sales/) |
+| Geotechnical Engineer, Data Center Development | Remote | [View →](https://www.remotejobscan.com/job/23200/geotechnical-engineer-data-center-development/) |
+| Controls Engineer, Power Generation & Microgrid | Remote | [View →](https://www.remotejobscan.com/job/23201/controls-engineer-power-generation-microgrid/) |
 | Senior Software Engineer - Platform InfraSec | Canada | Remote | Remote | [View →](https://www.remotejobscan.com/job/23197/senior-software-engineer-platform-infrasec-canada-remote/) |
 | Senior Software Engineer - Platform InfraSec | US | Remote | Remote | [View →](https://www.remotejobscan.com/job/23198/senior-software-engineer-platform-infrasec-us-remote/) |
 | Blockchain & DeFi Partnerships Manager - RWAs (100% REMOTE) | Remote | [View →](https://www.remotejobscan.com/job/23195/blockchain-defi-partnerships-manager-rwas-100-remote/) |
@@ -38,11 +43,6 @@
 | Systems Research Engineer Intern - GPU Programming (Summer 2027) | On-site | [View →](https://www.remotejobscan.com/job/23188/systems-research-engineer-intern-gpu-programming-summer-2027/) |
 | 运营审计 | Remote | [View →](https://www.remotejobscan.com/job/19676/job-19676/) |
 | Risk Control Algorithm Engineer 风控算法工程师 | Remote | [View →](https://www.remotejobscan.com/job/20178/risk-control-algorithm-engineer/) |
-| Technical SEO Manager | Remote | [View →](https://www.remotejobscan.com/job/23183/technical-seo-manager/) |
-| Technical Account Manager Architect - EMEA (France) | Remote | [View →](https://www.remotejobscan.com/job/23184/technical-account-manager-architect-emea-france/) |
-| Senior SRE Engineer 资深SRE工程师 | Remote | [View →](https://www.remotejobscan.com/job/23180/senior-sre-engineer-sre/) |
-| Applied AI Delivery Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23182/applied-ai-delivery-lead/) |
-| Enablement Lead - Tokyo | On-site | [View →](https://www.remotejobscan.com/job/23181/enablement-lead-tokyo/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
