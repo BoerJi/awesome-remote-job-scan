@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>88</strong> companies · <strong>4815</strong> remote jobs · Updated every 30 min
+  📊 <strong>88</strong> companies · <strong>4814</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,7 +23,6 @@
 
 | Position | Location | Details |
 |---|---|---|
-| Group Product Manager, Core Infrastructure & Reliability | Remote | [View →](https://www.remotejobscan.com/job/9214/group-product-manager-core-infrastructure-reliability/) |
 | Strategic Enterprise Account Executive | Remote | [View →](https://www.remotejobscan.com/job/23202/strategic-enterprise-account-executive/) |
 | Private Clients & Pro Trader Sales | Hybrid | [View →](https://www.remotejobscan.com/job/22243/private-clients-pro-trader-sales/) |
 | Geotechnical Engineer, Data Center Development | Remote | [View →](https://www.remotejobscan.com/job/23200/geotechnical-engineer-data-center-development/) |
@@ -43,6 +42,7 @@
 | Systems Research Engineer Intern - GPU Programming (Summer 2027) | On-site | [View →](https://www.remotejobscan.com/job/23188/systems-research-engineer-intern-gpu-programming-summer-2027/) |
 | 运营审计 | Remote | [View →](https://www.remotejobscan.com/job/19676/job-19676/) |
 | Risk Control Algorithm Engineer 风控算法工程师 | Remote | [View →](https://www.remotejobscan.com/job/20178/risk-control-algorithm-engineer/) |
+| Technical SEO Manager | Remote | [View →](https://www.remotejobscan.com/job/23183/technical-seo-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 17:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-07 18:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
