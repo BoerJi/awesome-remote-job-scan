@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4810</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4801</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Sr. Product Marketing Manager, LATAM | Remote | [View →](https://www.remotejobscan.com/job/23394/sr-product-marketing-manager-latam/) |
+| Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | Remote | [View →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
+| Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | Remote | [View →](https://www.remotejobscan.com/job/20338/java-architect/) |
+| Network IT Engineer 网络IT工程师 | Remote | [View →](https://www.remotejobscan.com/job/19785/network-it-engineer-it/) |
 | Institution Growth & Business Management Manager | Remote | [View →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
 | Sr Product Manager, Risk Platform | On-site | [View →](https://www.remotejobscan.com/job/21212/sr-product-manager-risk-platform/) |
 | Head of Channel Partnerships | Hybrid | [View →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
@@ -30,7 +34,6 @@
 | IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
 | Staff Software Engineer, Core AI Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/9316/staff-software-engineer-core-ai-infrastructure/) |
 | Engineering Leader, Agent Kernel | Hybrid | [View →](https://www.remotejobscan.com/job/23263/engineering-leader-agent-kernel/) |
-| Account Executive-Startups (APAC) | Remote | [View →](https://www.remotejobscan.com/job/23251/account-executive-startups-apac/) |
 | Blockchain Investigator, Financial Crimes, US | Hybrid | [View →](https://www.remotejobscan.com/job/23261/blockchain-investigator-financial-crimes-us/) |
 | GTM Strategy & Operations – Specialist Ops Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23262/gtm-strategy-operations-specialist-ops-manager/) |
 | Senior Fullstack Software Engineer, AI Observability & Evals Platform | On-site | [View →](https://www.remotejobscan.com/job/17860/senior-fullstack-software-engineer-ai-observability-evals-platform/) |
@@ -40,7 +43,6 @@
 | Senior Finance Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/23252/senior-finance-engineer/) |
 | Support Delivery Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23254/support-delivery-lead/) |
 | GTM Engineer | Remote | [View →](https://www.remotejobscan.com/job/23257/gtm-engineer/) |
-| Event Design Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23253/event-design-lead/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 06:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 06:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

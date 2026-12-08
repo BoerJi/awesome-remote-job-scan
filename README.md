@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4810</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4801</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 拉美高级产品营销经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23394/sr-product-marketing-manager-latam/) |
+| Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
+| Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20338/java-architect/) |
+| Network IT Engineer 网络IT工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19785/network-it-engineer-it/) |
 | 机构增长与业务管理经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
 | 高级产品经理，风险平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21212/sr-product-manager-risk-platform/) |
 | 渠道合作伙伴负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
@@ -30,7 +34,6 @@
 | IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
 | 核心AI基础设施高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9316/staff-software-engineer-core-ai-infrastructure/) |
 | Agent Kernel工程负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23263/engineering-leader-agent-kernel/) |
-| 亚太区初创企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23251/account-executive-startups-apac/) |
 | 区块链金融犯罪调查员，美国 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23261/blockchain-investigator-financial-crimes-us/) |
 | GTM策略与运营-专家运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23262/gtm-strategy-operations-specialist-ops-manager/) |
 | 高级全栈软件工程师，AI可观测性与评估平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17860/senior-fullstack-software-engineer-ai-observability-evals-platform/) |
@@ -40,7 +43,6 @@
 | 高级财务工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23252/senior-finance-engineer/) |
 | 支持交付主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23254/support-delivery-lead/) |
 | GTM工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23257/gtm-engineer/) |
-| 活动设计主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23253/event-design-lead/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 06:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 06:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
