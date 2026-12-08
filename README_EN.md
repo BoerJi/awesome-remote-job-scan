@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>88</strong> companies · <strong>4816</strong> remote jobs · Updated every 30 min
+  📊 <strong>88</strong> companies · <strong>4820</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Head of Channel Partnerships | Hybrid | [View →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
+| Offensive Security Engineer - AMER | Remote | [View →](https://www.remotejobscan.com/job/23264/offensive-security-engineer-amer/) |
+| IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
+| Staff Software Engineer, Core AI Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/9316/staff-software-engineer-core-ai-infrastructure/) |
+| Engineering Leader, Agent Kernel | Hybrid | [View →](https://www.remotejobscan.com/job/23263/engineering-leader-agent-kernel/) |
+| Account Executive-Startups (APAC) | Remote | [View →](https://www.remotejobscan.com/job/23251/account-executive-startups-apac/) |
 | Blockchain Investigator, Financial Crimes, US | Hybrid | [View →](https://www.remotejobscan.com/job/23261/blockchain-investigator-financial-crimes-us/) |
 | GTM Strategy & Operations – Specialist Ops Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23262/gtm-strategy-operations-specialist-ops-manager/) |
 | Senior Fullstack Software Engineer, AI Observability & Evals Platform | On-site | [View →](https://www.remotejobscan.com/job/17860/senior-fullstack-software-engineer-ai-observability-evals-platform/) |
@@ -35,12 +41,6 @@
 | Event Design Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23253/event-design-lead/) |
 | Deployment Lead - UAE | Hybrid | [View →](https://www.remotejobscan.com/job/23248/deployment-lead-uae/) |
 | Strategic Program Manager, Office of the CRO | Hybrid | [View →](https://www.remotejobscan.com/job/23247/strategic-program-manager-office-of-the-cro/) |
-| Senior Manager, Global Events | Remote | [View →](https://www.remotejobscan.com/job/23249/senior-manager-global-events/) |
-| Business Development Representative, Commercial | Hybrid | [View →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
-| Software Engineer I, Backend (Edge Traffic) | Remote | [View →](https://www.remotejobscan.com/job/23245/software-engineer-i-backend-edge-traffic/) |
-| Director of Sales (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/23243/director-of-sales-emea/) |
-| Enterprise Account Manager (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/23244/enterprise-account-manager-emea/) |
-| Senior Program Manager, Enterprise Technology & AI | Remote | [View →](https://www.remotejobscan.com/job/23242/senior-program-manager-enterprise-technology-ai/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -143,6 +143,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 02:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 02:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

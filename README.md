@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>88</strong> 家公司 · <strong>4816</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>88</strong> 家公司 · <strong>4820</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 渠道合作伙伴负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
+| 攻击性安全工程师 - AMER | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23264/offensive-security-engineer-amer/) |
+| IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
+| 核心AI基础设施高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9316/staff-software-engineer-core-ai-infrastructure/) |
+| Agent Kernel工程负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23263/engineering-leader-agent-kernel/) |
+| 亚太区初创企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23251/account-executive-startups-apac/) |
 | 区块链金融犯罪调查员，美国 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23261/blockchain-investigator-financial-crimes-us/) |
 | GTM策略与运营-专家运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23262/gtm-strategy-operations-specialist-ops-manager/) |
 | 高级全栈软件工程师，AI可观测性与评估平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17860/senior-fullstack-software-engineer-ai-observability-evals-platform/) |
@@ -35,12 +41,6 @@
 | 活动设计主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23253/event-design-lead/) |
 | 部署主管 - 阿联酋 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23248/deployment-lead-uae/) |
 | 首席运营官办公室战略项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23247/strategic-program-manager-office-of-the-cro/) |
-| 全球活动高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23249/senior-manager-global-events/) |
-| 商业开发代表，商业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
-| 软件工程师I，后端（边缘流量） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23245/software-engineer-i-backend-edge-traffic/) |
-| 欧洲、中东、非洲区销售总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23243/director-of-sales-emea/) |
-| 欧洲、中东、非洲地区企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23244/enterprise-account-manager-emea/) |
-| 高级项目经理，企业技术与人工智能 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23242/senior-program-manager-enterprise-technology-ai/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -143,6 +143,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 02:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 02:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
