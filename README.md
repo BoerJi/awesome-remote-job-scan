@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>89</strong> 家公司 · <strong>4849</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>88</strong> 家公司 · <strong>4816</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,30 +23,29 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
-| 企业传播总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7913/corporate-communications-director/) |
-| 企业发言人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7912/corporate-spokesperson/) |
-| 社区运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7911/community-operation/) |
-| 研究与投资实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7910/research-investment-internship/) |
-| 内容编辑/SEO专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7909/content-editorseo-specialist/) |
-| 全球营销经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7908/global-marketing-manager/) |
-| 社区专员/经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
-| 创意文案撰稿人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7906/creative-copywriter/) |
-| 数据仓库工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7905/data-warehouse-engineer/) |
-| 高级深度学习工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7904/senior-deep-learning-engineer/) |
-| 研究分析师实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7903/research-analyst-intern/) |
-| 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7902/trading-product-manager/) |
-| 业务拓展与战略合作伙伴经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7901/business-development-and-strategic-partnership-manager/) |
-| 客户服务代表（英文） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7900/customer-service-representative-english/) |
-| 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
-| 业务发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7897/head-of-business-development/) |
-| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
-| 机构客户增长经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7895/institutional-clients-growth-manager/) |
-| 数据产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7894/data-product-manager/) |
+| 区块链金融犯罪调查员，美国 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23261/blockchain-investigator-financial-crimes-us/) |
+| GTM策略与运营-专家运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23262/gtm-strategy-operations-specialist-ops-manager/) |
+| 高级全栈软件工程师，AI可观测性与评估平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17860/senior-fullstack-software-engineer-ai-observability-evals-platform/) |
+| RevOps业务自动化经理（AI工作流与GTM系统） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23260/manager-revops-business-automation-ai-workflows-gtm-systems/) |
+| 企业业务发展代表，西部 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23256/enterprise-business-development-representative-west/) |
+| 高级IT自动化工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9259/senior-it-automation-engineer/) |
+| 高级财务工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23252/senior-finance-engineer/) |
+| 支持交付主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23254/support-delivery-lead/) |
+| GTM工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23257/gtm-engineer/) |
+| 活动设计主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23253/event-design-lead/) |
+| 部署主管 - 阿联酋 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23248/deployment-lead-uae/) |
+| 首席运营官办公室战略项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23247/strategic-program-manager-office-of-the-cro/) |
+| 全球活动高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23249/senior-manager-global-events/) |
+| 商业开发代表，商业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
+| 软件工程师I，后端（边缘流量） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23245/software-engineer-i-backend-edge-traffic/) |
+| 欧洲、中东、非洲区销售总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23243/director-of-sales-emea/) |
+| 欧洲、中东、非洲地区企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23244/enterprise-account-manager-emea/) |
+| 高级项目经理，企业技术与人工智能 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23242/senior-program-manager-enterprise-technology-ai/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 已收录公司（89 家）
+## 🏢 已收录公司（88 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
@@ -59,7 +58,6 @@
 | <img src="images/ashby.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Ashby"> | <a href="https://www.ashbyhq.com">Ashby</a> | [查看职位 →](https://www.remotejobscan.com/?company=ashby) |
 | <img src="images/aster.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aster"> | <a href="https://asterdex.com">Aster</a> | [查看职位 →](https://www.remotejobscan.com/?company=aster) |
 | <img src="images/binance.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Binance"> | <a href="https://www.binance.com">Binance</a> | [查看职位 →](https://www.remotejobscan.com/?company=binance) |
-| <img src="images/bingx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BingX"> | <a href="https://bingx.com/">BingX</a> | [查看职位 →](https://www.remotejobscan.com/?company=bingx) |
 | <img src="images/bitget.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bitget"> | <a href="https://www.bitget.com/">Bitget</a> | [查看职位 →](https://www.remotejobscan.com/?company=bitget) |
 | <img src="images/bnb-chain.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BNB Chain"> | <a href="https://www.bnbchain.org">BNB Chain</a> | [查看职位 →](https://www.remotejobscan.com/?company=bnb-chain) |
 | <img src="images/bybit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bybit"> | <a href="https://bybitglobal.com/">Bybit</a> | [查看职位 →](https://www.remotejobscan.com/?company=bybit) |
@@ -145,6 +143,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 01:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 01:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
