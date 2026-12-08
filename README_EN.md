@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4794</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4790</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Manager, Finance Systems & Automation (Relocation to HK) | Hybrid | [View →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-automation-relocation-to-hk/) |
+| Senior Development Engineer - Compliance Platform 高级开发工程师-合规平台 | Remote | [View →](https://www.remotejobscan.com/job/20336/senior-development-engineer-compliance-platform/) |
+| Senior Development Engineer - Compliance Case Disposal Direction 高级开发工程师-合规案件处置方向 | Remote | [View →](https://www.remotejobscan.com/job/20342/senior-development-engineer-compliance-case-disposal-direction/) |
 | Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
 | Sr. Product Marketing Manager, LATAM | Remote | [View →](https://www.remotejobscan.com/job/23394/sr-product-marketing-manager-latam/) |
 | Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | Remote | [View →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
@@ -40,9 +43,6 @@
 | Senior Fullstack Software Engineer, AI Observability & Evals Platform | On-site | [View →](https://www.remotejobscan.com/job/17860/senior-fullstack-software-engineer-ai-observability-evals-platform/) |
 | Manager, RevOps Business Automation (AI Workflows & GTM Systems) | Remote | [View →](https://www.remotejobscan.com/job/23260/manager-revops-business-automation-ai-workflows-gtm-systems/) |
 | Enterprise Business Development Representative, West | Remote | [View →](https://www.remotejobscan.com/job/23256/enterprise-business-development-representative-west/) |
-| Senior IT Automation Engineer | Remote | [View →](https://www.remotejobscan.com/job/9259/senior-it-automation-engineer/) |
-| Senior Finance Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/23252/senior-finance-engineer/) |
-| Support Delivery Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23254/support-delivery-lead/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
