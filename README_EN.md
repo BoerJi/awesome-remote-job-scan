@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4684</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4654</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Data Analytics Engineer | Remote | [View →](https://www.remotejobscan.com/job/23450/data-analytics-engineer/) |
+| Product Manager II, Prime Onchain | Remote | [View →](https://www.remotejobscan.com/job/20253/product-manager-ii-prime-onchain/) |
 | Senior Manager, Finance Systems (NetSuite) & Automation (Relocation to HK) | Hybrid | [View →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
 | Senior Manager, Finance Systems (NetSuite) & Automation | Hybrid | [View →](https://www.remotejobscan.com/job/23401/senior-manager-finance-systems-netsuite-automation/) |
 | BGW Flutter Engineer 客户端Flutter开发 | Remote | [View →](https://www.remotejobscan.com/job/7373/bgw-flutter-engineer-flutter/) |
@@ -40,8 +42,6 @@
 | Head of Channel Partnerships | Hybrid | [View →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
 | Offensive Security Engineer - AMER | Remote | [View →](https://www.remotejobscan.com/job/23264/offensive-security-engineer-amer/) |
 | IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
-| Staff Software Engineer, Core AI Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/9316/staff-software-engineer-core-ai-infrastructure/) |
-| Engineering Leader, Agent Kernel | Hybrid | [View →](https://www.remotejobscan.com/job/23263/engineering-leader-agent-kernel/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
