@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>88</strong> companies · <strong>4816</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4810</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Institution Growth & Business Management Manager | Remote | [View →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
+| Sr Product Manager, Risk Platform | On-site | [View →](https://www.remotejobscan.com/job/21212/sr-product-manager-risk-platform/) |
 | Head of Channel Partnerships | Hybrid | [View →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
 | Offensive Security Engineer - AMER | Remote | [View →](https://www.remotejobscan.com/job/23264/offensive-security-engineer-amer/) |
 | IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
@@ -39,13 +41,11 @@
 | Support Delivery Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23254/support-delivery-lead/) |
 | GTM Engineer | Remote | [View →](https://www.remotejobscan.com/job/23257/gtm-engineer/) |
 | Event Design Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23253/event-design-lead/) |
-| Deployment Lead - UAE | Hybrid | [View →](https://www.remotejobscan.com/job/23248/deployment-lead-uae/) |
-| Strategic Program Manager, Office of the CRO | Hybrid | [View →](https://www.remotejobscan.com/job/23247/strategic-program-manager-office-of-the-cro/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（88 companies）
+## 🏢 Companies Tracked（98 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -54,12 +54,15 @@
 | <img src="images/affirm.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Affirm"> | <a href="https://www.affirm.com">Affirm</a> | [View jobs →](https://www.remotejobscan.com/?company=affirm) |
 | <img src="images/alchemy.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Alchemy"> | <a href="https://www.alchemy.com/">Alchemy</a> | [View jobs →](https://www.remotejobscan.com/?company=alchemy) |
 | <img src="images/alpaca.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Alpaca"> | <a href="https://alpaca.markets">Alpaca</a> | [View jobs →](https://www.remotejobscan.com/?company=alpaca) |
+| <img src="images/animoca-brands.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Animoca Brands"> | <a href="https://www.animocabrands.com">Animoca Brands</a> | [View jobs →](https://www.remotejobscan.com/?company=animoca-brands) |
 | <img src="images/aptos-labs.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aptos Labs"> | <a href="https://aptoslabs.com/">Aptos Labs</a> | [View jobs →](https://www.remotejobscan.com/?company=aptos-labs) |
+| <img src="images/arize-ai.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Arize AI"> | <a href="https://arize.com">Arize AI</a> | [View jobs →](https://www.remotejobscan.com/?company=arize-ai) |
 | <img src="images/ashby.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Ashby"> | <a href="https://www.ashbyhq.com">Ashby</a> | [View jobs →](https://www.remotejobscan.com/?company=ashby) |
 | <img src="images/aster.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aster"> | <a href="https://asterdex.com">Aster</a> | [View jobs →](https://www.remotejobscan.com/?company=aster) |
 | <img src="images/binance.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Binance"> | <a href="https://www.binance.com">Binance</a> | [View jobs →](https://www.remotejobscan.com/?company=binance) |
 | <img src="images/bitget.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bitget"> | <a href="https://www.bitget.com/">Bitget</a> | [View jobs →](https://www.remotejobscan.com/?company=bitget) |
 | <img src="images/bnb-chain.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BNB Chain"> | <a href="https://www.bnbchain.org">BNB Chain</a> | [View jobs →](https://www.remotejobscan.com/?company=bnb-chain) |
+| <img src="images/btse.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BTSE"> | <a href="https://www.btse.com">BTSE</a> | [View jobs →](https://www.remotejobscan.com/?company=btse) |
 | <img src="images/bybit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bybit"> | <a href="https://bybitglobal.com/">Bybit</a> | [View jobs →](https://www.remotejobscan.com/?company=bybit) |
 | <img src="images/certik.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CertiK"> | <a href="https://www.certik.com/">CertiK</a> | [View jobs →](https://www.remotejobscan.com/?company=certik) |
 | <img src="images/chainalysis.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Chainalysis"> | <a href="https://www.chainalysis.com">Chainalysis</a> | [View jobs →](https://www.remotejobscan.com/?company=chainalysis) |
@@ -72,13 +75,16 @@
 | <img src="images/coinex.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CoinEx"> | <a href="https://www.coinex.com">CoinEx</a> | [View jobs →](https://www.remotejobscan.com/?company=coinex) |
 | <img src="images/coinmarketcap.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CoinMarketCap"> | <a href="https://coinmarketcap.com">CoinMarketCap</a> | [View jobs →](https://www.remotejobscan.com/?company=coinmarketcap) |
 | <img src="images/coins-ph.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="coins.ph"> | <a href="https://www.coins.ph">coins.ph</a> | [View jobs →](https://www.remotejobscan.com/?company=coins-ph) |
+| <img src="images/cresta.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cresta"> | <a href="https://cresta.com">Cresta</a> | [View jobs →](https://www.remotejobscan.com/?company=cresta) |
 | <img src="images/cribl.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cribl"> | <a href="https://cribl.io">Cribl</a> | [View jobs →](https://www.remotejobscan.com/?company=cribl) |
 | <img src="images/crypto-com.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="crypto.com"> | <a href="https://crypto.com/">crypto.com</a> | [View jobs →](https://www.remotejobscan.com/?company=crypto-com) |
 | <img src="images/databricks.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Databricks"> | <a href="https://www.databricks.com">Databricks</a> | [View jobs →](https://www.remotejobscan.com/?company=databricks) |
 | <img src="images/deepgram.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Deepgram"> | <a href="https://deepgram.com">Deepgram</a> | [View jobs →](https://www.remotejobscan.com/?company=deepgram) |
 | <img src="images/digifinex.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="DigiFinex"> | <a href="https://www.digifinex.com">DigiFinex</a> | [View jobs →](https://www.remotejobscan.com/?company=digifinex) |
 | <img src="images/docker.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Docker"> | <a href="https://www.docker.com">Docker</a> | [View jobs →](https://www.remotejobscan.com/?company=docker) |
+| <img src="images/e2b.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="E2B"> | <a href="https://e2b.dev">E2B</a> | [View jobs →](https://www.remotejobscan.com/?company=e2b) |
 | <img src="images/elevenlabs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="ElevenLabs"> | <a href="https://elevenlabs.io/">ElevenLabs</a> | [View jobs →](https://www.remotejobscan.com/?company=elevenlabs) |
+| <img src="images/fireworks-ai.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Fireworks AI"> | <a href="https://fireworks.ai">Fireworks AI</a> | [View jobs →](https://www.remotejobscan.com/?company=fireworks-ai) |
 | <img src="images/gate.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Gate"> | <a href="https://www.gate.com/">Gate</a> | [View jobs →](https://www.remotejobscan.com/?company=gate) |
 | <img src="images/gauntlet.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Gauntlet"> | <a href="https://www.gauntlet.xyz/">Gauntlet</a> | [View jobs →](https://www.remotejobscan.com/?company=gauntlet) |
 | <img src="images/gemini.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Gemini"> | <a href="https://www.gemini.com/">Gemini</a> | [View jobs →](https://www.remotejobscan.com/?company=gemini) |
@@ -108,6 +114,7 @@
 | <img src="images/op-labs.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OP Labs"> | <a href="https://www.optimism.io/">OP Labs</a> | [View jobs →](https://www.remotejobscan.com/?company=op-labs) |
 | <img src="images/openai.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OpenAI"> | <a href="https://openai.com/">OpenAI</a> | [View jobs →](https://www.remotejobscan.com/?company=openai) |
 | <img src="images/openrouter.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OpenRouter"> | <a href="https://openrouter.ai">OpenRouter</a> | [View jobs →](https://www.remotejobscan.com/?company=openrouter) |
+| <img src="images/orderly.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Orderly"> | <a href="https://orderly.network">Orderly</a> | [View jobs →](https://www.remotejobscan.com/?company=orderly) |
 | <img src="images/paxos.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="PAXOS"> | <a href="https://www.paxos.com">PAXOS</a> | [View jobs →](https://www.remotejobscan.com/?company=paxos) |
 | <img src="images/perplexity.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Perplexity"> | <a href="https://www.perplexity.ai/">Perplexity</a> | [View jobs →](https://www.remotejobscan.com/?company=perplexity) |
 | <img src="images/phantom.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Phantom"> | <a href="https://phantom.com/">Phantom</a> | [View jobs →](https://www.remotejobscan.com/?company=phantom) |
@@ -115,15 +122,18 @@
 | <img src="images/polygon-labs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Polygon Labs"> | <a href="https://polygon.technology">Polygon Labs</a> | [View jobs →](https://www.remotejobscan.com/?company=polygon-labs) |
 | <img src="images/predict.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Predict"> | <a href="https://predict.fun">Predict</a> | [View jobs →](https://www.remotejobscan.com/?company=predict) |
 | <img src="images/qdrant.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Qdrant"> | <a href="https://qdrant.tech">Qdrant</a> | [View jobs →](https://www.remotejobscan.com/?company=qdrant) |
+| <img src="images/reap.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Reap"> | <a href="https://www.reap.global">Reap</a> | [View jobs →](https://www.remotejobscan.com/?company=reap) |
 | <img src="images/replit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Replit"> | <a href="https://replit.com/">Replit</a> | [View jobs →](https://www.remotejobscan.com/?company=replit) |
 | <img src="images/rescale.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Rescale"> | <a href="https://rescale.com">Rescale</a> | [View jobs →](https://www.remotejobscan.com/?company=rescale) |
 | <img src="images/runpod.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Runpod"> | <a href="https://www.runpod.io">Runpod</a> | [View jobs →](https://www.remotejobscan.com/?company=runpod) |
+| <img src="images/sambanova.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="SambaNova"> | <a href="https://sambanova.ai">SambaNova</a> | [View jobs →](https://www.remotejobscan.com/?company=sambanova) |
 | <img src="images/sardine.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Sardine"> | <a href="https://www.sardine.ai">Sardine</a> | [View jobs →](https://www.remotejobscan.com/?company=sardine) |
 | <img src="images/solana-foundation.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Solana Foundation"> | <a href="https://solana.org/">Solana Foundation</a> | [View jobs →](https://www.remotejobscan.com/?company=solana-foundation) |
 | <img src="images/sui.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Sui"> | <a href="https://www.sui.io">Sui</a> | [View jobs →](https://www.remotejobscan.com/?company=sui) |
 | <img src="images/supabase.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Supabase"> | <a href="https://supabase.com">Supabase</a> | [View jobs →](https://www.remotejobscan.com/?company=supabase) |
 | <img src="images/synthesia.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Synthesia"> | <a href="https://www.synthesia.io">Synthesia</a> | [View jobs →](https://www.remotejobscan.com/?company=synthesia) |
 | <img src="images/tailscale.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Tailscale"> | <a href="https://tailscale.com">Tailscale</a> | [View jobs →](https://www.remotejobscan.com/?company=tailscale) |
+| <img src="images/tempo.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Tempo"> | <a href="https://tempo.xyz">Tempo</a> | [View jobs →](https://www.remotejobscan.com/?company=tempo) |
 | <img src="images/temporal.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Temporal"> | <a href="https://temporal.io">Temporal</a> | [View jobs →](https://www.remotejobscan.com/?company=temporal) |
 | <img src="images/tether.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Tether"> | <a href="https://tether.to">Tether</a> | [View jobs →](https://www.remotejobscan.com/?company=tether) |
 | <img src="images/together-ai.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Together AI"> | <a href="https://www.together.ai/">Together AI</a> | [View jobs →](https://www.remotejobscan.com/?company=together-ai) |
@@ -143,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 04:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 04:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

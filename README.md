@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>88</strong> 家公司 · <strong>4816</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4810</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 机构增长与业务管理经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
+| 高级产品经理，风险平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21212/sr-product-manager-risk-platform/) |
 | 渠道合作伙伴负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
 | 攻击性安全工程师 - AMER | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23264/offensive-security-engineer-amer/) |
 | IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
@@ -39,13 +41,11 @@
 | 支持交付主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23254/support-delivery-lead/) |
 | GTM工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23257/gtm-engineer/) |
 | 活动设计主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23253/event-design-lead/) |
-| 部署主管 - 阿联酋 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23248/deployment-lead-uae/) |
-| 首席运营官办公室战略项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23247/strategic-program-manager-office-of-the-cro/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 已收录公司（88 家）
+## 🏢 已收录公司（98 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
@@ -54,12 +54,15 @@
 | <img src="images/affirm.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Affirm"> | <a href="https://www.affirm.com">Affirm</a> | [查看职位 →](https://www.remotejobscan.com/?company=affirm) |
 | <img src="images/alchemy.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Alchemy"> | <a href="https://www.alchemy.com/">Alchemy</a> | [查看职位 →](https://www.remotejobscan.com/?company=alchemy) |
 | <img src="images/alpaca.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Alpaca"> | <a href="https://alpaca.markets">Alpaca</a> | [查看职位 →](https://www.remotejobscan.com/?company=alpaca) |
+| <img src="images/animoca-brands.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Animoca Brands"> | <a href="https://www.animocabrands.com">Animoca Brands</a> | [查看职位 →](https://www.remotejobscan.com/?company=animoca-brands) |
 | <img src="images/aptos-labs.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aptos Labs"> | <a href="https://aptoslabs.com/">Aptos Labs</a> | [查看职位 →](https://www.remotejobscan.com/?company=aptos-labs) |
+| <img src="images/arize-ai.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Arize AI"> | <a href="https://arize.com">Arize AI</a> | [查看职位 →](https://www.remotejobscan.com/?company=arize-ai) |
 | <img src="images/ashby.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Ashby"> | <a href="https://www.ashbyhq.com">Ashby</a> | [查看职位 →](https://www.remotejobscan.com/?company=ashby) |
 | <img src="images/aster.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aster"> | <a href="https://asterdex.com">Aster</a> | [查看职位 →](https://www.remotejobscan.com/?company=aster) |
 | <img src="images/binance.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Binance"> | <a href="https://www.binance.com">Binance</a> | [查看职位 →](https://www.remotejobscan.com/?company=binance) |
 | <img src="images/bitget.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bitget"> | <a href="https://www.bitget.com/">Bitget</a> | [查看职位 →](https://www.remotejobscan.com/?company=bitget) |
 | <img src="images/bnb-chain.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BNB Chain"> | <a href="https://www.bnbchain.org">BNB Chain</a> | [查看职位 →](https://www.remotejobscan.com/?company=bnb-chain) |
+| <img src="images/btse.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BTSE"> | <a href="https://www.btse.com">BTSE</a> | [查看职位 →](https://www.remotejobscan.com/?company=btse) |
 | <img src="images/bybit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bybit"> | <a href="https://bybitglobal.com/">Bybit</a> | [查看职位 →](https://www.remotejobscan.com/?company=bybit) |
 | <img src="images/certik.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CertiK"> | <a href="https://www.certik.com/">CertiK</a> | [查看职位 →](https://www.remotejobscan.com/?company=certik) |
 | <img src="images/chainalysis.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Chainalysis"> | <a href="https://www.chainalysis.com">Chainalysis</a> | [查看职位 →](https://www.remotejobscan.com/?company=chainalysis) |
@@ -72,13 +75,16 @@
 | <img src="images/coinex.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CoinEx"> | <a href="https://www.coinex.com">CoinEx</a> | [查看职位 →](https://www.remotejobscan.com/?company=coinex) |
 | <img src="images/coinmarketcap.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CoinMarketCap"> | <a href="https://coinmarketcap.com">CoinMarketCap</a> | [查看职位 →](https://www.remotejobscan.com/?company=coinmarketcap) |
 | <img src="images/coins-ph.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="coins.ph"> | <a href="https://www.coins.ph">coins.ph</a> | [查看职位 →](https://www.remotejobscan.com/?company=coins-ph) |
+| <img src="images/cresta.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cresta"> | <a href="https://cresta.com">Cresta</a> | [查看职位 →](https://www.remotejobscan.com/?company=cresta) |
 | <img src="images/cribl.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cribl"> | <a href="https://cribl.io">Cribl</a> | [查看职位 →](https://www.remotejobscan.com/?company=cribl) |
 | <img src="images/crypto-com.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="crypto.com"> | <a href="https://crypto.com/">crypto.com</a> | [查看职位 →](https://www.remotejobscan.com/?company=crypto-com) |
 | <img src="images/databricks.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Databricks"> | <a href="https://www.databricks.com">Databricks</a> | [查看职位 →](https://www.remotejobscan.com/?company=databricks) |
 | <img src="images/deepgram.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Deepgram"> | <a href="https://deepgram.com">Deepgram</a> | [查看职位 →](https://www.remotejobscan.com/?company=deepgram) |
 | <img src="images/digifinex.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="DigiFinex"> | <a href="https://www.digifinex.com">DigiFinex</a> | [查看职位 →](https://www.remotejobscan.com/?company=digifinex) |
 | <img src="images/docker.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Docker"> | <a href="https://www.docker.com">Docker</a> | [查看职位 →](https://www.remotejobscan.com/?company=docker) |
+| <img src="images/e2b.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="E2B"> | <a href="https://e2b.dev">E2B</a> | [查看职位 →](https://www.remotejobscan.com/?company=e2b) |
 | <img src="images/elevenlabs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="ElevenLabs"> | <a href="https://elevenlabs.io/">ElevenLabs</a> | [查看职位 →](https://www.remotejobscan.com/?company=elevenlabs) |
+| <img src="images/fireworks-ai.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Fireworks AI"> | <a href="https://fireworks.ai">Fireworks AI</a> | [查看职位 →](https://www.remotejobscan.com/?company=fireworks-ai) |
 | <img src="images/gate.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Gate"> | <a href="https://www.gate.com/">Gate</a> | [查看职位 →](https://www.remotejobscan.com/?company=gate) |
 | <img src="images/gauntlet.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Gauntlet"> | <a href="https://www.gauntlet.xyz/">Gauntlet</a> | [查看职位 →](https://www.remotejobscan.com/?company=gauntlet) |
 | <img src="images/gemini.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Gemini"> | <a href="https://www.gemini.com/">Gemini</a> | [查看职位 →](https://www.remotejobscan.com/?company=gemini) |
@@ -108,6 +114,7 @@
 | <img src="images/op-labs.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OP Labs"> | <a href="https://www.optimism.io/">OP Labs</a> | [查看职位 →](https://www.remotejobscan.com/?company=op-labs) |
 | <img src="images/openai.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OpenAI"> | <a href="https://openai.com/">OpenAI</a> | [查看职位 →](https://www.remotejobscan.com/?company=openai) |
 | <img src="images/openrouter.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OpenRouter"> | <a href="https://openrouter.ai">OpenRouter</a> | [查看职位 →](https://www.remotejobscan.com/?company=openrouter) |
+| <img src="images/orderly.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Orderly"> | <a href="https://orderly.network">Orderly</a> | [查看职位 →](https://www.remotejobscan.com/?company=orderly) |
 | <img src="images/paxos.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="PAXOS"> | <a href="https://www.paxos.com">PAXOS</a> | [查看职位 →](https://www.remotejobscan.com/?company=paxos) |
 | <img src="images/perplexity.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Perplexity"> | <a href="https://www.perplexity.ai/">Perplexity</a> | [查看职位 →](https://www.remotejobscan.com/?company=perplexity) |
 | <img src="images/phantom.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Phantom"> | <a href="https://phantom.com/">Phantom</a> | [查看职位 →](https://www.remotejobscan.com/?company=phantom) |
@@ -115,15 +122,18 @@
 | <img src="images/polygon-labs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Polygon Labs"> | <a href="https://polygon.technology">Polygon Labs</a> | [查看职位 →](https://www.remotejobscan.com/?company=polygon-labs) |
 | <img src="images/predict.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Predict"> | <a href="https://predict.fun">Predict</a> | [查看职位 →](https://www.remotejobscan.com/?company=predict) |
 | <img src="images/qdrant.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Qdrant"> | <a href="https://qdrant.tech">Qdrant</a> | [查看职位 →](https://www.remotejobscan.com/?company=qdrant) |
+| <img src="images/reap.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Reap"> | <a href="https://www.reap.global">Reap</a> | [查看职位 →](https://www.remotejobscan.com/?company=reap) |
 | <img src="images/replit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Replit"> | <a href="https://replit.com/">Replit</a> | [查看职位 →](https://www.remotejobscan.com/?company=replit) |
 | <img src="images/rescale.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Rescale"> | <a href="https://rescale.com">Rescale</a> | [查看职位 →](https://www.remotejobscan.com/?company=rescale) |
 | <img src="images/runpod.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Runpod"> | <a href="https://www.runpod.io">Runpod</a> | [查看职位 →](https://www.remotejobscan.com/?company=runpod) |
+| <img src="images/sambanova.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="SambaNova"> | <a href="https://sambanova.ai">SambaNova</a> | [查看职位 →](https://www.remotejobscan.com/?company=sambanova) |
 | <img src="images/sardine.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Sardine"> | <a href="https://www.sardine.ai">Sardine</a> | [查看职位 →](https://www.remotejobscan.com/?company=sardine) |
 | <img src="images/solana-foundation.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Solana Foundation"> | <a href="https://solana.org/">Solana Foundation</a> | [查看职位 →](https://www.remotejobscan.com/?company=solana-foundation) |
 | <img src="images/sui.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Sui"> | <a href="https://www.sui.io">Sui</a> | [查看职位 →](https://www.remotejobscan.com/?company=sui) |
 | <img src="images/supabase.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Supabase"> | <a href="https://supabase.com">Supabase</a> | [查看职位 →](https://www.remotejobscan.com/?company=supabase) |
 | <img src="images/synthesia.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Synthesia"> | <a href="https://www.synthesia.io">Synthesia</a> | [查看职位 →](https://www.remotejobscan.com/?company=synthesia) |
 | <img src="images/tailscale.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Tailscale"> | <a href="https://tailscale.com">Tailscale</a> | [查看职位 →](https://www.remotejobscan.com/?company=tailscale) |
+| <img src="images/tempo.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Tempo"> | <a href="https://tempo.xyz">Tempo</a> | [查看职位 →](https://www.remotejobscan.com/?company=tempo) |
 | <img src="images/temporal.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Temporal"> | <a href="https://temporal.io">Temporal</a> | [查看职位 →](https://www.remotejobscan.com/?company=temporal) |
 | <img src="images/tether.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Tether"> | <a href="https://tether.to">Tether</a> | [查看职位 →](https://www.remotejobscan.com/?company=tether) |
 | <img src="images/together-ai.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Together AI"> | <a href="https://www.together.ai/">Together AI</a> | [查看职位 →](https://www.remotejobscan.com/?company=together-ai) |
@@ -143,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 04:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 04:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
