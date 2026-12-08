@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4765</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4764</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Lead / Expert, Ecosystem Growth | On-site | [View →](https://www.remotejobscan.com/job/18873/lead-expert-ecosystem-growth/) |
 | Senior Manager, Finance Systems (NetSuite) & Automation (Relocation to HK) | Hybrid | [View →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
 | Senior Manager, Finance Systems (NetSuite) & Automation | Hybrid | [View →](https://www.remotejobscan.com/job/23401/senior-manager-finance-systems-netsuite-automation/) |
 | BGW Flutter Engineer 客户端Flutter开发 | Remote | [View →](https://www.remotejobscan.com/job/7373/bgw-flutter-engineer-flutter/) |
@@ -41,7 +42,6 @@
 | Offensive Security Engineer - AMER | Remote | [View →](https://www.remotejobscan.com/job/23264/offensive-security-engineer-amer/) |
 | IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
 | Staff Software Engineer, Core AI Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/9316/staff-software-engineer-core-ai-infrastructure/) |
-| Engineering Leader, Agent Kernel | Hybrid | [View →](https://www.remotejobscan.com/job/23263/engineering-leader-agent-kernel/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 12:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 12:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
