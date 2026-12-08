@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4789</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4776</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,10 +23,14 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
-| 高级经理，财务系统与自动化（调任至香港） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-automation-relocation-to-hk/) |
+| 高级经理，财务系统（NetSuite）与自动化（迁往香港） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
+| 高级经理，财务系统（NetSuite）与自动化 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23401/senior-manager-finance-systems-netsuite-automation/) |
+| BGW Flutter Engineer 客户端Flutter开发 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7373/bgw-flutter-engineer-flutter/) |
 | Senior Development Engineer - Compliance Platform 高级开发工程师-合规平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20336/senior-development-engineer-compliance-platform/) |
 | Senior Development Engineer - Compliance Case Disposal Direction 高级开发工程师-合规案件处置方向 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20342/senior-development-engineer-compliance-case-disposal-direction/) |
+| Java Engineer java工程师-合规站点交付方向 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20340/java-engineer-java/) |
 | Derivatives Product Manager 衍生品产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
+| 市场合规负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
 | 拉美高级产品营销经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23394/sr-product-marketing-manager-latam/) |
 | Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
 | Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20338/java-architect/) |
@@ -38,11 +42,6 @@
 | IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
 | 核心AI基础设施高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9316/staff-software-engineer-core-ai-infrastructure/) |
 | Agent Kernel工程负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23263/engineering-leader-agent-kernel/) |
-| 区块链金融犯罪调查员，美国 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23261/blockchain-investigator-financial-crimes-us/) |
-| GTM策略与运营-专家运营经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23262/gtm-strategy-operations-specialist-ops-manager/) |
-| 高级全栈软件工程师，AI可观测性与评估平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17860/senior-fullstack-software-engineer-ai-observability-evals-platform/) |
-| RevOps业务自动化经理（AI工作流与GTM系统） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23260/manager-revops-business-automation-ai-workflows-gtm-systems/) |
-| 企业业务发展代表，西部 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23256/enterprise-business-development-representative-west/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 10:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 10:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

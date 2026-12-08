@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4789</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4776</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,10 +23,14 @@
 
 | Position | Location | Details |
 |---|---|---|
-| Senior Manager, Finance Systems & Automation (Relocation to HK) | Hybrid | [View →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-automation-relocation-to-hk/) |
+| Senior Manager, Finance Systems (NetSuite) & Automation (Relocation to HK) | Hybrid | [View →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
+| Senior Manager, Finance Systems (NetSuite) & Automation | Hybrid | [View →](https://www.remotejobscan.com/job/23401/senior-manager-finance-systems-netsuite-automation/) |
+| BGW Flutter Engineer 客户端Flutter开发 | Remote | [View →](https://www.remotejobscan.com/job/7373/bgw-flutter-engineer-flutter/) |
 | Senior Development Engineer - Compliance Platform 高级开发工程师-合规平台 | Remote | [View →](https://www.remotejobscan.com/job/20336/senior-development-engineer-compliance-platform/) |
 | Senior Development Engineer - Compliance Case Disposal Direction 高级开发工程师-合规案件处置方向 | Remote | [View →](https://www.remotejobscan.com/job/20342/senior-development-engineer-compliance-case-disposal-direction/) |
+| Java Engineer java工程师-合规站点交付方向 | Remote | [View →](https://www.remotejobscan.com/job/20340/java-engineer-java/) |
 | Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
+| Head of Marketing Compliance | Remote | [View →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
 | Sr. Product Marketing Manager, LATAM | Remote | [View →](https://www.remotejobscan.com/job/23394/sr-product-marketing-manager-latam/) |
 | Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | Remote | [View →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
 | Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | Remote | [View →](https://www.remotejobscan.com/job/20338/java-architect/) |
@@ -38,11 +42,6 @@
 | IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
 | Staff Software Engineer, Core AI Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/9316/staff-software-engineer-core-ai-infrastructure/) |
 | Engineering Leader, Agent Kernel | Hybrid | [View →](https://www.remotejobscan.com/job/23263/engineering-leader-agent-kernel/) |
-| Blockchain Investigator, Financial Crimes, US | Hybrid | [View →](https://www.remotejobscan.com/job/23261/blockchain-investigator-financial-crimes-us/) |
-| GTM Strategy & Operations – Specialist Ops Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23262/gtm-strategy-operations-specialist-ops-manager/) |
-| Senior Fullstack Software Engineer, AI Observability & Evals Platform | On-site | [View →](https://www.remotejobscan.com/job/17860/senior-fullstack-software-engineer-ai-observability-evals-platform/) |
-| Manager, RevOps Business Automation (AI Workflows & GTM Systems) | Remote | [View →](https://www.remotejobscan.com/job/23260/manager-revops-business-automation-ai-workflows-gtm-systems/) |
-| Enterprise Business Development Representative, West | Remote | [View →](https://www.remotejobscan.com/job/23256/enterprise-business-development-representative-west/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
