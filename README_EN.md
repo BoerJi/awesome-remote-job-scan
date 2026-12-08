@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4798</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4794</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
 | Sr. Product Marketing Manager, LATAM | Remote | [View →](https://www.remotejobscan.com/job/23394/sr-product-marketing-manager-latam/) |
 | Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | Remote | [View →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
 | Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | Remote | [View →](https://www.remotejobscan.com/job/20338/java-architect/) |
@@ -42,7 +43,6 @@
 | Senior IT Automation Engineer | Remote | [View →](https://www.remotejobscan.com/job/9259/senior-it-automation-engineer/) |
 | Senior Finance Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/23252/senior-finance-engineer/) |
 | Support Delivery Lead | Hybrid | [View →](https://www.remotejobscan.com/job/23254/support-delivery-lead/) |
-| GTM Engineer | Remote | [View →](https://www.remotejobscan.com/job/23257/gtm-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 08:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-08 08:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4798</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4794</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Derivatives Product Manager 衍生品产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
 | 拉美高级产品营销经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23394/sr-product-marketing-manager-latam/) |
 | Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
 | Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20338/java-architect/) |
@@ -42,7 +43,6 @@
 | 高级IT自动化工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9259/senior-it-automation-engineer/) |
 | 高级财务工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23252/senior-finance-engineer/) |
 | 支持交付主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23254/support-delivery-lead/) |
-| GTM工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23257/gtm-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 08:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-08 08:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
