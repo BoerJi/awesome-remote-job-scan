@@ -14,30 +14,35 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4594</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4607</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（16 featured jobs）
+## 🆕 Latest Updates（20 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Senior SRE Engineer 高级SRE工程师 | Remote | [View →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
+| SRE Engineer SRE工程师（监控日志中间件） | Remote | [View →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
+| Senior Development Engineer 高级开发工程师-合规交易监控方向 | Remote | [View →](https://www.remotejobscan.com/job/19719/senior-development-engineer/) |
+| Senior Development Engineer - Compliance Platform 高级开发工程师-合规平台 | Remote | [View →](https://www.remotejobscan.com/job/20336/senior-development-engineer-compliance-platform/) |
+| Senior Development Engineer - Compliance Case Disposal Direction 高级开发工程师-合规案件处置方向 | Remote | [View →](https://www.remotejobscan.com/job/20342/senior-development-engineer-compliance-case-disposal-direction/) |
+| Senior Security Research Engineer (Infrastructure · Application Security Direction) 资深安全研发工程师（基础架构 · 应用安全方向） | Remote | [View →](https://www.remotejobscan.com/job/20341/senior-security-research-engineer-infrastructure-application-security-direction/) |
+| Java Engineer java工程师-合规站点交付方向 | Remote | [View →](https://www.remotejobscan.com/job/20340/java-engineer-java/) |
+| Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | Remote | [View →](https://www.remotejobscan.com/job/20338/java-architect/) |
+| Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | Remote | [View →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
+| Senior/Staff Engineer, Data Governance | On-site | [View →](https://www.remotejobscan.com/job/20232/seniorstaff-engineer-data-governance/) |
+| Senior/Staff Engineer, Data Platform Development | On-site | [View →](https://www.remotejobscan.com/job/19703/seniorstaff-engineer-data-platform-development/) |
+| Senior/Staff Data Engineer, Risk Control | On-site | [View →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
+| Senior/Staff Data Engineer, Analytics and Reporting | On-site | [View →](https://www.remotejobscan.com/job/8826/seniorstaff-data-engineer-analytics-and-reporting/) |
+| Data Engineer, Product Data Development | On-site | [View →](https://www.remotejobscan.com/job/8825/data-engineer-product-data-development/) |
+| Senior Data Engineer, Compliance Data Platform | On-site | [View →](https://www.remotejobscan.com/job/8481/senior-data-engineer-compliance-data-platform/) |
 | Financial Risk Product Manager 金融风控产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
 | Derivatives Trading Expert 衍生品交易专家 | Remote | [View →](https://www.remotejobscan.com/job/22535/derivatives-trading-expert/) |
 | Web3 Product Manager Web3 产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18778/web3-product-manager-web3/) |
 | Head of Global Payments Business | Hybrid | [View →](https://www.remotejobscan.com/job/8343/head-of-global-payments-business/) |
 | Head of Marketing Compliance | Remote | [View →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
-| Account Executive | Remote | [View →](https://www.remotejobscan.com/job/23478/account-executive/) |
-| Senior Risk Product Designer, Risk | On-site | [View →](https://www.remotejobscan.com/job/23476/senior-risk-product-designer-risk/) |
-| Senior Application Security Engineer 高级应用安全工程师 | Remote | [View →](https://www.remotejobscan.com/job/20343/senior-application-security-engineer/) |
-| Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | Remote | [View →](https://www.remotejobscan.com/job/20338/java-architect/) |
-| Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
-| Finance & Strategy Analyst, Product | Remote | [View →](https://www.remotejobscan.com/job/17585/finance-strategy-analyst-product/) |
-| Data Analytics Engineer | Remote | [View →](https://www.remotejobscan.com/job/23450/data-analytics-engineer/) |
-| Product Manager II, Prime Onchain | Remote | [View →](https://www.remotejobscan.com/job/20253/product-manager-ii-prime-onchain/) |
-| Senior Manager, Finance Systems (NetSuite) & Automation (Relocation to HK) | Hybrid | [View →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
-| Senior Manager, Finance Systems (NetSuite) & Automation | Hybrid | [View →](https://www.remotejobscan.com/job/23401/senior-manager-finance-systems-netsuite-automation/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

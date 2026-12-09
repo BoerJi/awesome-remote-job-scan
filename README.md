@@ -14,30 +14,35 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4594</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4607</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（16 个精选职位）
+## 🆕 今日更新（20 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Senior SRE Engineer 高级SRE工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
+| SRE Engineer SRE工程师（监控日志中间件） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
+| Senior Development Engineer 高级开发工程师-合规交易监控方向 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19719/senior-development-engineer/) |
+| Senior Development Engineer - Compliance Platform 高级开发工程师-合规平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20336/senior-development-engineer-compliance-platform/) |
+| Senior Development Engineer - Compliance Case Disposal Direction 高级开发工程师-合规案件处置方向 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20342/senior-development-engineer-compliance-case-disposal-direction/) |
+| Senior Security Research Engineer (Infrastructure · Application Security Direction) 资深安全研发工程师（基础架构 · 应用安全方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20341/senior-security-research-engineer-infrastructure-application-security-direction/) |
+| Java Engineer java工程师-合规站点交付方向 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20340/java-engineer-java/) |
+| Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20338/java-architect/) |
+| Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
+| 高级/资深工程师，数据治理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20232/seniorstaff-engineer-data-governance/) |
+| 高级/资深工程师，数据平台开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19703/seniorstaff-engineer-data-platform-development/) |
+| 高级/资深数据工程师，风控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
+| 高级/资深数据工程师，分析与报告 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8826/seniorstaff-data-engineer-analytics-and-reporting/) |
+| 数据工程师，产品数据开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8825/data-engineer-product-data-development/) |
+| 合规数据平台高级数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8481/senior-data-engineer-compliance-data-platform/) |
 | Financial Risk Product Manager 金融风控产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
 | Derivatives Trading Expert 衍生品交易专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22535/derivatives-trading-expert/) |
 | Web3 Product Manager Web3 产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18778/web3-product-manager-web3/) |
 | 全球支付业务负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/8343/head-of-global-payments-business/) |
 | 市场合规负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
-| 客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23478/account-executive/) |
-| 高级风险产品设计师，风险 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23476/senior-risk-product-designer-risk/) |
-| Senior Application Security Engineer 高级应用安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20343/senior-application-security-engineer/) |
-| Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20338/java-architect/) |
-| Futures Content Operations 合约内容运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
-| 产品财务与战略分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17585/finance-strategy-analyst-product/) |
-| 数据分析师工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23450/data-analytics-engineer/) |
-| 产品经理II，Prime链上 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20253/product-manager-ii-prime-onchain/) |
-| 高级经理，财务系统（NetSuite）与自动化（迁往香港） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
-| 高级经理，财务系统（NetSuite）与自动化 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23401/senior-manager-finance-systems-netsuite-automation/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 10:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 10:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
