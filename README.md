@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（19 个精选职位）
+## 🆕 今日更新（18 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -40,7 +40,6 @@
 | Network IT Engineer 网络IT工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19785/network-it-engineer-it/) |
 | 机构增长与业务管理经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
 | 高级产品经理，风险平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21212/sr-product-manager-risk-platform/) |
-| 渠道合作伙伴负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 01:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 02:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
