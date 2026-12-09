@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（16 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -38,9 +38,6 @@
 | Java Engineer java工程师-合规站点交付方向 | Remote | [View →](https://www.remotejobscan.com/job/20340/java-engineer-java/) |
 | Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
 | Head of Marketing Compliance | Remote | [View →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
-| Sr. Product Marketing Manager, LATAM | Remote | [View →](https://www.remotejobscan.com/job/23394/sr-product-marketing-manager-latam/) |
-| Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | Remote | [View →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
-| Network IT Engineer 网络IT工程师 | Remote | [View →](https://www.remotejobscan.com/job/19785/network-it-engineer-it/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 05:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 06:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
