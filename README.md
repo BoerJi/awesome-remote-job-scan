@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4607</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4594</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（14 个精选职位）
+## 🆕 今日更新（16 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Financial Risk Product Manager 金融风控产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
+| Derivatives Trading Expert 衍生品交易专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22535/derivatives-trading-expert/) |
+| Web3 Product Manager Web3 产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18778/web3-product-manager-web3/) |
 | 全球支付业务负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/8343/head-of-global-payments-business/) |
 | 市场合规负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
 | 客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23478/account-executive/) |
@@ -35,7 +38,6 @@
 | 产品经理II，Prime链上 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20253/product-manager-ii-prime-onchain/) |
 | 高级经理，财务系统（NetSuite）与自动化（迁往香港） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
 | 高级经理，财务系统（NetSuite）与自动化 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23401/senior-manager-finance-systems-netsuite-automation/) |
-| BGW Flutter Engineer 客户端Flutter开发 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7373/bgw-flutter-engineer-flutter/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +150,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 09:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 09:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

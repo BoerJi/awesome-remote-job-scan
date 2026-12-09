@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4607</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4594</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（14 featured jobs）
+## 🆕 Latest Updates（16 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Financial Risk Product Manager 金融风控产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
+| Derivatives Trading Expert 衍生品交易专家 | Remote | [View →](https://www.remotejobscan.com/job/22535/derivatives-trading-expert/) |
+| Web3 Product Manager Web3 产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18778/web3-product-manager-web3/) |
 | Head of Global Payments Business | Hybrid | [View →](https://www.remotejobscan.com/job/8343/head-of-global-payments-business/) |
 | Head of Marketing Compliance | Remote | [View →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
 | Account Executive | Remote | [View →](https://www.remotejobscan.com/job/23478/account-executive/) |
@@ -35,7 +38,6 @@
 | Product Manager II, Prime Onchain | Remote | [View →](https://www.remotejobscan.com/job/20253/product-manager-ii-prime-onchain/) |
 | Senior Manager, Finance Systems (NetSuite) & Automation (Relocation to HK) | Hybrid | [View →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
 | Senior Manager, Finance Systems (NetSuite) & Automation | Hybrid | [View →](https://www.remotejobscan.com/job/23401/senior-manager-finance-systems-netsuite-automation/) |
-| BGW Flutter Engineer 客户端Flutter开发 | Remote | [View →](https://www.remotejobscan.com/job/7373/bgw-flutter-engineer-flutter/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
