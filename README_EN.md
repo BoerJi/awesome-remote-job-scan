@@ -19,10 +19,12 @@
 
 ---
 
-## 🆕 Latest Updates（16 featured jobs）
+## 🆕 Latest Updates（18 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Head of Global Payments Business | Hybrid | [View →](https://www.remotejobscan.com/job/8343/head-of-global-payments-business/) |
+| Head of Marketing Compliance | Remote | [View →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
 | Account Executive | Remote | [View →](https://www.remotejobscan.com/job/23478/account-executive/) |
 | Senior Risk Product Designer, Risk | On-site | [View →](https://www.remotejobscan.com/job/23476/senior-risk-product-designer-risk/) |
 | Senior Application Security Engineer 高级应用安全工程师 | Remote | [View →](https://www.remotejobscan.com/job/20343/senior-application-security-engineer/) |
@@ -150,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 07:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 07:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

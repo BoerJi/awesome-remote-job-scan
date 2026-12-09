@@ -19,10 +19,12 @@
 
 ---
 
-## 🆕 今日更新（16 个精选职位）
+## 🆕 今日更新（18 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 全球支付业务负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/8343/head-of-global-payments-business/) |
+| 市场合规负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
 | 客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23478/account-executive/) |
 | 高级风险产品设计师，风险 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23476/senior-risk-product-designer-risk/) |
 | Senior Application Security Engineer 高级应用安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20343/senior-application-security-engineer/) |
@@ -150,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 07:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 07:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
