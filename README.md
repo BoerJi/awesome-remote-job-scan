@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4628</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4627</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（20 个精选职位）
+## 🆕 今日更新（19 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 产品财务与战略分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17585/finance-strategy-analyst-product/) |
 | 数据分析师工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23450/data-analytics-engineer/) |
 | 产品经理II，Prime链上 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20253/product-manager-ii-prime-onchain/) |
 | 高级经理，财务系统（NetSuite）与自动化（迁往香港） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
@@ -40,8 +41,6 @@
 | 机构增长与业务管理经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
 | 高级产品经理，风险平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21212/sr-product-manager-risk-platform/) |
 | 渠道合作伙伴负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
-| 攻击性安全工程师 - AMER | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23264/offensive-security-engineer-amer/) |
-| IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 01:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 01:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

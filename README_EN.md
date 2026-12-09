@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4628</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4627</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（20 featured jobs）
+## 🆕 Latest Updates（19 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Finance & Strategy Analyst, Product | Remote | [View →](https://www.remotejobscan.com/job/17585/finance-strategy-analyst-product/) |
 | Data Analytics Engineer | Remote | [View →](https://www.remotejobscan.com/job/23450/data-analytics-engineer/) |
 | Product Manager II, Prime Onchain | Remote | [View →](https://www.remotejobscan.com/job/20253/product-manager-ii-prime-onchain/) |
 | Senior Manager, Finance Systems (NetSuite) & Automation (Relocation to HK) | Hybrid | [View →](https://www.remotejobscan.com/job/23400/senior-manager-finance-systems-netsuite-automation-relocation-to-hk/) |
@@ -40,8 +41,6 @@
 | Institution Growth & Business Management Manager | Remote | [View →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
 | Sr Product Manager, Risk Platform | On-site | [View →](https://www.remotejobscan.com/job/21212/sr-product-manager-risk-platform/) |
 | Head of Channel Partnerships | Hybrid | [View →](https://www.remotejobscan.com/job/23265/head-of-channel-partnerships/) |
-| Offensive Security Engineer - AMER | Remote | [View →](https://www.remotejobscan.com/job/23264/offensive-security-engineer-amer/) |
-| IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/19273/it-support-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 01:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 01:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
