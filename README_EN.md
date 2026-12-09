@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4618</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4616</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（18 featured jobs）
+## 🆕 Latest Updates（19 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
 | Finance & Strategy Analyst, Product | Remote | [View →](https://www.remotejobscan.com/job/17585/finance-strategy-analyst-product/) |
 | Data Analytics Engineer | Remote | [View →](https://www.remotejobscan.com/job/23450/data-analytics-engineer/) |
 | Product Manager II, Prime Onchain | Remote | [View →](https://www.remotejobscan.com/job/20253/product-manager-ii-prime-onchain/) |
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 03:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 03:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
