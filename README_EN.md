@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4616</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4615</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（17 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -39,8 +39,6 @@
 | Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | Remote | [View →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
 | Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | Remote | [View →](https://www.remotejobscan.com/job/20338/java-architect/) |
 | Network IT Engineer 网络IT工程师 | Remote | [View →](https://www.remotejobscan.com/job/19785/network-it-engineer-it/) |
-| Institution Growth & Business Management Manager | Remote | [View →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
-| Sr Product Manager, Risk Platform | On-site | [View →](https://www.remotejobscan.com/job/21212/sr-product-manager-risk-platform/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 03:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 04:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

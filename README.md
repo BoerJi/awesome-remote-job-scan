@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4616</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4615</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（19 个精选职位）
+## 🆕 今日更新（17 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -39,8 +39,6 @@
 | Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
 | Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20338/java-architect/) |
 | Network IT Engineer 网络IT工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19785/network-it-engineer-it/) |
-| 机构增长与业务管理经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23192/institution-growth-business-management-manager/) |
-| 高级产品经理，风险平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21212/sr-product-manager-risk-platform/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 03:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-09 04:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
