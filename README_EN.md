@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4615</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4613</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（17 featured jobs）
+## 🆕 Latest Updates（18 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Application Security Engineer 高级应用安全工程师 | Remote | [View →](https://www.remotejobscan.com/job/20343/senior-application-security-engineer/) |
+| Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | Remote | [View →](https://www.remotejobscan.com/job/20338/java-architect/) |
 | Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
 | Finance & Strategy Analyst, Product | Remote | [View →](https://www.remotejobscan.com/job/17585/finance-strategy-analyst-product/) |
 | Data Analytics Engineer | Remote | [View →](https://www.remotejobscan.com/job/23450/data-analytics-engineer/) |
@@ -37,7 +39,6 @@
 | Head of Marketing Compliance | Remote | [View →](https://www.remotejobscan.com/job/23397/head-of-marketing-compliance/) |
 | Sr. Product Marketing Manager, LATAM | Remote | [View →](https://www.remotejobscan.com/job/23394/sr-product-marketing-manager-latam/) |
 | Basic Platform Development Engineer 基础平台开发工程师（基础架构 · 平台方向） | Remote | [View →](https://www.remotejobscan.com/job/23395/basic-platform-development-engineer/) |
-| Java Architect 资深中间件开发工程师（基础架构 · 中间件方向） | Remote | [View →](https://www.remotejobscan.com/job/20338/java-architect/) |
 | Network IT Engineer 网络IT工程师 | Remote | [View →](https://www.remotejobscan.com/job/19785/network-it-engineer-it/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 04:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-09 04:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
