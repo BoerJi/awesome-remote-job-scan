@@ -14,15 +14,20 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4409</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4410</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（18 个精选职位）
+## 🆕 今日更新（20 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 战略财务、B2B合作伙伴与市场 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23611/strategic-finance-b2b-partnerships-marketplace/) |
+| 高级用户体验研究员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23612/staff-ux-researcher/) |
+| 新英格兰企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23608/enterprise-account-executive-new-england/) |
+| 应用科学家，生命科学 - 计算化学 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23606/applied-scientist-life-sciences-computational-chemistry/) |
+| 应用科学家，生命科学 - 小分子设计 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23601/applied-scientist-life-sciences-small-molecular-design/) |
 | B2B合作伙伴负责人，合作伙伴增长 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23597/b2b-partnerships-lead-partner-growth/) |
 | 投诉分析师III | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18514/complaints-analyst-iii/) |
 | 高级设计工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23590/senior-design-engineer/) |
@@ -36,9 +41,6 @@
 | 高级执行助理 - CEO办公室 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9147/senior-executive-assistant-ceo-office/) |
 | 高级移动基础设施软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/16446/senior-staff-software-engineer-mobile-infrastructure/) |
 | 高级人才招聘合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/senior-talent-acquisition-partner/) |
-| 内部威胁分析师主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23570/lead-analyst-insider-threat/) |
-| 股权计划经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23435/equity-plan-manager/) |
-| Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23568/customer-experience-manager-escalation-trading-services-mandarin-support/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-10 17:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-10 17:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

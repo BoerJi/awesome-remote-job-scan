@@ -14,15 +14,20 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4409</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4410</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（18 featured jobs）
+## 🆕 Latest Updates（20 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Strategic Finance, B2B Partnerships & Marketplace | Hybrid | [View →](https://www.remotejobscan.com/job/23611/strategic-finance-b2b-partnerships-marketplace/) |
+| Staff UX Researcher | Remote | [View →](https://www.remotejobscan.com/job/23612/staff-ux-researcher/) |
+| Enterprise Account Executive - New England | Remote | [View →](https://www.remotejobscan.com/job/23608/enterprise-account-executive-new-england/) |
+| Applied Scientist, Life Sciences - Computational Chemistry | Hybrid | [View →](https://www.remotejobscan.com/job/23606/applied-scientist-life-sciences-computational-chemistry/) |
+| Applied Scientist, Life Sciences - Small Molecular Design | Hybrid | [View →](https://www.remotejobscan.com/job/23601/applied-scientist-life-sciences-small-molecular-design/) |
 | B2B Partnerships Lead, Partner Growth | Hybrid | [View →](https://www.remotejobscan.com/job/23597/b2b-partnerships-lead-partner-growth/) |
 | Complaints Analyst III | On-site | [View →](https://www.remotejobscan.com/job/18514/complaints-analyst-iii/) |
 | Senior Design Engineer | Remote | [View →](https://www.remotejobscan.com/job/23590/senior-design-engineer/) |
@@ -35,9 +40,6 @@
 | Senior Executive Assistant - CEO Office | On-site | [View →](https://www.remotejobscan.com/job/9147/senior-executive-assistant-ceo-office/) |
 | Senior Staff Software Engineer, Mobile Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/16446/senior-staff-software-engineer-mobile-infrastructure/) |
 | Senior Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/senior-talent-acquisition-partner/) |
-| Lead Analyst, Insider Threat | Remote | [View →](https://www.remotejobscan.com/job/23570/lead-analyst-insider-threat/) |
-| Equity Plan Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23435/equity-plan-manager/) |
-| Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | On-site | [View →](https://www.remotejobscan.com/job/23568/customer-experience-manager-escalation-trading-services-mandarin-support/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
