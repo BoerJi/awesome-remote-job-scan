@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4404</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4394</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Community Engagement Program Manager, Data Centers | Remote | [View →](https://www.remotejobscan.com/job/23625/community-engagement-program-manager-data-centers/) |
 | Strategic Finance, B2B Partnerships & Marketplace | Hybrid | [View →](https://www.remotejobscan.com/job/23611/strategic-finance-b2b-partnerships-marketplace/) |
 | Staff UX Researcher | Remote | [View →](https://www.remotejobscan.com/job/23612/staff-ux-researcher/) |
 | Enterprise Account Executive - New England | Remote | [View →](https://www.remotejobscan.com/job/23608/enterprise-account-executive-new-england/) |
@@ -39,7 +40,6 @@
 | Enterprise Account Associate - EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23580/enterprise-account-associate-emea/) |
 | Senior Executive Assistant - CEO Office | On-site | [View →](https://www.remotejobscan.com/job/9147/senior-executive-assistant-ceo-office/) |
 | Senior Staff Software Engineer, Mobile Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/16446/senior-staff-software-engineer-mobile-infrastructure/) |
-| Senior Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/senior-talent-acquisition-partner/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
