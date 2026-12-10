@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4429</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4430</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（7 featured jobs）
+## 🆕 Latest Updates（9 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Account Director, Large Enterprise | Remote | [View →](https://www.remotejobscan.com/job/23579/account-director-large-enterprise/) |
+| Enterprise Account Associate - EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23580/enterprise-account-associate-emea/) |
 | Senior Executive Assistant - CEO Office | On-site | [View →](https://www.remotejobscan.com/job/9147/senior-executive-assistant-ceo-office/) |
 | Senior Staff Software Engineer, Mobile Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/16446/senior-staff-software-engineer-mobile-infrastructure/) |
 | Senior Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/senior-talent-acquisition-partner/) |
@@ -141,6 +143,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
