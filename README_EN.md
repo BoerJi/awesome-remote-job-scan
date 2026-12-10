@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4413</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4409</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（15 featured jobs）
+## 🆕 Latest Updates（18 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| B2B Partnerships Lead, Partner Growth | Hybrid | [View →](https://www.remotejobscan.com/job/23597/b2b-partnerships-lead-partner-growth/) |
+| Complaints Analyst III | On-site | [View →](https://www.remotejobscan.com/job/18514/complaints-analyst-iii/) |
 | Senior Design Engineer | Remote | [View →](https://www.remotejobscan.com/job/23590/senior-design-engineer/) |
 | Staff Machine Learning Engineer (Credit International ML) | Remote | [View →](https://www.remotejobscan.com/job/23593/staff-machine-learning-engineer-credit-international-ml/) |
 | Strategic Account Executive - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/23588/strategic-account-executive-netherlands/) |
@@ -148,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

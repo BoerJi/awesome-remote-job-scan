@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4413</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4409</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（15 个精选职位）
+## 🆕 今日更新（18 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| B2B合作伙伴负责人，合作伙伴增长 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23597/b2b-partnerships-lead-partner-growth/) |
+| 投诉分析师III | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18514/complaints-analyst-iii/) |
 | 高级设计工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23590/senior-design-engineer/) |
 | 高级机器学习工程师（信贷国际机器学习） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23593/staff-machine-learning-engineer-credit-international-ml/) |
 | 高级机器学习工程师（信贷国际ML） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23592/staff-machine-learning-engineer-credit-international-ml/) |
@@ -149,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-10 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-10 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
