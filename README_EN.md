@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4428</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4429</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Staff Software Engineer, Mobile Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/16446/senior-staff-software-engineer-mobile-infrastructure/) |
 | Senior Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/senior-talent-acquisition-partner/) |
 | Lead Analyst, Insider Threat | Remote | [View →](https://www.remotejobscan.com/job/23570/lead-analyst-insider-threat/) |
 | Equity Plan Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23435/equity-plan-manager/) |
@@ -41,8 +42,6 @@
 | Senior/Staff Data Engineer, Risk Control | On-site | [View →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
 | Senior/Staff Data Engineer, Analytics and Reporting | On-site | [View →](https://www.remotejobscan.com/job/8826/seniorstaff-data-engineer-analytics-and-reporting/) |
 | Data Engineer, Product Data Development | On-site | [View →](https://www.remotejobscan.com/job/8825/data-engineer-product-data-development/) |
-| Senior Data Engineer, Compliance Data Platform | On-site | [View →](https://www.remotejobscan.com/job/8481/senior-data-engineer-compliance-data-platform/) |
-| Financial Risk Product Manager 金融风控产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 07:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 07:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
