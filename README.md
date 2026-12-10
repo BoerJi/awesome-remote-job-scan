@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>4379</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>4381</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 生产工程总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23642/director-production-engineering/) |
+| 高级品牌设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23640/sr-brand-designer/) |
+| 高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 | 数据中心社区参与项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23625/community-engagement-program-manager-data-centers/) |
 | 战略财务、B2B合作伙伴与市场 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23611/strategic-finance-b2b-partnerships-marketplace/) |
 | 高级用户体验研究员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23612/staff-ux-researcher/) |
@@ -38,9 +41,6 @@
 | Derivatives Product Manager 衍生品产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
 | 软件工程师（L2），应用搜索 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23582/software-engineer-l2-applied-search/) |
 | 大型企业客户总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23579/account-director-large-enterprise/) |
-| 欧洲、中东、非洲地区企业账户助理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23580/enterprise-account-associate-emea/) |
-| 高级执行助理 - CEO办公室 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9147/senior-executive-assistant-ceo-office/) |
-| 高级移动基础设施软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/16446/senior-staff-software-engineer-mobile-infrastructure/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-10 23:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-10 23:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
