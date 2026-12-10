@@ -19,10 +19,12 @@
 
 ---
 
-## 🆕 Latest Updates（9 featured jobs）
+## 🆕 Latest Updates（11 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
+| Software Engineer (L2), Applied Search | Remote | [View →](https://www.remotejobscan.com/job/23582/software-engineer-l2-applied-search/) |
 | Account Director, Large Enterprise | Remote | [View →](https://www.remotejobscan.com/job/23579/account-director-large-enterprise/) |
 | Enterprise Account Associate - EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23580/enterprise-account-associate-emea/) |
 | Senior Executive Assistant - CEO Office | On-site | [View →](https://www.remotejobscan.com/job/9147/senior-executive-assistant-ceo-office/) |
@@ -143,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
