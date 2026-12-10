@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4422</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>4413</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（11 featured jobs）
+## 🆕 Latest Updates（15 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Design Engineer | Remote | [View →](https://www.remotejobscan.com/job/23590/senior-design-engineer/) |
+| Staff Machine Learning Engineer (Credit International ML) | Remote | [View →](https://www.remotejobscan.com/job/23593/staff-machine-learning-engineer-credit-international-ml/) |
+| Strategic Account Executive - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/23588/strategic-account-executive-netherlands/) |
 | Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
 | Software Engineer (L2), Applied Search | Remote | [View →](https://www.remotejobscan.com/job/23582/software-engineer-l2-applied-search/) |
 | Account Director, Large Enterprise | Remote | [View →](https://www.remotejobscan.com/job/23579/account-director-large-enterprise/) |
@@ -145,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-10 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
