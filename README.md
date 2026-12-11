@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>4244</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>4249</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 网络安全防御与响应工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
+| 技术控制分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23731/technology-controls-analyst/) |
+| 基础设施安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
+| 分析主管，全栈（商户定价） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23729/analytics-lead-full-stack-merchant-pricing/) |
 | KYC负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17452/head-of-kyc/) |
 | 工作场所业务合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23712/workplace-business-partner/) |
 | 工程经理（代理引擎） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
@@ -38,11 +42,6 @@
 | 亚太区 GTM 能力提升负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23676/head-of-gtm-enablement-apj/) |
 | 全球安全调查专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23673/global-safety-investigations-specialist/) |
 | 消费者技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17773/staff-technical-program-manager-consumer/) |
-| Head of Live Streaming Business 直播业务负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
-| Live Streaming Growth Operations(Part-time) 直播增长运营（兼职） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14601/live-streaming-growth-operationspart-time/) |
-| Back-end Development Engineer 后端开发工程师-业财中台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17331/back-end-development-engineer/) |
-| Senior Risk Control Development Engineer 风控高级研发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21052/senior-risk-control-development-engineer/) |
-| Head of Fund Risk Control 资金风控负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19260/head-of-fund-risk-control/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

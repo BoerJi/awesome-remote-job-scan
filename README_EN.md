@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>4244</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4249</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Cyber Defense & Response Engineer | Remote | [View →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
+| Technology Controls Analyst | Remote | [View →](https://www.remotejobscan.com/job/23731/technology-controls-analyst/) |
+| Security Engineer, Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
+| Analytics Lead, Full Stack (Merchant Pricing) | Remote | [View →](https://www.remotejobscan.com/job/23729/analytics-lead-full-stack-merchant-pricing/) |
 | Head of KYC | Remote | [View →](https://www.remotejobscan.com/job/17452/head-of-kyc/) |
 | Workplace Business Partner | On-site | [View →](https://www.remotejobscan.com/job/23712/workplace-business-partner/) |
 | Engineering Manager (Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
@@ -38,11 +42,6 @@
 | Head of GTM Enablement, APJ | Hybrid | [View →](https://www.remotejobscan.com/job/23676/head-of-gtm-enablement-apj/) |
 | Global Safety Investigations Specialist | Hybrid | [View →](https://www.remotejobscan.com/job/23673/global-safety-investigations-specialist/) |
 | Staff Technical Program Manager, Consumer | Remote | [View →](https://www.remotejobscan.com/job/17773/staff-technical-program-manager-consumer/) |
-| Head of Live Streaming Business 直播业务负责人 | Remote | [View →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
-| Live Streaming Growth Operations(Part-time) 直播增长运营（兼职） | Remote | [View →](https://www.remotejobscan.com/job/14601/live-streaming-growth-operationspart-time/) |
-| Back-end Development Engineer 后端开发工程师-业财中台 | Remote | [View →](https://www.remotejobscan.com/job/17331/back-end-development-engineer/) |
-| Senior Risk Control Development Engineer 风控高级研发工程师 | Remote | [View →](https://www.remotejobscan.com/job/21052/senior-risk-control-development-engineer/) |
-| Head of Fund Risk Control 资金风控负责人 | Remote | [View →](https://www.remotejobscan.com/job/19260/head-of-fund-risk-control/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
