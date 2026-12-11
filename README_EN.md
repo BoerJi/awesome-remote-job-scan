@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>4319</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4315</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Web3 Infra Product Manager Web3 基建产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18778/web3-infra-product-manager-web3/) |
 | Manager, Strategic Enablement Leads | Hybrid | [View →](https://www.remotejobscan.com/job/23656/manager-strategic-enablement-leads/) |
 | Commercial Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23647/commercial-account-manager/) |
 | Senior Backend Engineer | Remote | [View →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
@@ -39,7 +40,6 @@
 | Complaints Analyst III | On-site | [View →](https://www.remotejobscan.com/job/18514/complaints-analyst-iii/) |
 | Senior Design Engineer | Remote | [View →](https://www.remotejobscan.com/job/23590/senior-design-engineer/) |
 | Staff Machine Learning Engineer (Credit International ML) | Remote | [View →](https://www.remotejobscan.com/job/23593/staff-machine-learning-engineer-credit-international-ml/) |
-| Strategic Account Executive - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/23588/strategic-account-executive-netherlands/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 03:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 03:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

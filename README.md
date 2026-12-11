@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>4319</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>4315</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Web3 Infra Product Manager Web3 基建产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18778/web3-infra-product-manager-web3/) |
 | 战略赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23656/manager-strategic-enablement-leads/) |
 | 商业客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23647/commercial-account-manager/) |
 | 高级后端工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
@@ -40,7 +41,6 @@
 | 高级设计工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23590/senior-design-engineer/) |
 | 高级机器学习工程师（信贷国际机器学习） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23593/staff-machine-learning-engineer-credit-international-ml/) |
 | 高级机器学习工程师（信贷国际ML） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23592/staff-machine-learning-engineer-credit-international-ml/) |
-| 荷兰战略客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23588/strategic-account-executive-netherlands/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 03:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 03:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
