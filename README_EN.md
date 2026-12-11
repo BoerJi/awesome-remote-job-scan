@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>4381</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4324</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Commercial Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23647/commercial-account-manager/) |
+| Senior Backend Engineer | Remote | [View →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
 | Director, Production Engineering | Remote | [View →](https://www.remotejobscan.com/job/23642/director-production-engineering/) |
 | Sr. Brand Designer | On-site | [View →](https://www.remotejobscan.com/job/23640/sr-brand-designer/) |
 | Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
@@ -38,13 +40,11 @@
 | Staff Machine Learning Engineer (Credit International ML) | Remote | [View →](https://www.remotejobscan.com/job/23593/staff-machine-learning-engineer-credit-international-ml/) |
 | Strategic Account Executive - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/23588/strategic-account-executive-netherlands/) |
 | Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
-| Software Engineer (L2), Applied Search | Remote | [View →](https://www.remotejobscan.com/job/23582/software-engineer-l2-applied-search/) |
-| Account Director, Large Enterprise | Remote | [View →](https://www.remotejobscan.com/job/23579/account-director-large-enterprise/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（98 companies）
+## 🏢 Companies Tracked（97 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -91,7 +91,6 @@
 | <img src="images/grafana-labs.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Grafana Labs"> | <a href="https://grafana.com">Grafana Labs</a> | [View jobs →](https://www.remotejobscan.com/?company=grafana-labs) |
 | <img src="images/hashoptima.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="HashOptima"> | <a href="https://www.hashoptima.com">HashOptima</a> | [View jobs →](https://www.remotejobscan.com/?company=hashoptima) |
 | <img src="images/helius.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Helius"> | <a href="https://www.helius.dev">Helius</a> | [View jobs →](https://www.remotejobscan.com/?company=helius) |
-| <img src="images/hightouch.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Hightouch"> | <a href="https://hightouch.com">Hightouch</a> | [View jobs →](https://www.remotejobscan.com/?company=hightouch) |
 | <img src="images/hyperliquid.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Hyperliquid"> | <a href="https://hyperfoundation.org/">Hyperliquid</a> | [View jobs →](https://www.remotejobscan.com/?company=hyperliquid) |
 | <img src="images/kraken.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Kraken"> | <a href="https://www.kraken.com/">Kraken</a> | [View jobs →](https://www.remotejobscan.com/?company=kraken) |
 | <img src="images/kucoin.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="KuCoin"> | <a href="https://www.kucoin.com/">KuCoin</a> | [View jobs →](https://www.remotejobscan.com/?company=kucoin) |
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
