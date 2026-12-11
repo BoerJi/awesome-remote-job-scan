@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>4300</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>4301</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 社区经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23671/community-manager/) |
+| 竞争法高级顾问 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23679/senior-counsel-competition/) |
 | 亚太区 GTM 能力提升负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23676/head-of-gtm-enablement-apj/) |
 | 全球安全调查专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23673/global-safety-investigations-specialist/) |
 | 消费者技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17773/staff-technical-program-manager-consumer/) |
@@ -41,8 +43,6 @@
 | Web3 Infra Product Manager Web3 基建产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18778/web3-infra-product-manager-web3/) |
 | 亚太区高级就业法律顾问 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23659/senior-counsel-employment-apac/) |
 | 战略赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23656/manager-strategic-enablement-leads/) |
-| 商业客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23647/commercial-account-manager/) |
-| 高级后端工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
