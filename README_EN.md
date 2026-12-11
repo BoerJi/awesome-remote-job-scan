@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Head of GTM Enablement, APJ | Hybrid | [View →](https://www.remotejobscan.com/job/23676/head-of-gtm-enablement-apj/) |
 | Global Safety Investigations Specialist | Hybrid | [View →](https://www.remotejobscan.com/job/23673/global-safety-investigations-specialist/) |
 | Community Manager | On-site | [View →](https://www.remotejobscan.com/job/23671/community-manager/) |
 | Staff Technical Program Manager, Consumer | Remote | [View →](https://www.remotejobscan.com/job/17773/staff-technical-program-manager-consumer/) |
@@ -42,7 +43,6 @@
 | Senior Counsel, Employment (APAC) | Hybrid | [View →](https://www.remotejobscan.com/job/23659/senior-counsel-employment-apac/) |
 | Manager, Strategic Enablement Leads | Hybrid | [View →](https://www.remotejobscan.com/job/23656/manager-strategic-enablement-leads/) |
 | Commercial Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23647/commercial-account-manager/) |
-| Senior Backend Engineer | Remote | [View →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
