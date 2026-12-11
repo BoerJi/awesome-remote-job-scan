@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 全球安全调查专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23673/global-safety-investigations-specialist/) |
+| 社区经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23671/community-manager/) |
 | 消费者技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17773/staff-technical-program-manager-consumer/) |
 | Head of Live Streaming Business 直播业务负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
 | Live Streaming Growth Operations(Part-time) 直播增长运营（兼职） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14601/live-streaming-growth-operationspart-time/) |
@@ -41,7 +43,6 @@
 | 战略赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23656/manager-strategic-enablement-leads/) |
 | 商业客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23647/commercial-account-manager/) |
 | 高级后端工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
-| 生产工程总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23642/director-production-engineering/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 10:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 10:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
