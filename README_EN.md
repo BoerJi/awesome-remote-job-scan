@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>4277</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4266</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Engineering Manager (Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
 | Senior Account Executive, FSI | Remote | [View →](https://www.remotejobscan.com/job/23702/senior-account-executive-fsi/) |
 | Client Success Support Specialist II | Remote | [View →](https://www.remotejobscan.com/job/23703/client-success-support-specialist-ii/) |
 | Manager, Government Enablement | Hybrid | [View →](https://www.remotejobscan.com/job/23700/manager-government-enablement/) |
@@ -42,7 +43,6 @@
 | Head of Fund Risk Control 资金风控负责人 | Remote | [View →](https://www.remotejobscan.com/job/19260/head-of-fund-risk-control/) |
 | Risk Control System Platform Architect 平台风控系统架构师 | Remote | [View →](https://www.remotejobscan.com/job/20287/risk-control-system-platform-architect/) |
 | AI Algorithm Engineer (Agent Direction)AI 算法工程师（Agent 方向） | Remote | [View →](https://www.remotejobscan.com/job/12750/ai-algorithm-engineer-agent-directionai-agent/) |
-| API Product Manager API产品经理 | Remote | [View →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
