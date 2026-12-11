@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>4314</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>4310</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,16 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Head of Live Streaming Business 直播业务负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
+| Live Streaming Growth Operations(Part-time) 直播增长运营（兼职） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14601/live-streaming-growth-operationspart-time/) |
+| Back-end Development Engineer 后端开发工程师-业财中台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17331/back-end-development-engineer/) |
+| Senior Risk Control Development Engineer 风控高级研发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21052/senior-risk-control-development-engineer/) |
+| Head of Fund Risk Control 资金风控负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19260/head-of-fund-risk-control/) |
+| Risk Control System Platform Architect 平台风控系统架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20287/risk-control-system-platform-architect/) |
+| AI Algorithm Engineer (Agent Direction)AI 算法工程师（Agent 方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/12750/ai-algorithm-engineer-agent-directionai-agent/) |
+| API Product Manager API产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
+| Trading Product Manager 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23663/trading-product-manager/) |
+| UKI商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23661/commercial-account-executive-uki/) |
 | 前端业务负责人 工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6832/engineering-director-frontend-business-lead/) |
 | 前端工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6831/engineering-director-frontend/) |
 | Web3 Infra Product Manager Web3 基建产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18778/web3-infra-product-manager-web3/) |
@@ -32,15 +42,6 @@
 | 高级后端工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
 | 生产工程总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23642/director-production-engineering/) |
 | 高级品牌设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23640/sr-brand-designer/) |
-| 高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
-| 数据中心社区参与项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23625/community-engagement-program-manager-data-centers/) |
-| 战略财务、B2B合作伙伴与市场 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23611/strategic-finance-b2b-partnerships-marketplace/) |
-| 高级用户体验研究员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23612/staff-ux-researcher/) |
-| 新英格兰企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23608/enterprise-account-executive-new-england/) |
-| 应用科学家，生命科学 - 计算化学 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23606/applied-scientist-life-sciences-computational-chemistry/) |
-| 应用科学家，生命科学 - 小分子设计 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23601/applied-scientist-life-sciences-small-molecular-design/) |
-| B2B合作伙伴负责人，合作伙伴增长 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23597/b2b-partnerships-lead-partner-growth/) |
-| 投诉分析师III | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18514/complaints-analyst-iii/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 08:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 08:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

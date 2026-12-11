@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>4314</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4310</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,16 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Head of Live Streaming Business 直播业务负责人 | Remote | [View →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
+| Live Streaming Growth Operations(Part-time) 直播增长运营（兼职） | Remote | [View →](https://www.remotejobscan.com/job/14601/live-streaming-growth-operationspart-time/) |
+| Back-end Development Engineer 后端开发工程师-业财中台 | Remote | [View →](https://www.remotejobscan.com/job/17331/back-end-development-engineer/) |
+| Senior Risk Control Development Engineer 风控高级研发工程师 | Remote | [View →](https://www.remotejobscan.com/job/21052/senior-risk-control-development-engineer/) |
+| Head of Fund Risk Control 资金风控负责人 | Remote | [View →](https://www.remotejobscan.com/job/19260/head-of-fund-risk-control/) |
+| Risk Control System Platform Architect 平台风控系统架构师 | Remote | [View →](https://www.remotejobscan.com/job/20287/risk-control-system-platform-architect/) |
+| AI Algorithm Engineer (Agent Direction)AI 算法工程师（Agent 方向） | Remote | [View →](https://www.remotejobscan.com/job/12750/ai-algorithm-engineer-agent-directionai-agent/) |
+| API Product Manager API产品经理 | Remote | [View →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
+| Trading Product Manager 交易产品经理 | Remote | [View →](https://www.remotejobscan.com/job/23663/trading-product-manager/) |
+| Commercial Account Executive - UKI | Remote | [View →](https://www.remotejobscan.com/job/23661/commercial-account-executive-uki/) |
 | Engineering Director, Frontend Business Lead | On-site | [View →](https://www.remotejobscan.com/job/6832/engineering-director-frontend-business-lead/) |
 | Engineering Director, Frontend | On-site | [View →](https://www.remotejobscan.com/job/6831/engineering-director-frontend/) |
 | Web3 Infra Product Manager Web3 基建产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18778/web3-infra-product-manager-web3/) |
@@ -32,15 +42,6 @@
 | Senior Backend Engineer | Remote | [View →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
 | Director, Production Engineering | Remote | [View →](https://www.remotejobscan.com/job/23642/director-production-engineering/) |
 | Sr. Brand Designer | On-site | [View →](https://www.remotejobscan.com/job/23640/sr-brand-designer/) |
-| Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
-| Community Engagement Program Manager, Data Centers | Remote | [View →](https://www.remotejobscan.com/job/23625/community-engagement-program-manager-data-centers/) |
-| Strategic Finance, B2B Partnerships & Marketplace | Hybrid | [View →](https://www.remotejobscan.com/job/23611/strategic-finance-b2b-partnerships-marketplace/) |
-| Staff UX Researcher | Remote | [View →](https://www.remotejobscan.com/job/23612/staff-ux-researcher/) |
-| Enterprise Account Executive - New England | Remote | [View →](https://www.remotejobscan.com/job/23608/enterprise-account-executive-new-england/) |
-| Applied Scientist, Life Sciences - Computational Chemistry | Hybrid | [View →](https://www.remotejobscan.com/job/23606/applied-scientist-life-sciences-computational-chemistry/) |
-| Applied Scientist, Life Sciences - Small Molecular Design | Hybrid | [View →](https://www.remotejobscan.com/job/23601/applied-scientist-life-sciences-small-molecular-design/) |
-| B2B Partnerships Lead, Partner Growth | Hybrid | [View →](https://www.remotejobscan.com/job/23597/b2b-partnerships-lead-partner-growth/) |
-| Complaints Analyst III | On-site | [View →](https://www.remotejobscan.com/job/18514/complaints-analyst-iii/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 08:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 08:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
