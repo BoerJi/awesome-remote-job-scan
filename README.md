@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>4247</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>4244</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -25,7 +25,6 @@
 |---|---|---|
 | KYC负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17452/head-of-kyc/) |
 | 工作场所业务合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23712/workplace-business-partner/) |
-| 高级软件工程师，客户管理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9324/staff-software-engineer-customer-administration/) |
 | 工程经理（代理引擎） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
 | FSI高级客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23702/senior-account-executive-fsi/) |
 | 客户成功支持专员II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23703/client-success-support-specialist-ii/) |
@@ -43,6 +42,7 @@
 | Live Streaming Growth Operations(Part-time) 直播增长运营（兼职） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14601/live-streaming-growth-operationspart-time/) |
 | Back-end Development Engineer 后端开发工程师-业财中台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17331/back-end-development-engineer/) |
 | Senior Risk Control Development Engineer 风控高级研发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21052/senior-risk-control-development-engineer/) |
+| Head of Fund Risk Control 资金风控负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19260/head-of-fund-risk-control/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 21:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 22:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
