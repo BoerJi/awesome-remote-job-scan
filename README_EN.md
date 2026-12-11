@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>4278</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4277</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Account Executive, FSI | Remote | [View →](https://www.remotejobscan.com/job/23702/senior-account-executive-fsi/) |
+| Client Success Support Specialist II | Remote | [View →](https://www.remotejobscan.com/job/23703/client-success-support-specialist-ii/) |
+| Manager, Government Enablement | Hybrid | [View →](https://www.remotejobscan.com/job/23700/manager-government-enablement/) |
+| Growth - Digital Marketing (Business) | Hybrid | [View →](https://www.remotejobscan.com/job/11475/growth-digital-marketing-business/) |
+| Counsel, Commercial Technology | Remote | [View →](https://www.remotejobscan.com/job/23701/counsel-commercial-technology/) |
 | SRE Engineer SRE工程师（监控日志中间件） | Remote | [View →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
 | Senior SRE Engineer 高级SRE工程师 | Remote | [View →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
 | Community Manager | Remote | [View →](https://www.remotejobscan.com/job/23671/community-manager/) |
@@ -38,11 +43,6 @@
 | Risk Control System Platform Architect 平台风控系统架构师 | Remote | [View →](https://www.remotejobscan.com/job/20287/risk-control-system-platform-architect/) |
 | AI Algorithm Engineer (Agent Direction)AI 算法工程师（Agent 方向） | Remote | [View →](https://www.remotejobscan.com/job/12750/ai-algorithm-engineer-agent-directionai-agent/) |
 | API Product Manager API产品经理 | Remote | [View →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
-| Trading Product Manager 交易产品经理 | Remote | [View →](https://www.remotejobscan.com/job/23663/trading-product-manager/) |
-| Commercial Account Executive - UKI | Remote | [View →](https://www.remotejobscan.com/job/23661/commercial-account-executive-uki/) |
-| Engineering Director, Frontend Business Lead | On-site | [View →](https://www.remotejobscan.com/job/6832/engineering-director-frontend-business-lead/) |
-| Engineering Director, Frontend | On-site | [View →](https://www.remotejobscan.com/job/6831/engineering-director-frontend/) |
-| Web3 Infra Product Manager Web3 基建产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18778/web3-infra-product-manager-web3/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>4278</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>4277</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| FSI高级客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23702/senior-account-executive-fsi/) |
+| 客户成功支持专员II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23703/client-success-support-specialist-ii/) |
+| 政府赋能经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23700/manager-government-enablement/) |
+| 增长 - 数字营销（商业） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/11475/growth-digital-marketing-business/) |
+| 商业技术法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23701/counsel-commercial-technology/) |
 | SRE Engineer SRE工程师（监控日志中间件） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
 | Senior SRE Engineer 高级SRE工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
 | 社区经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23671/community-manager/) |
@@ -38,11 +43,6 @@
 | Risk Control System Platform Architect 平台风控系统架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20287/risk-control-system-platform-architect/) |
 | AI Algorithm Engineer (Agent Direction)AI 算法工程师（Agent 方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/12750/ai-algorithm-engineer-agent-directionai-agent/) |
 | API Product Manager API产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
-| Trading Product Manager 交易产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23663/trading-product-manager/) |
-| UKI商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23661/commercial-account-executive-uki/) |
-| 前端业务负责人 工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6832/engineering-director-frontend-business-lead/) |
-| 前端工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6831/engineering-director-frontend/) |
-| Web3 Infra Product Manager Web3 基建产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18778/web3-infra-product-manager-web3/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 17:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 17:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
