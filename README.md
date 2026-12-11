@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>4300</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>4288</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| SRE Engineer SRE工程师（监控日志中间件） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
+| Senior SRE Engineer 高级SRE工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
 | 社区经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23671/community-manager/) |
 | 竞争法高级顾问 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23679/senior-counsel-competition/) |
 | 亚太区 GTM 能力提升负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23676/head-of-gtm-enablement-apj/) |
@@ -41,8 +43,6 @@
 | 前端业务负责人 工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6832/engineering-director-frontend-business-lead/) |
 | 前端工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6831/engineering-director-frontend/) |
 | Web3 Infra Product Manager Web3 基建产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18778/web3-infra-product-manager-web3/) |
-| 亚太区高级就业法律顾问 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23659/senior-counsel-employment-apac/) |
-| 战略赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23656/manager-strategic-enablement-leads/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
