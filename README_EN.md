@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>4309</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4301</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Staff Technical Program Manager, Consumer | Remote | [View →](https://www.remotejobscan.com/job/17773/staff-technical-program-manager-consumer/) |
 | Head of Live Streaming Business 直播业务负责人 | Remote | [View →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
 | Live Streaming Growth Operations(Part-time) 直播增长运营（兼职） | Remote | [View →](https://www.remotejobscan.com/job/14601/live-streaming-growth-operationspart-time/) |
 | Back-end Development Engineer 后端开发工程师-业财中台 | Remote | [View →](https://www.remotejobscan.com/job/17331/back-end-development-engineer/) |
@@ -41,7 +42,6 @@
 | Commercial Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23647/commercial-account-manager/) |
 | Senior Backend Engineer | Remote | [View →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
 | Director, Production Engineering | Remote | [View →](https://www.remotejobscan.com/job/23642/director-production-engineering/) |
-| Sr. Brand Designer | On-site | [View →](https://www.remotejobscan.com/job/23640/sr-brand-designer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
