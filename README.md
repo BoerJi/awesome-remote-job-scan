@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>4315</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>4318</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,7 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 前端业务负责人 工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6832/engineering-director-frontend-business-lead/) |
+| 前端工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6831/engineering-director-frontend/) |
 | Web3 Infra Product Manager Web3 基建产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18778/web3-infra-product-manager-web3/) |
+| 亚太区高级就业法律顾问 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23659/senior-counsel-employment-apac/) |
 | 战略赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23656/manager-strategic-enablement-leads/) |
 | 商业客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23647/commercial-account-manager/) |
 | 高级后端工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23649/senior-backend-engineer/) |
@@ -38,9 +41,6 @@
 | 应用科学家，生命科学 - 小分子设计 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23601/applied-scientist-life-sciences-small-molecular-design/) |
 | B2B合作伙伴负责人，合作伙伴增长 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23597/b2b-partnerships-lead-partner-growth/) |
 | 投诉分析师III | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18514/complaints-analyst-iii/) |
-| 高级设计工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23590/senior-design-engineer/) |
-| 高级机器学习工程师（信贷国际机器学习） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23593/staff-machine-learning-engineer-credit-international-ml/) |
-| 高级机器学习工程师（信贷国际ML） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23592/staff-machine-learning-engineer-credit-international-ml/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 04:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-11 04:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
