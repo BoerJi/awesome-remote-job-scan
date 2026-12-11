@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>4249</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4243</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Head of Design, Enterprise Verticals | On-site | [View →](https://www.remotejobscan.com/job/23737/head-of-design-enterprise-verticals/) |
+| Specialist, Custody Product Operations | Remote | [View →](https://www.remotejobscan.com/job/23736/specialist-custody-product-operations/) |
 | Cyber Defense & Response Engineer | Remote | [View →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
 | Technology Controls Analyst | Remote | [View →](https://www.remotejobscan.com/job/23731/technology-controls-analyst/) |
 | Security Engineer, Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
@@ -40,8 +42,6 @@
 | Community Manager | Remote | [View →](https://www.remotejobscan.com/job/23671/community-manager/) |
 | Senior Counsel, Competition | Hybrid | [View →](https://www.remotejobscan.com/job/23679/senior-counsel-competition/) |
 | Head of GTM Enablement, APJ | Hybrid | [View →](https://www.remotejobscan.com/job/23676/head-of-gtm-enablement-apj/) |
-| Global Safety Investigations Specialist | Hybrid | [View →](https://www.remotejobscan.com/job/23673/global-safety-investigations-specialist/) |
-| Staff Technical Program Manager, Consumer | Remote | [View →](https://www.remotejobscan.com/job/17773/staff-technical-program-manager-consumer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 23:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-11 23:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
