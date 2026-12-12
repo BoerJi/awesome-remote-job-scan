@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4240</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4238</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（20 featured jobs）
+## 🆕 Latest Updates（19 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -41,7 +41,6 @@
 | Senior Account Executive, FSI | Remote | [View →](https://www.remotejobscan.com/job/23702/senior-account-executive-fsi/) |
 | Client Success Support Specialist II | Remote | [View →](https://www.remotejobscan.com/job/23703/client-success-support-specialist-ii/) |
 | Manager, Government Enablement | Hybrid | [View →](https://www.remotejobscan.com/job/23700/manager-government-enablement/) |
-| Growth - Digital Marketing (Business) | Hybrid | [View →](https://www.remotejobscan.com/job/11475/growth-digital-marketing-business/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
