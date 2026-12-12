@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（15 featured jobs）
+## 🆕 Latest Updates（14 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -36,7 +36,6 @@
 | Security Engineer, Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
 | Analytics Lead, Full Stack (Merchant Pricing) | Remote | [View →](https://www.remotejobscan.com/job/23729/analytics-lead-full-stack-merchant-pricing/) |
 | Head of KYC | Remote | [View →](https://www.remotejobscan.com/job/17452/head-of-kyc/) |
-| Workplace Business Partner | On-site | [View →](https://www.remotejobscan.com/job/23712/workplace-business-partner/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -147,6 +146,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 18:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 19:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
