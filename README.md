@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4238</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4239</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 加拿大财务主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20279/head-of-finance-canada/) |
 | 企业级业务设计主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23737/head-of-design-enterprise-verticals/) |
 | 专责，保管产品运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23736/specialist-custody-product-operations/) |
 | 网络安全防御与响应工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
@@ -41,7 +42,6 @@
 | Senior SRE Engineer 高级SRE工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
 | 社区经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23671/community-manager/) |
 | 竞争法高级顾问 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23679/senior-counsel-competition/) |
-| 亚太区 GTM 能力提升负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23676/head-of-gtm-enablement-apj/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 01:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 01:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

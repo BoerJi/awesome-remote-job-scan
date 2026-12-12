@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4238</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4239</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Head of Finance, Canada | Remote | [View →](https://www.remotejobscan.com/job/20279/head-of-finance-canada/) |
 | Head of Design, Enterprise Verticals | On-site | [View →](https://www.remotejobscan.com/job/23737/head-of-design-enterprise-verticals/) |
 | Specialist, Custody Product Operations | Remote | [View →](https://www.remotejobscan.com/job/23736/specialist-custody-product-operations/) |
 | Cyber Defense & Response Engineer | Remote | [View →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
@@ -41,7 +42,6 @@
 | Senior SRE Engineer 高级SRE工程师 | Remote | [View →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
 | Community Manager | Remote | [View →](https://www.remotejobscan.com/job/23671/community-manager/) |
 | Senior Counsel, Competition | Hybrid | [View →](https://www.remotejobscan.com/job/23679/senior-counsel-competition/) |
-| Head of GTM Enablement, APJ | Hybrid | [View →](https://www.remotejobscan.com/job/23676/head-of-gtm-enablement-apj/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 01:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 01:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
