@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（16 个精选职位）
+## 🆕 今日更新（15 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -37,7 +37,6 @@
 | 分析主管，全栈（商户定价） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23729/analytics-lead-full-stack-merchant-pricing/) |
 | KYC负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17452/head-of-kyc/) |
 | 工作场所业务合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23712/workplace-business-partner/) |
-| 工程经理（代理引擎） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +147,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 17:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 17:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

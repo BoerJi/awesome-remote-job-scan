@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（16 featured jobs）
+## 🆕 Latest Updates（15 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -37,7 +37,6 @@
 | Analytics Lead, Full Stack (Merchant Pricing) | Remote | [View →](https://www.remotejobscan.com/job/23729/analytics-lead-full-stack-merchant-pricing/) |
 | Head of KYC | Remote | [View →](https://www.remotejobscan.com/job/17452/head-of-kyc/) |
 | Workplace Business Partner | On-site | [View →](https://www.remotejobscan.com/job/23712/workplace-business-partner/) |
-| Engineering Manager (Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +147,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
