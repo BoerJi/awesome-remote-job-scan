@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4235</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4237</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Security Engineer Intern | Hybrid | [View →](https://www.remotejobscan.com/job/20300/security-engineer-intern/) |
+| Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | Head of Finance, Canada | Remote | [View →](https://www.remotejobscan.com/job/20279/head-of-finance-canada/) |
 | Head of Design, Enterprise Verticals | On-site | [View →](https://www.remotejobscan.com/job/23737/head-of-design-enterprise-verticals/) |
 | Specialist, Custody Product Operations | Remote | [View →](https://www.remotejobscan.com/job/23736/specialist-custody-product-operations/) |
@@ -40,8 +42,6 @@
 | Counsel, Commercial Technology | Remote | [View →](https://www.remotejobscan.com/job/23701/counsel-commercial-technology/) |
 | SRE Engineer SRE工程师（监控日志中间件） | Remote | [View →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
 | Senior SRE Engineer 高级SRE工程师 | Remote | [View →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
-| Community Manager | Remote | [View →](https://www.remotejobscan.com/job/23671/community-manager/) |
-| Senior Counsel, Competition | Hybrid | [View →](https://www.remotejobscan.com/job/23679/senior-counsel-competition/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
