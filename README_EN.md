@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（16 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -38,9 +38,6 @@
 | Head of KYC | Remote | [View →](https://www.remotejobscan.com/job/17452/head-of-kyc/) |
 | Workplace Business Partner | On-site | [View →](https://www.remotejobscan.com/job/23712/workplace-business-partner/) |
 | Engineering Manager (Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/20984/engineering-manager-agent-engine/) |
-| Senior Account Executive, FSI | Remote | [View →](https://www.remotejobscan.com/job/23702/senior-account-executive-fsi/) |
-| Client Success Support Specialist II | Remote | [View →](https://www.remotejobscan.com/job/23703/client-success-support-specialist-ii/) |
-| Manager, Government Enablement | Hybrid | [View →](https://www.remotejobscan.com/job/23700/manager-government-enablement/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 16:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 17:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
