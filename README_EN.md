@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4239</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4240</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Account Executive - Public Sector (Defence & Intelligence) | On-site | [View →](https://www.remotejobscan.com/job/23739/senior-account-executive-public-sector-defence-intelligence/) |
 | Security Engineer Intern | Hybrid | [View →](https://www.remotejobscan.com/job/20300/security-engineer-intern/) |
 | Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | Senior Software Engineer | Remote | [View →](https://www.remotejobscan.com/job/18511/senior-software-engineer/) |
@@ -41,7 +42,6 @@
 | Client Success Support Specialist II | Remote | [View →](https://www.remotejobscan.com/job/23703/client-success-support-specialist-ii/) |
 | Manager, Government Enablement | Hybrid | [View →](https://www.remotejobscan.com/job/23700/manager-government-enablement/) |
 | Growth - Digital Marketing (Business) | Hybrid | [View →](https://www.remotejobscan.com/job/11475/growth-digital-marketing-business/) |
-| Counsel, Commercial Technology | Remote | [View →](https://www.remotejobscan.com/job/23701/counsel-commercial-technology/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 12:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 12:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

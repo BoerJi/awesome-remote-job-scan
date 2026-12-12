@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4239</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4240</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级客户总监 - 公共部门（国防与情报） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23739/senior-account-executive-public-sector-defence-intelligence/) |
 | 安全工程师实习生 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20300/security-engineer-intern/) |
 | 产品安全工程师，攻击性安全 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | 高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18511/senior-software-engineer/) |
@@ -41,7 +42,6 @@
 | 客户成功支持专员II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23703/client-success-support-specialist-ii/) |
 | 政府赋能经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23700/manager-government-enablement/) |
 | 增长 - 数字营销（商业） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/11475/growth-digital-marketing-business/) |
-| 商业技术法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23701/counsel-commercial-technology/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
