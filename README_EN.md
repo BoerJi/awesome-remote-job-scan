@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（16 featured jobs）
+## 🆕 Latest Updates（13 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -36,8 +36,6 @@
 | Specialist, Custody Product Operations | Remote | [View →](https://www.remotejobscan.com/job/23736/specialist-custody-product-operations/) |
 | Cyber Defense & Response Engineer | Remote | [View →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
 | Technology Controls Analyst | Remote | [View →](https://www.remotejobscan.com/job/23731/technology-controls-analyst/) |
-| Security Engineer, Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
-| Analytics Lead, Full Stack (Merchant Pricing) | Remote | [View →](https://www.remotejobscan.com/job/23729/analytics-lead-full-stack-merchant-pricing/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +146,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

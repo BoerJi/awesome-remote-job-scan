@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（16 个精选职位）
+## 🆕 今日更新（13 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -36,8 +36,6 @@
 | 专责，保管产品运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23736/specialist-custody-product-operations/) |
 | 网络安全防御与响应工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21306/cyber-defense-response-engineer/) |
 | 技术控制分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23731/technology-controls-analyst/) |
-| 基础设施安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
-| 分析主管，全栈（商户定价） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23729/analytics-lead-full-stack-merchant-pricing/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +146,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
