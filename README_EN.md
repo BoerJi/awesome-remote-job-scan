@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4237</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4239</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -25,6 +25,8 @@
 |---|---|---|
 | Security Engineer Intern | Hybrid | [View →](https://www.remotejobscan.com/job/20300/security-engineer-intern/) |
 | Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
+| Senior Software Engineer | Remote | [View →](https://www.remotejobscan.com/job/18511/senior-software-engineer/) |
+| Strategic Senior Finance Analyst, Consumer | Remote | [View →](https://www.remotejobscan.com/job/17977/strategic-senior-finance-analyst-consumer/) |
 | Head of Finance, Canada | Remote | [View →](https://www.remotejobscan.com/job/20279/head-of-finance-canada/) |
 | Head of Design, Enterprise Verticals | On-site | [View →](https://www.remotejobscan.com/job/23737/head-of-design-enterprise-verticals/) |
 | Specialist, Custody Product Operations | Remote | [View →](https://www.remotejobscan.com/job/23736/specialist-custody-product-operations/) |
@@ -40,8 +42,6 @@
 | Manager, Government Enablement | Hybrid | [View →](https://www.remotejobscan.com/job/23700/manager-government-enablement/) |
 | Growth - Digital Marketing (Business) | Hybrid | [View →](https://www.remotejobscan.com/job/11475/growth-digital-marketing-business/) |
 | Counsel, Commercial Technology | Remote | [View →](https://www.remotejobscan.com/job/23701/counsel-commercial-technology/) |
-| SRE Engineer SRE工程师（监控日志中间件） | Remote | [View →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
-| Senior SRE Engineer 高级SRE工程师 | Remote | [View →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

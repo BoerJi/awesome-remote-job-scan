@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4237</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4239</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -25,6 +25,8 @@
 |---|---|---|
 | 安全工程师实习生 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20300/security-engineer-intern/) |
 | 产品安全工程师，攻击性安全 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
+| 高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18511/senior-software-engineer/) |
+| 战略高级财务分析师，消费者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17977/strategic-senior-finance-analyst-consumer/) |
 | 加拿大财务主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20279/head-of-finance-canada/) |
 | 企业级业务设计主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23737/head-of-design-enterprise-verticals/) |
 | 专责，保管产品运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23736/specialist-custody-product-operations/) |
@@ -40,8 +42,6 @@
 | 政府赋能经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23700/manager-government-enablement/) |
 | 增长 - 数字营销（商业） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/11475/growth-digital-marketing-business/) |
 | 商业技术法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23701/counsel-commercial-technology/) |
-| SRE Engineer SRE工程师（监控日志中间件） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19017/sre-engineer-sre/) |
-| Senior SRE Engineer 高级SRE工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19009/senior-sre-engineer-sre/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 11:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-12 11:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
