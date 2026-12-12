@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4238</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4239</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（14 featured jobs）
+## 🆕 Latest Updates（16 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Account Executive - Public Sector (Federal Civilian) | Remote | [View →](https://www.remotejobscan.com/job/23747/senior-account-executive-public-sector-federal-civilian/) |
+| Senior Technical Program Manager, Onboarding, Growth & Yield | Remote | [View →](https://www.remotejobscan.com/job/23746/senior-technical-program-manager-onboarding-growth-yield/) |
+| Senior Technical Program Manager, CDP & Coinbase for Agents | Remote | [View →](https://www.remotejobscan.com/job/23745/senior-technical-program-manager-cdp-coinbase-for-agents/) |
 | Senior Account Executive - Public Sector (Defence & Intelligence) | On-site | [View →](https://www.remotejobscan.com/job/23739/senior-account-executive-public-sector-defence-intelligence/) |
 | Security Engineer Intern | Hybrid | [View →](https://www.remotejobscan.com/job/20300/security-engineer-intern/) |
 | Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
@@ -35,7 +38,6 @@
 | Technology Controls Analyst | Remote | [View →](https://www.remotejobscan.com/job/23731/technology-controls-analyst/) |
 | Security Engineer, Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
 | Analytics Lead, Full Stack (Merchant Pricing) | Remote | [View →](https://www.remotejobscan.com/job/23729/analytics-lead-full-stack-merchant-pricing/) |
-| Head of KYC | Remote | [View →](https://www.remotejobscan.com/job/17452/head-of-kyc/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -146,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-12 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
