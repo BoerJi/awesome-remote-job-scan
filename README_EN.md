@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4234</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4235</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（3 featured jobs）
+## 🆕 Latest Updates（4 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Regional Sales Director - Commercial, New York | Remote | [View →](https://www.remotejobscan.com/job/23749/regional-sales-director-commercial-new-york/) |
 | Senior Account Executive - Public Sector (Federal Civilian) | Remote | [View →](https://www.remotejobscan.com/job/23747/senior-account-executive-public-sector-federal-civilian/) |
 | Senior Technical Program Manager, Onboarding, Growth & Yield | Remote | [View →](https://www.remotejobscan.com/job/23746/senior-technical-program-manager-onboarding-growth-yield/) |
 | Senior Technical Program Manager, CDP & Coinbase for Agents | Remote | [View →](https://www.remotejobscan.com/job/23745/senior-technical-program-manager-cdp-coinbase-for-agents/) |
@@ -136,6 +137,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
