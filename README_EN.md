@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（8 featured jobs）
+## 🆕 Latest Updates（4 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -27,10 +27,6 @@
 | Senior Technical Program Manager, Onboarding, Growth & Yield | Remote | [View →](https://www.remotejobscan.com/job/23746/senior-technical-program-manager-onboarding-growth-yield/) |
 | Senior Technical Program Manager, CDP & Coinbase for Agents | Remote | [View →](https://www.remotejobscan.com/job/23745/senior-technical-program-manager-cdp-coinbase-for-agents/) |
 | Senior Account Executive - Public Sector (Defence & Intelligence) | On-site | [View →](https://www.remotejobscan.com/job/23739/senior-account-executive-public-sector-defence-intelligence/) |
-| Security Engineer Intern | Hybrid | [View →](https://www.remotejobscan.com/job/20300/security-engineer-intern/) |
-| Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
-| Senior Software Engineer | Remote | [View →](https://www.remotejobscan.com/job/18511/senior-software-engineer/) |
-| Strategic Senior Finance Analyst, Consumer | Remote | [View →](https://www.remotejobscan.com/job/17977/strategic-senior-finance-analyst-consumer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -141,6 +137,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 09:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 10:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

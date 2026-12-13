@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（8 个精选职位）
+## 🆕 今日更新（4 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -27,10 +27,6 @@
 | 高级技术项目经理，新用户引导、增长与收益 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23746/senior-technical-program-manager-onboarding-growth-yield/) |
 | 高级技术项目经理，CDP与代理版Coinbase | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23745/senior-technical-program-manager-cdp-coinbase-for-agents/) |
 | 高级客户总监 - 公共部门（国防与情报） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23739/senior-account-executive-public-sector-defence-intelligence/) |
-| 安全工程师实习生 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20300/security-engineer-intern/) |
-| 产品安全工程师，攻击性安全 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
-| 高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18511/senior-software-engineer/) |
-| 战略高级财务分析师，消费者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17977/strategic-senior-finance-analyst-consumer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -141,6 +137,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-13 09:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-13 10:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
