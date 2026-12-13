@@ -19,12 +19,11 @@
 
 ---
 
-## 🆕 今日更新（2 个精选职位）
+## 🆕 今日更新（1 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
 | 纽约商业区域销售总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23749/regional-sales-director-commercial-new-york/) |
-| 高级客户经理 - 公共部门（联邦文职） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23747/senior-account-executive-public-sector-federal-civilian/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -135,6 +134,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-13 18:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-13 19:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

@@ -19,12 +19,11 @@
 
 ---
 
-## 🆕 Latest Updates（2 featured jobs）
+## 🆕 Latest Updates（1 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
 | Regional Sales Director - Commercial, New York | Remote | [View →](https://www.remotejobscan.com/job/23749/regional-sales-director-commercial-new-york/) |
-| Senior Account Executive - Public Sector (Federal Civilian) | Remote | [View →](https://www.remotejobscan.com/job/23747/senior-account-executive-public-sector-federal-civilian/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -135,6 +134,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 18:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 19:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
