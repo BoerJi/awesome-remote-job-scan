@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（9 featured jobs）
+## 🆕 Latest Updates（8 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -31,7 +31,6 @@
 | Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | Senior Software Engineer | Remote | [View →](https://www.remotejobscan.com/job/18511/senior-software-engineer/) |
 | Strategic Senior Finance Analyst, Consumer | Remote | [View →](https://www.remotejobscan.com/job/17977/strategic-senior-finance-analyst-consumer/) |
-| Head of Finance, Canada | Remote | [View →](https://www.remotejobscan.com/job/20279/head-of-finance-canada/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -142,6 +141,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 00:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 01:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
