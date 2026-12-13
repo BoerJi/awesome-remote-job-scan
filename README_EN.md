@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4239</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4240</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（1 featured jobs）
+## 🆕 Latest Updates（2 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Member of Technical Staff (Application Security Engineer) | On-site | [View →](https://www.remotejobscan.com/job/23750/member-of-technical-staff-application-security-engineer/) |
 | Regional Sales Director - Commercial, New York | Remote | [View →](https://www.remotejobscan.com/job/23749/regional-sales-director-commercial-new-york/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
@@ -134,6 +135,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-13 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
