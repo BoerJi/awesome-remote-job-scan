@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4236</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4226</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 基础设施安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
 | (高级/首席) 产品经理，永续合约 DEX 交易与 API | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23778/seniorprincipal-product-manager-perp-dex-trading-api/) |
 | 人才获取合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
 | 高级经理/经理，前派驻工程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23766/managersenior-manager-forward-deployed-engineering/) |
@@ -40,7 +41,6 @@
 | 市场情报与洞察经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
 | 解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
 | AFC专员（KYC/KYB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
-| AFC专员（KYT和交易监控） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
