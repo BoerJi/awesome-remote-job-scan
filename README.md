@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4112</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4111</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -34,7 +34,6 @@
 | 高级招聘专员I | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23803/senior-recruiter-i/) |
 | 解决方案助理 II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23802/resolutions-associate-ii/) |
 | 企业就绪与身份软件工程经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23801/software-engineering-manager-enterprise-readiness-identity/) |
-| 高级软件工程师（钱包支付） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23799/senior-software-engineer-wallet-payment/) |
 | 增长营销营销洞察分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
 | 高级品牌文案 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23798/senior-brand-copywriter/) |
 | 高级合规主管，合规与道德 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19911/senior-compliance-lead-compliance-ethics/) |
@@ -42,6 +41,7 @@
 | 商业开发代表，商业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
 | 软件工程师，连接 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19276/software-engineer-connect/) |
 | 基础设施安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
+| (高级/首席) 产品经理，永续合约 DEX 交易与 API | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23778/seniorprincipal-product-manager-perp-dex-trading-api/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 21:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 22:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
