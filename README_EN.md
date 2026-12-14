@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4155</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4142</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Brand Copywriter | Remote | [View →](https://www.remotejobscan.com/job/23798/senior-brand-copywriter/) |
+| Senior Compliance Lead, Compliance & Ethics | On-site | [View →](https://www.remotejobscan.com/job/19911/senior-compliance-lead-compliance-ethics/) |
+| Software Engineer, Runtimes | Hybrid | [View →](https://www.remotejobscan.com/job/20076/software-engineer-runtimes/) |
+| Business Development Representative, Commercial | Hybrid | [View →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
 | Software Engineer, Connect | Hybrid | [View →](https://www.remotejobscan.com/job/19276/software-engineer-connect/) |
 | Security Engineer, Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
 | (Senior/Principal) Product Manager, Perp DEX Trading & API | On-site | [View →](https://www.remotejobscan.com/job/23778/seniorprincipal-product-manager-perp-dex-trading-api/) |
@@ -38,9 +42,6 @@
 | Staff Data Engineer, Market Data | Remote | [View →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
 | Manager, Markets Sales | Remote | [View →](https://www.remotejobscan.com/job/16860/manager-markets-sales/) |
 | (Senior) Product Manager, Web3 Security and Risk Control | On-site | [View →](https://www.remotejobscan.com/job/23760/senior-product-manager-web3-security-and-risk-control/) |
-| Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
-| Market Intelligence & Insights Manager | Remote | [View →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
-| Solutions Architect | Remote | [View →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

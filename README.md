@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4155</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4142</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级品牌文案 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23798/senior-brand-copywriter/) |
+| 高级合规主管，合规与道德 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19911/senior-compliance-lead-compliance-ethics/) |
+| 软件工程师，运行时 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20076/software-engineer-runtimes/) |
+| 商业开发代表，商业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
 | 软件工程师，连接 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19276/software-engineer-connect/) |
 | 基础设施安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
 | (高级/首席) 产品经理，永续合约 DEX 交易与 API | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23778/seniorprincipal-product-manager-perp-dex-trading-api/) |
@@ -38,9 +42,6 @@
 | 市场数据高级数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
 | 市场销售经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/16860/manager-markets-sales/) |
 | (高级) Web3安全与风险控制产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23760/senior-product-manager-web3-security-and-risk-control/) |
-| Futures Content Operations 合约内容运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
-| 市场情报与洞察经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
-| 解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 18:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 18:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
