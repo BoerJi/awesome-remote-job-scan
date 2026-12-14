@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4251</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4253</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Product Manager, DevOps and AI Agent | On-site | [View →](https://www.remotejobscan.com/job/20322/senior-product-manager-devops-and-ai-agent/) |
+| Senior Product Designer, Risk | On-site | [View →](https://www.remotejobscan.com/job/23476/senior-product-designer-risk/) |
 | Head of Compliance, EU & UK | On-site | [View →](https://www.remotejobscan.com/job/17877/head-of-compliance-eu-uk/) |
 | Senior Product Manager, Risk | Remote | [View →](https://www.remotejobscan.com/job/19277/senior-product-manager-risk/) |
 | Sr Manager, Infrastructure Sales | Remote | [View →](https://www.remotejobscan.com/job/18598/sr-manager-infrastructure-sales/) |
@@ -39,8 +41,6 @@
 | Operations Manager | Remote | [View →](https://www.remotejobscan.com/job/17489/operations-manager/) |
 | Applied AI Architect, Cyber | Korea | Hybrid | [View →](https://www.remotejobscan.com/job/23754/applied-ai-architect-cyber-korea/) |
 | Post-Listing Operations Manager Post Listing运营专家 | Remote | [View →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
-| Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | On-site | [View →](https://www.remotejobscan.com/job/23568/customer-experience-manager-escalation-trading-services-mandarin-support/) |
-| Senior Compliance Analyst, Special Investigations | On-site | [View →](https://www.remotejobscan.com/job/23564/senior-compliance-analyst-special-investigations/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
