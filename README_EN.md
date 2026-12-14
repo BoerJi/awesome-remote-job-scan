@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4121</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4110</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Security Operations Engineer | Remote | [View →](https://www.remotejobscan.com/job/23807/security-operations-engineer/) |
 | Senior Recruiter I | Remote | [View →](https://www.remotejobscan.com/job/23803/senior-recruiter-i/) |
 | Resolutions Associate II | Remote | [View →](https://www.remotejobscan.com/job/23802/resolutions-associate-ii/) |
 | Software Engineering Manager, Enterprise Readiness & Identity | On-site | [View →](https://www.remotejobscan.com/job/23801/software-engineering-manager-enterprise-readiness-identity/) |
@@ -40,8 +41,6 @@
 | Senior Product Manager, DevOps and AI Agent | On-site | [View →](https://www.remotejobscan.com/job/20322/senior-product-manager-devops-and-ai-agent/) |
 | Senior Product Designer, Risk | On-site | [View →](https://www.remotejobscan.com/job/23476/senior-product-designer-risk/) |
 | Senior/Principal Product Manager, DEX Trading | On-site | [View →](https://www.remotejobscan.com/job/23763/seniorprincipal-product-manager-dex-trading/) |
-| Head of Compliance, EU & UK | On-site | [View →](https://www.remotejobscan.com/job/17877/head-of-compliance-eu-uk/) |
-| Senior Product Manager, Risk | Remote | [View →](https://www.remotejobscan.com/job/19277/senior-product-manager-risk/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

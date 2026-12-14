@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4121</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4110</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 安全运维工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23807/security-operations-engineer/) |
 | 高级招聘专员I | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23803/senior-recruiter-i/) |
 | 解决方案助理 II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23802/resolutions-associate-ii/) |
 | 企业就绪与身份软件工程经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23801/software-engineering-manager-enterprise-readiness-identity/) |
@@ -40,8 +41,6 @@
 | 高级产品经理，DevOps和AI代理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20322/senior-product-manager-devops-and-ai-agent/) |
 | 高级产品设计师，风险 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23476/senior-product-designer-risk/) |
 | 高级/首席产品经理，DEX交易 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23763/seniorprincipal-product-manager-dex-trading/) |
-| 合规主管，欧盟及英国 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17877/head-of-compliance-eu-uk/) |
-| 高级风险管理产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19277/senior-product-manager-risk/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 20:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 20:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
