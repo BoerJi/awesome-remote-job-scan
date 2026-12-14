@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4110</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4112</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,13 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Fraud Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23819/fraud-surveillance-analyst-ii/) |
+| Sales Enablement Manager | Remote | [View →](https://www.remotejobscan.com/job/23547/sales-enablement-manager/) |
+| Trade Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23820/trade-surveillance-analyst-ii/) |
+| Software Engineer, Model Serving Platform (Performance) | Hybrid | [View →](https://www.remotejobscan.com/job/23523/software-engineer-model-serving-platform-performance/) |
+| Account Director, SMB | Hybrid | [View →](https://www.remotejobscan.com/job/23816/account-director-smb/) |
+| DevSecOps Engineer | Remote | [View →](https://www.remotejobscan.com/job/23814/devsecops-engineer/) |
+| Senior Associate, Business Development | Remote | [View →](https://www.remotejobscan.com/job/9192/senior-associate-business-development/) |
 | Security Operations Engineer | Remote | [View →](https://www.remotejobscan.com/job/23807/security-operations-engineer/) |
 | Senior Recruiter I | Remote | [View →](https://www.remotejobscan.com/job/23803/senior-recruiter-i/) |
 | Resolutions Associate II | Remote | [View →](https://www.remotejobscan.com/job/23802/resolutions-associate-ii/) |
@@ -35,12 +42,6 @@
 | Business Development Representative, Commercial | Hybrid | [View →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
 | Software Engineer, Connect | Hybrid | [View →](https://www.remotejobscan.com/job/19276/software-engineer-connect/) |
 | Security Engineer, Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
-| (Senior/Principal) Product Manager, Perp DEX Trading & API | On-site | [View →](https://www.remotejobscan.com/job/23778/seniorprincipal-product-manager-perp-dex-trading-api/) |
-| Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
-| Manager/Senior Manager, Forward Deployed Engineering | Remote | [View →](https://www.remotejobscan.com/job/23766/managersenior-manager-forward-deployed-engineering/) |
-| Senior Product Manager, DevOps and AI Agent | On-site | [View →](https://www.remotejobscan.com/job/20322/senior-product-manager-devops-and-ai-agent/) |
-| Senior Product Designer, Risk | On-site | [View →](https://www.remotejobscan.com/job/23476/senior-product-designer-risk/) |
-| Senior/Principal Product Manager, DEX Trading | On-site | [View →](https://www.remotejobscan.com/job/23763/seniorprincipal-product-manager-dex-trading/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

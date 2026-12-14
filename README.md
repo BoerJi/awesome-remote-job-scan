@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4110</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4112</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,13 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 欺诈监控分析师II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23819/fraud-surveillance-analyst-ii/) |
+| 销售赋能经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23547/sales-enablement-manager/) |
+| 交易监控分析师II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23820/trade-surveillance-analyst-ii/) |
+| 软件工程师，模型服务平台（性能） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23523/software-engineer-model-serving-platform-performance/) |
+| 中小型企业客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23816/account-director-smb/) |
+| DevSecOps工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23814/devsecops-engineer/) |
+| 高级业务发展助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9192/senior-associate-business-development/) |
 | 安全运维工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23807/security-operations-engineer/) |
 | 高级招聘专员I | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23803/senior-recruiter-i/) |
 | 解决方案助理 II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23802/resolutions-associate-ii/) |
@@ -35,12 +42,6 @@
 | 商业开发代表，商业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
 | 软件工程师，连接 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19276/software-engineer-connect/) |
 | 基础设施安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
-| (高级/首席) 产品经理，永续合约 DEX 交易与 API | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23778/seniorprincipal-product-manager-perp-dex-trading-api/) |
-| 人才获取合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
-| 高级经理/经理，前派驻工程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23766/managersenior-manager-forward-deployed-engineering/) |
-| 高级产品经理，DevOps和AI代理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20322/senior-product-manager-devops-and-ai-agent/) |
-| 高级产品设计师，风险 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23476/senior-product-designer-risk/) |
-| 高级/首席产品经理，DEX交易 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23763/seniorprincipal-product-manager-dex-trading/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
