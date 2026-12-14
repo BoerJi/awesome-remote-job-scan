@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4225</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4156</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Software Engineer, Connect | Hybrid | [View →](https://www.remotejobscan.com/job/19276/software-engineer-connect/) |
 | Security Engineer, Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
 | (Senior/Principal) Product Manager, Perp DEX Trading & API | On-site | [View →](https://www.remotejobscan.com/job/23778/seniorprincipal-product-manager-perp-dex-trading-api/) |
 | Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
@@ -40,7 +41,6 @@
 | Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
 | Market Intelligence & Insights Manager | Remote | [View →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
 | Solutions Architect | Remote | [View →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
-| AFC Officer (KYC/KYB) | Remote | [View →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
