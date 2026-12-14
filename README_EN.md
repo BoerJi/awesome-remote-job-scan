@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4111</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4128</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,19 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Community Specialist/Manager | Remote | [View →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
+| Partnerships & Business Development Manager | Remote | [View →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| Key account manager | Remote | [View →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Golang Engineer | Remote | [View →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| iOS Engineer | Remote | [View →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
+| Software Testing Developer | Remote | [View →](https://www.remotejobscan.com/job/7887/software-testing-developer/) |
+| Senior Security Operations Engineer | Remote | [View →](https://www.remotejobscan.com/job/19225/senior-security-operations-engineer/) |
+| Senior/Product Marketing Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23829/seniorproduct-marketing-manager/) |
+| Revenue Operations Analyst, Reporting & Insights | Remote | [View →](https://www.remotejobscan.com/job/23828/revenue-operations-analyst-reporting-insights/) |
+| Full-Stack Engineer (Frontend Leaning) - ElevenAI | Remote | [View →](https://www.remotejobscan.com/job/23823/full-stack-engineer-frontend-leaning-elevenai/) |
+| Safety Engineer (Backend Leaning) | Remote | [View →](https://www.remotejobscan.com/job/23822/safety-engineer-backend-leaning/) |
+| Engineering - Internal AI Transformation | Remote | [View →](https://www.remotejobscan.com/job/23821/engineering-internal-ai-transformation/) |
+| Legal Counsel, Europe | Remote | [View →](https://www.remotejobscan.com/job/23824/legal-counsel-europe/) |
 | Fraud Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23819/fraud-surveillance-analyst-ii/) |
 | Sales Enablement Manager | Remote | [View →](https://www.remotejobscan.com/job/23547/sales-enablement-manager/) |
 | Trade Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23820/trade-surveillance-analyst-ii/) |
@@ -30,23 +43,11 @@
 | Account Director, SMB | Hybrid | [View →](https://www.remotejobscan.com/job/23816/account-director-smb/) |
 | DevSecOps Engineer | Remote | [View →](https://www.remotejobscan.com/job/23814/devsecops-engineer/) |
 | Senior Associate, Business Development | Remote | [View →](https://www.remotejobscan.com/job/9192/senior-associate-business-development/) |
-| Security Operations Engineer | Remote | [View →](https://www.remotejobscan.com/job/23807/security-operations-engineer/) |
-| Senior Recruiter I | Remote | [View →](https://www.remotejobscan.com/job/23803/senior-recruiter-i/) |
-| Resolutions Associate II | Remote | [View →](https://www.remotejobscan.com/job/23802/resolutions-associate-ii/) |
-| Software Engineering Manager, Enterprise Readiness & Identity | On-site | [View →](https://www.remotejobscan.com/job/23801/software-engineering-manager-enterprise-readiness-identity/) |
-| Marketing Insights Analyst, Growth Marketing | Remote | [View →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
-| Senior Brand Copywriter | Remote | [View →](https://www.remotejobscan.com/job/23798/senior-brand-copywriter/) |
-| Senior Compliance Lead, Compliance & Ethics | On-site | [View →](https://www.remotejobscan.com/job/19911/senior-compliance-lead-compliance-ethics/) |
-| Software Engineer, Runtimes | Hybrid | [View →](https://www.remotejobscan.com/job/20076/software-engineer-runtimes/) |
-| Business Development Representative, Commercial | Hybrid | [View →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
-| Software Engineer, Connect | Hybrid | [View →](https://www.remotejobscan.com/job/19276/software-engineer-connect/) |
-| Security Engineer, Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
-| (Senior/Principal) Product Manager, Perp DEX Trading & API | On-site | [View →](https://www.remotejobscan.com/job/23778/seniorprincipal-product-manager-perp-dex-trading-api/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（96 companies）
+## 🏢 Companies Tracked（97 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -61,6 +62,7 @@
 | <img src="images/ashby.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Ashby"> | <a href="https://www.ashbyhq.com">Ashby</a> | [View jobs →](https://www.remotejobscan.com/?company=ashby) |
 | <img src="images/aster.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aster"> | <a href="https://asterdex.com">Aster</a> | [View jobs →](https://www.remotejobscan.com/?company=aster) |
 | <img src="images/binance.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Binance"> | <a href="https://www.binance.com">Binance</a> | [View jobs →](https://www.remotejobscan.com/?company=binance) |
+| <img src="images/bingx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BingX"> | <a href="https://bingx.com/">BingX</a> | [View jobs →](https://www.remotejobscan.com/?company=bingx) |
 | <img src="images/bitget.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bitget"> | <a href="https://www.bitget.com/">Bitget</a> | [View jobs →](https://www.remotejobscan.com/?company=bitget) |
 | <img src="images/bnb-chain.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BNB Chain"> | <a href="https://www.bnbchain.org">BNB Chain</a> | [View jobs →](https://www.remotejobscan.com/?company=bnb-chain) |
 | <img src="images/btse.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BTSE"> | <a href="https://www.btse.com">BTSE</a> | [View jobs →](https://www.remotejobscan.com/?company=btse) |
@@ -152,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4111</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>4128</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,19 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 社区专员/经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7907/community-specialistmanager/) |
+| 合作伙伴与业务发展经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7899/partnerships-business-development-manager/) |
+| 关键客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7896/key-account-manager/) |
+| Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7891/golang-engineer/) |
+| iOS工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7888/ios-engineer/) |
+| 软件测试开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7887/software-testing-developer/) |
+| 高级安全运维工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19225/senior-security-operations-engineer/) |
+| 高级产品营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23829/seniorproduct-marketing-manager/) |
+| 收入运营分析师，报告与分析 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23828/revenue-operations-analyst-reporting-insights/) |
+| 全栈工程师（前端倾向）- ElevenAI | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23823/full-stack-engineer-frontend-leaning-elevenai/) |
+| 安全工程师（后端倾向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23822/safety-engineer-backend-leaning/) |
+| 工程 - 内部AI转型 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23821/engineering-internal-ai-transformation/) |
+| 欧洲法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23824/legal-counsel-europe/) |
 | 欺诈监控分析师II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23819/fraud-surveillance-analyst-ii/) |
 | 销售赋能经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23547/sales-enablement-manager/) |
 | 交易监控分析师II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23820/trade-surveillance-analyst-ii/) |
@@ -30,23 +43,11 @@
 | 中小型企业客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23816/account-director-smb/) |
 | DevSecOps工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23814/devsecops-engineer/) |
 | 高级业务发展助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9192/senior-associate-business-development/) |
-| 安全运维工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23807/security-operations-engineer/) |
-| 高级招聘专员I | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23803/senior-recruiter-i/) |
-| 解决方案助理 II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23802/resolutions-associate-ii/) |
-| 企业就绪与身份软件工程经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23801/software-engineering-manager-enterprise-readiness-identity/) |
-| 增长营销营销洞察分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
-| 高级品牌文案 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23798/senior-brand-copywriter/) |
-| 高级合规主管，合规与道德 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19911/senior-compliance-lead-compliance-ethics/) |
-| 软件工程师，运行时 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20076/software-engineer-runtimes/) |
-| 商业开发代表，商业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23246/business-development-representative-commercial/) |
-| 软件工程师，连接 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19276/software-engineer-connect/) |
-| 基础设施安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23730/security-engineer-infrastructure/) |
-| (高级/首席) 产品经理，永续合约 DEX 交易与 API | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23778/seniorprincipal-product-manager-perp-dex-trading-api/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 已收录公司（96 家）
+## 🏢 已收录公司（97 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
@@ -61,6 +62,7 @@
 | <img src="images/ashby.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Ashby"> | <a href="https://www.ashbyhq.com">Ashby</a> | [查看职位 →](https://www.remotejobscan.com/?company=ashby) |
 | <img src="images/aster.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aster"> | <a href="https://asterdex.com">Aster</a> | [查看职位 →](https://www.remotejobscan.com/?company=aster) |
 | <img src="images/binance.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Binance"> | <a href="https://www.binance.com">Binance</a> | [查看职位 →](https://www.remotejobscan.com/?company=binance) |
+| <img src="images/bingx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BingX"> | <a href="https://bingx.com/">BingX</a> | [查看职位 →](https://www.remotejobscan.com/?company=bingx) |
 | <img src="images/bitget.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Bitget"> | <a href="https://www.bitget.com/">Bitget</a> | [查看职位 →](https://www.remotejobscan.com/?company=bitget) |
 | <img src="images/bnb-chain.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BNB Chain"> | <a href="https://www.bnbchain.org">BNB Chain</a> | [查看职位 →](https://www.remotejobscan.com/?company=bnb-chain) |
 | <img src="images/btse.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="BTSE"> | <a href="https://www.btse.com">BTSE</a> | [查看职位 →](https://www.remotejobscan.com/?company=btse) |
@@ -152,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
