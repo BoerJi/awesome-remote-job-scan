@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4250</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4251</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（15 featured jobs）
+## 🆕 Latest Updates（17 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
+| Market Intelligence & Insights Manager | Remote | [View →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
 | Solutions Architect | Remote | [View →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
 | AFC Officer (KYC/KYB) | Remote | [View →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
 | AFC Officer (KYT and Transaction Monitoring) | Remote | [View →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
@@ -148,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 07:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 07:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

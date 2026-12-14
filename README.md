@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4250</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4251</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（15 个精选职位）
+## 🆕 今日更新（17 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Futures Content Operations 合约内容运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
+| 市场情报与洞察经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
 | 解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
 | AFC专员（KYC/KYB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
 | AFC专员（KYT和交易监控） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
@@ -148,6 +150,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 07:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 07:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
