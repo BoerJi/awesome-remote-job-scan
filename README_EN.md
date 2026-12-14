@@ -19,10 +19,13 @@
 
 ---
 
-## 🆕 Latest Updates（12 featured jobs）
+## 🆕 Latest Updates（15 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Solutions Architect | Remote | [View →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
+| AFC Officer (KYC/KYB) | Remote | [View →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
+| AFC Officer (KYT and Transaction Monitoring) | Remote | [View →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
 | Operations Manager | Remote | [View →](https://www.remotejobscan.com/job/17489/operations-manager/) |
 | Applied AI Architect, Cyber | Korea | Hybrid | [View →](https://www.remotejobscan.com/job/23754/applied-ai-architect-cyber-korea/) |
 | Post-Listing Operations Manager Post Listing运营专家 | Remote | [View →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
@@ -145,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 05:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 05:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
