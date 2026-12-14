@@ -14,16 +14,23 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4247</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4253</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（20 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Head of Compliance, EU & UK | On-site | [View →](https://www.remotejobscan.com/job/17877/head-of-compliance-eu-uk/) |
+| Senior Product Manager, Risk | Remote | [View →](https://www.remotejobscan.com/job/19277/senior-product-manager-risk/) |
+| Sr Manager, Infrastructure Sales | Remote | [View →](https://www.remotejobscan.com/job/18598/sr-manager-infrastructure-sales/) |
+| Senior Sales Associate - CB Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/18910/senior-sales-associate-cb-infrastructure/) |
+| Staff Data Engineer, Market Data | Remote | [View →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
+| Manager, Markets Sales | Remote | [View →](https://www.remotejobscan.com/job/16860/manager-markets-sales/) |
 | (Senior) Product Manager, Web3 Security and Risk Control | On-site | [View →](https://www.remotejobscan.com/job/23760/senior-product-manager-web3-security-and-risk-control/) |
+| (Senior) Product Manager, DEX Institution Trading | On-site | [View →](https://www.remotejobscan.com/job/23759/senior-product-manager-dex-institution-trading/) |
 | Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
 | Market Intelligence & Insights Manager | Remote | [View →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
 | Solutions Architect | Remote | [View →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
@@ -34,13 +41,6 @@
 | Post-Listing Operations Manager Post Listing运营专家 | Remote | [View →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
 | Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | On-site | [View →](https://www.remotejobscan.com/job/23568/customer-experience-manager-escalation-trading-services-mandarin-support/) |
 | Senior Compliance Analyst, Special Investigations | On-site | [View →](https://www.remotejobscan.com/job/23564/senior-compliance-analyst-special-investigations/) |
-| Senior Manager, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/23497/senior-manager-financial-crime-compliance-qa/) |
-| Senior Compliance Analyst, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/21240/senior-compliance-analyst-financial-crime-compliance-qa/) |
-| Manager, Cyber - Applied AI Architect | Hybrid | [View →](https://www.remotejobscan.com/job/23753/manager-cyber-applied-ai-architect/) |
-| Senior Solutions Architect (Australia) | Remote | [View →](https://www.remotejobscan.com/job/23752/senior-solutions-architect-australia/) |
-| Senior Internal Events Manager | Remote | [View →](https://www.remotejobscan.com/job/23751/senior-internal-events-manager/) |
-| Member of Technical Staff (Application Security Engineer) | On-site | [View →](https://www.remotejobscan.com/job/23750/member-of-technical-staff-application-security-engineer/) |
-| Regional Sales Director - Commercial, New York | Remote | [View →](https://www.remotejobscan.com/job/23749/regional-sales-director-commercial-new-york/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

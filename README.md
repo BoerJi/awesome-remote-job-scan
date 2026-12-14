@@ -14,16 +14,23 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4247</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4253</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（19 个精选职位）
+## 🆕 今日更新（20 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 合规主管，欧盟及英国 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17877/head-of-compliance-eu-uk/) |
+| 高级风险管理产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19277/senior-product-manager-risk/) |
+| 基础设施销售高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18598/sr-manager-infrastructure-sales/) |
+| 高级销售助理 - CB基础设施 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18910/senior-sales-associate-cb-infrastructure/) |
+| 市场数据高级数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
+| 市场销售经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/16860/manager-markets-sales/) |
 | (高级) Web3安全与风险控制产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23760/senior-product-manager-web3-security-and-risk-control/) |
+| (高级) DEX机构交易产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23759/senior-product-manager-dex-institution-trading/) |
 | Futures Content Operations 合约内容运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
 | 市场情报与洞察经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
 | 解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
@@ -34,13 +41,6 @@
 | Post-Listing Operations Manager Post Listing运营专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
 | Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23568/customer-experience-manager-escalation-trading-services-mandarin-support/) |
 | 高级合规分析师，特别调查 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23564/senior-compliance-analyst-special-investigations/) |
-| 高级经理，金融犯罪合规质量保证 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23497/senior-manager-financial-crime-compliance-qa/) |
-| 高级合规分析师，金融犯罪合规质量保证 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21240/senior-compliance-analyst-financial-crime-compliance-qa/) |
-| 网络安全经理 - 应用AI架构师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23753/manager-cyber-applied-ai-architect/) |
-| 高级解决方案架构师（澳大利亚） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23752/senior-solutions-architect-australia/) |
-| 高级内部活动经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23751/senior-internal-events-manager/) |
-| 技术团队成员（应用安全工程师） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23750/member-of-technical-staff-application-security-engineer/) |
-| 纽约商业区域销售总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23749/regional-sales-director-commercial-new-york/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 09:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 09:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
