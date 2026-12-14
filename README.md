@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4245</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4241</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -24,8 +24,10 @@
 | 职位 | 地点 | 详情 |
 |---|---|---|
 | 人才获取合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
+| 高级经理/经理，前派驻工程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23766/managersenior-manager-forward-deployed-engineering/) |
 | 高级产品经理，DevOps和AI代理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20322/senior-product-manager-devops-and-ai-agent/) |
 | 高级产品设计师，风险 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23476/senior-product-designer-risk/) |
+| 高级/首席产品经理，DEX交易 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23763/seniorprincipal-product-manager-dex-trading/) |
 | 合规主管，欧盟及英国 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17877/head-of-compliance-eu-uk/) |
 | 高级风险管理产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19277/senior-product-manager-risk/) |
 | 基础设施销售高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18598/sr-manager-infrastructure-sales/) |
@@ -33,14 +35,12 @@
 | 市场数据高级数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
 | 市场销售经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/16860/manager-markets-sales/) |
 | (高级) Web3安全与风险控制产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23760/senior-product-manager-web3-security-and-risk-control/) |
-| (高级) DEX机构交易产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23759/senior-product-manager-dex-institution-trading/) |
 | Futures Content Operations 合约内容运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
 | 市场情报与洞察经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
 | 解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
 | AFC专员（KYC/KYB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
 | AFC专员（KYT和交易监控） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
 | 运营经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17489/operations-manager/) |
-| 网络安全应用AI架构师 | 韩国 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23754/applied-ai-architect-cyber-korea/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

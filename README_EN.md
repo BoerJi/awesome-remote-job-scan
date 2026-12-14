@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4245</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4241</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -24,8 +24,10 @@
 | Position | Location | Details |
 |---|---|---|
 | Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
+| Manager/Senior Manager, Forward Deployed Engineering | Remote | [View →](https://www.remotejobscan.com/job/23766/managersenior-manager-forward-deployed-engineering/) |
 | Senior Product Manager, DevOps and AI Agent | On-site | [View →](https://www.remotejobscan.com/job/20322/senior-product-manager-devops-and-ai-agent/) |
 | Senior Product Designer, Risk | On-site | [View →](https://www.remotejobscan.com/job/23476/senior-product-designer-risk/) |
+| Senior/Principal Product Manager, DEX Trading | On-site | [View →](https://www.remotejobscan.com/job/23763/seniorprincipal-product-manager-dex-trading/) |
 | Head of Compliance, EU & UK | On-site | [View →](https://www.remotejobscan.com/job/17877/head-of-compliance-eu-uk/) |
 | Senior Product Manager, Risk | Remote | [View →](https://www.remotejobscan.com/job/19277/senior-product-manager-risk/) |
 | Sr Manager, Infrastructure Sales | Remote | [View →](https://www.remotejobscan.com/job/18598/sr-manager-infrastructure-sales/) |
@@ -33,14 +35,12 @@
 | Staff Data Engineer, Market Data | Remote | [View →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
 | Manager, Markets Sales | Remote | [View →](https://www.remotejobscan.com/job/16860/manager-markets-sales/) |
 | (Senior) Product Manager, Web3 Security and Risk Control | On-site | [View →](https://www.remotejobscan.com/job/23760/senior-product-manager-web3-security-and-risk-control/) |
-| (Senior) Product Manager, DEX Institution Trading | On-site | [View →](https://www.remotejobscan.com/job/23759/senior-product-manager-dex-institution-trading/) |
 | Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
 | Market Intelligence & Insights Manager | Remote | [View →](https://www.remotejobscan.com/job/23757/market-intelligence-insights-manager/) |
 | Solutions Architect | Remote | [View →](https://www.remotejobscan.com/job/23756/solutions-architect/) |
 | AFC Officer (KYC/KYB) | Remote | [View →](https://www.remotejobscan.com/job/21252/afc-officer-kyckyb/) |
 | AFC Officer (KYT and Transaction Monitoring) | Remote | [View →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
 | Operations Manager | Remote | [View →](https://www.remotejobscan.com/job/17489/operations-manager/) |
-| Applied AI Architect, Cyber | Korea | Hybrid | [View →](https://www.remotejobscan.com/job/23754/applied-ai-architect-cyber-korea/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
