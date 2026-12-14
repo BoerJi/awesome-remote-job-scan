@@ -14,15 +14,20 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4249</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4253</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（4 个精选职位）
+## 🆕 今日更新（9 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23568/customer-experience-manager-escalation-trading-services-mandarin-support/) |
+| 高级合规分析师，特别调查 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23564/senior-compliance-analyst-special-investigations/) |
+| 高级经理，金融犯罪合规质量保证 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23497/senior-manager-financial-crime-compliance-qa/) |
+| 高级合规分析师，金融犯罪合规质量保证 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21240/senior-compliance-analyst-financial-crime-compliance-qa/) |
+| 网络安全经理 - 应用AI架构师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23753/manager-cyber-applied-ai-architect/) |
 | 高级解决方案架构师（澳大利亚） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23752/senior-solutions-architect-australia/) |
 | 高级内部活动经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23751/senior-internal-events-manager/) |
 | 技术团队成员（应用安全工程师） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23750/member-of-technical-staff-application-security-engineer/) |
@@ -137,6 +142,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 03:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 03:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

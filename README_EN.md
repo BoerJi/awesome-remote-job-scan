@@ -14,15 +14,20 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4249</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4253</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（4 featured jobs）
+## 🆕 Latest Updates（9 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | On-site | [View →](https://www.remotejobscan.com/job/23568/customer-experience-manager-escalation-trading-services-mandarin-support/) |
+| Senior Compliance Analyst, Special Investigations | On-site | [View →](https://www.remotejobscan.com/job/23564/senior-compliance-analyst-special-investigations/) |
+| Senior Manager, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/23497/senior-manager-financial-crime-compliance-qa/) |
+| Senior Compliance Analyst, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/21240/senior-compliance-analyst-financial-crime-compliance-qa/) |
+| Manager, Cyber - Applied AI Architect | Hybrid | [View →](https://www.remotejobscan.com/job/23753/manager-cyber-applied-ai-architect/) |
 | Senior Solutions Architect (Australia) | Remote | [View →](https://www.remotejobscan.com/job/23752/senior-solutions-architect-australia/) |
 | Senior Internal Events Manager | Remote | [View →](https://www.remotejobscan.com/job/23751/senior-internal-events-manager/) |
 | Member of Technical Staff (Application Security Engineer) | On-site | [View →](https://www.remotejobscan.com/job/23750/member-of-technical-staff-application-security-engineer/) |
@@ -137,6 +142,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 03:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 03:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
