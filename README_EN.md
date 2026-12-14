@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
 | Senior Product Manager, DevOps and AI Agent | On-site | [View →](https://www.remotejobscan.com/job/20322/senior-product-manager-devops-and-ai-agent/) |
 | Senior Product Designer, Risk | On-site | [View →](https://www.remotejobscan.com/job/23476/senior-product-designer-risk/) |
 | Head of Compliance, EU & UK | On-site | [View →](https://www.remotejobscan.com/job/17877/head-of-compliance-eu-uk/) |
@@ -40,7 +41,6 @@
 | AFC Officer (KYT and Transaction Monitoring) | Remote | [View →](https://www.remotejobscan.com/job/21259/afc-officer-kyt-and-transaction-monitoring/) |
 | Operations Manager | Remote | [View →](https://www.remotejobscan.com/job/17489/operations-manager/) |
 | Applied AI Architect, Cyber | Korea | Hybrid | [View →](https://www.remotejobscan.com/job/23754/applied-ai-architect-cyber-korea/) |
-| Post-Listing Operations Manager Post Listing运营专家 | Remote | [View →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 12:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 12:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
