@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4252</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4255</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（9 featured jobs）
+## 🆕 Latest Updates（12 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Operations Manager | Remote | [View →](https://www.remotejobscan.com/job/17489/operations-manager/) |
+| Applied AI Architect, Cyber | Korea | Hybrid | [View →](https://www.remotejobscan.com/job/23754/applied-ai-architect-cyber-korea/) |
+| Post-Listing Operations Manager Post Listing运营专家 | Remote | [View →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
 | Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | On-site | [View →](https://www.remotejobscan.com/job/23568/customer-experience-manager-escalation-trading-services-mandarin-support/) |
 | Senior Compliance Analyst, Special Investigations | On-site | [View →](https://www.remotejobscan.com/job/23564/senior-compliance-analyst-special-investigations/) |
 | Senior Manager, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/23497/senior-manager-financial-crime-compliance-qa/) |
@@ -142,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 04:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-14 04:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

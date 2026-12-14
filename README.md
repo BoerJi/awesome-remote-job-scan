@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4252</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4255</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（9 个精选职位）
+## 🆕 今日更新（12 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 运营经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17489/operations-manager/) |
+| 网络安全应用AI架构师 | 韩国 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23754/applied-ai-architect-cyber-korea/) |
+| Post-Listing Operations Manager Post Listing运营专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
 | Customer Experience Manager (Escalation & Trading Services, Mandarin Support) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23568/customer-experience-manager-escalation-trading-services-mandarin-support/) |
 | 高级合规分析师，特别调查 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23564/senior-compliance-analyst-special-investigations/) |
 | 高级经理，金融犯罪合规质量保证 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23497/senior-manager-financial-crime-compliance-qa/) |
@@ -142,6 +145,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 04:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 04:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
