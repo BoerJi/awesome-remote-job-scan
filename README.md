@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4240</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4255</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（2 个精选职位）
+## 🆕 今日更新（3 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级内部活动经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23751/senior-internal-events-manager/) |
 | 技术团队成员（应用安全工程师） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23750/member-of-technical-staff-application-security-engineer/) |
 | 纽约商业区域销售总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23749/regional-sales-director-commercial-new-york/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
@@ -135,6 +136,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 00:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-14 00:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
