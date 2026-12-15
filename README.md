@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4110</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4109</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 迪拜财务主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22178/head-of-finance-dubai/) |
+| API工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23866/api-engineer/) |
 | 合规分析师，市场监控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23862/compliance-analyst-market-surveillance/) |
 | B2B营销 - 法国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23863/b2b-marketing-france/) |
 | 高级续订经理 - 法国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23858/senior-renewals-manager-france/) |
@@ -41,13 +43,11 @@
 | 高级/资深工程师，数据治理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20232/seniorstaff-engineer-data-governance/) |
 | 高级/资深工程师，数据平台开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19703/seniorstaff-engineer-data-platform-development/) |
 | 高级/资深风险控制数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
-| 高级/资深数据工程师，分析与报告 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8826/seniorstaff-data-engineer-analytics-and-reporting/) |
-| 数据工程师，产品数据开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8825/data-engineer-product-data-development/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 已收录公司（96 家）
+## 🏢 已收录公司（95 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
@@ -123,7 +123,6 @@
 | <img src="images/polygon-labs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Polygon Labs"> | <a href="https://polygon.technology">Polygon Labs</a> | [查看职位 →](https://www.remotejobscan.com/?company=polygon-labs) |
 | <img src="images/predict.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Predict"> | <a href="https://predict.fun">Predict</a> | [查看职位 →](https://www.remotejobscan.com/?company=predict) |
 | <img src="images/qdrant.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Qdrant"> | <a href="https://qdrant.tech">Qdrant</a> | [查看职位 →](https://www.remotejobscan.com/?company=qdrant) |
-| <img src="images/reap.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Reap"> | <a href="https://www.reap.global">Reap</a> | [查看职位 →](https://www.remotejobscan.com/?company=reap) |
 | <img src="images/replit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Replit"> | <a href="https://replit.com/">Replit</a> | [查看职位 →](https://www.remotejobscan.com/?company=replit) |
 | <img src="images/rescale.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Rescale"> | <a href="https://rescale.com">Rescale</a> | [查看职位 →](https://www.remotejobscan.com/?company=rescale) |
 | <img src="images/runpod.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Runpod"> | <a href="https://www.runpod.io">Runpod</a> | [查看职位 →](https://www.remotejobscan.com/?company=runpod) |
@@ -153,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 11:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 11:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
