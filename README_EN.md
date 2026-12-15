@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4114</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4116</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/23843/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
+| Senior Staff Software Engineer - Blockchain Platform | Remote | [View →](https://www.remotejobscan.com/job/9293/senior-staff-software-engineer-blockchain-platform/) |
+| 高级 AI Agent 工程师（研发自动化方向）Senior AI Agent Engineer (R&D Automation) | Remote | [View →](https://www.remotejobscan.com/job/23841/ai-agent-senior-ai-agent-engineer-rd-automation/) |
 | Senior/Staff Engineer, Data Governance | On-site | [View →](https://www.remotejobscan.com/job/20232/seniorstaff-engineer-data-governance/) |
 | Senior/Staff Engineer, Data Platform Development | On-site | [View →](https://www.remotejobscan.com/job/19703/seniorstaff-engineer-data-platform-development/) |
 | Senior/Staff Data Engineer, Risk Control | On-site | [View →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
@@ -40,9 +43,6 @@
 | Sales Enablement Manager | Remote | [View →](https://www.remotejobscan.com/job/23547/sales-enablement-manager/) |
 | Trade Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23820/trade-surveillance-analyst-ii/) |
 | Software Engineer, Model Serving Platform (Performance) | Hybrid | [View →](https://www.remotejobscan.com/job/23523/software-engineer-model-serving-platform-performance/) |
-| Account Director, SMB | Hybrid | [View →](https://www.remotejobscan.com/job/23816/account-director-smb/) |
-| DevSecOps Engineer | Remote | [View →](https://www.remotejobscan.com/job/23814/devsecops-engineer/) |
-| Senior Associate, Business Development | Remote | [View →](https://www.remotejobscan.com/job/9192/senior-associate-business-development/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 03:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 03:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
