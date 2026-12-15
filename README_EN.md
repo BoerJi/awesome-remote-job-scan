@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4040</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4032</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Program Manager, Workplace Internal Events & Experiences | On-site | [View →](https://www.remotejobscan.com/job/23918/program-manager-workplace-internal-events-experiences/) |
 | Senior Principal Product Manager, Enterprise Cloud & Hybrid Offerings | Remote | [View →](https://www.remotejobscan.com/job/23913/senior-principal-product-manager-enterprise-cloud-hybrid-offerings/) |
 | Senior Manager, Programs - Global Expansion and New Initiatives | Remote | [View →](https://www.remotejobscan.com/job/23905/senior-manager-programs-global-expansion-and-new-initiatives/) |
 | Technical Sales Enablement Lead, Applied AI Architecture EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
@@ -42,7 +43,6 @@
 | Head of Compliance & MLRO (UAE) | Remote | [View →](https://www.remotejobscan.com/job/23859/head-of-compliance-mlro-uae/) |
 | Solutions Architect, UK | Remote | [View →](https://www.remotejobscan.com/job/23855/solutions-architect-uk/) |
 | Partner Solutions Architect, UAE | Remote | [View →](https://www.remotejobscan.com/job/23857/partner-solutions-architect-uae/) |
-| Solutions Architect, Spain | Remote | [View →](https://www.remotejobscan.com/job/23854/solutions-architect-spain/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

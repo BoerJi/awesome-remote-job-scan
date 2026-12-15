@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4040</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4032</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 工作场所内部活动与体验项目经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23918/program-manager-workplace-internal-events-experiences/) |
 | 高级首席产品经理，企业云与混合服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23913/senior-principal-product-manager-enterprise-cloud-hybrid-offerings/) |
 | 高级经理，项目 - 全球扩张和新计划 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23905/senior-manager-programs-global-expansion-and-new-initiatives/) |
 | 应用AI架构EMEA技术销售赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
@@ -42,7 +43,6 @@
 | 合规与MLRO主管（阿联酋） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23859/head-of-compliance-mlro-uae/) |
 | 英国解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23855/solutions-architect-uk/) |
 | 阿联酋合作伙伴解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23857/partner-solutions-architect-uae/) |
-| 西班牙解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23854/solutions-architect-spain/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
