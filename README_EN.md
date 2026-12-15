@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4061</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4056</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,11 +23,13 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Manager, Programs - Global Expansion and New Initiatives | Remote | [View →](https://www.remotejobscan.com/job/23905/senior-manager-programs-global-expansion-and-new-initiatives/) |
 | Technical Sales Enablement Lead, Applied AI Architecture EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
 | Associate Creative Director, Copywriter | Remote | [View →](https://www.remotejobscan.com/job/23903/associate-creative-director-copywriter/) |
 | Full-Stack Engineer (Backend Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/23895/full-stack-engineer-backend-leaning-poland/) |
 | Full-Stack Engineer (Front-End Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/23896/full-stack-engineer-front-end-leaning-poland/) |
 | Full-Stack Engineer - Poland | Remote | [View →](https://www.remotejobscan.com/job/23897/full-stack-engineer-poland/) |
+| Technical Writer | Remote | [View →](https://www.remotejobscan.com/job/23894/technical-writer/) |
 | Senior Account Executive - Financial Services, UK&I | Hybrid | [View →](https://www.remotejobscan.com/job/23876/senior-account-executive-financial-services-uki/) |
 | 高级 AI Agent 工程师（研发自动化方向）Senior AI Agent Engineer (R&D Automation) | Remote | [View →](https://www.remotejobscan.com/job/23841/ai-agent-senior-ai-agent-engineer-rd-automation/) |
 | Product Lead - Analytics & OLAP | Remote | [View →](https://www.remotejobscan.com/job/23869/product-lead-analytics-olap/) |
@@ -41,8 +43,6 @@
 | Head of Compliance & MLRO (UAE) | Remote | [View →](https://www.remotejobscan.com/job/23859/head-of-compliance-mlro-uae/) |
 | Solutions Architect, UK | Remote | [View →](https://www.remotejobscan.com/job/23855/solutions-architect-uk/) |
 | Partner Solutions Architect, UAE | Remote | [View →](https://www.remotejobscan.com/job/23857/partner-solutions-architect-uae/) |
-| Solutions Architect, Spain | Remote | [View →](https://www.remotejobscan.com/job/23854/solutions-architect-spain/) |
-| Solutions Architect, Benelux | Remote | [View →](https://www.remotejobscan.com/job/23856/solutions-architect-benelux/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

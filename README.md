@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4061</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4056</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,11 +23,13 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级经理，项目 - 全球扩张和新计划 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23905/senior-manager-programs-global-expansion-and-new-initiatives/) |
 | 应用AI架构EMEA技术销售赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
 | 创意总监助理，文案 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23903/associate-creative-director-copywriter/) |
 | 全栈工程师（后端倾向）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23895/full-stack-engineer-backend-leaning-poland/) |
 | 全栈工程师（偏前端）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23896/full-stack-engineer-front-end-leaning-poland/) |
 | 波兰全栈工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23897/full-stack-engineer-poland/) |
+| 技术文档工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23894/technical-writer/) |
 | 高级客户总监 - 金融服务业，英国及爱尔兰 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23876/senior-account-executive-financial-services-uki/) |
 | 高级 AI Agent 工程师（研发自动化方向）Senior AI Agent Engineer (R&D Automation) | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23841/ai-agent-senior-ai-agent-engineer-rd-automation/) |
 | 产品负责人 - 分析与OLAP | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23869/product-lead-analytics-olap/) |
@@ -41,8 +43,6 @@
 | 合规与MLRO主管（阿联酋） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23859/head-of-compliance-mlro-uae/) |
 | 英国解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23855/solutions-architect-uk/) |
 | 阿联酋合作伙伴解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23857/partner-solutions-architect-uae/) |
-| 西班牙解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23854/solutions-architect-spain/) |
-| 解决方案架构师，Benelux | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23856/solutions-architect-benelux/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 19:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 19:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
