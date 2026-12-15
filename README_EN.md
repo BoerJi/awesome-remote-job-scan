@@ -23,8 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Technical Sales Enablement Lead, Applied AI Architecture EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
+| Associate Creative Director, Copywriter | Remote | [View →](https://www.remotejobscan.com/job/23903/associate-creative-director-copywriter/) |
+| Full-Stack Engineer (Backend Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/23895/full-stack-engineer-backend-leaning-poland/) |
+| Full-Stack Engineer (Front-End Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/23896/full-stack-engineer-front-end-leaning-poland/) |
+| Full-Stack Engineer - Poland | Remote | [View →](https://www.remotejobscan.com/job/23897/full-stack-engineer-poland/) |
 | Senior Account Executive - Financial Services, UK&I | Hybrid | [View →](https://www.remotejobscan.com/job/23876/senior-account-executive-financial-services-uki/) |
-| Startup Account Executive - Americas (West) | Remote | [View →](https://www.remotejobscan.com/job/23873/startup-account-executive-americas-west/) |
 | 高级 AI Agent 工程师（研发自动化方向）Senior AI Agent Engineer (R&D Automation) | Remote | [View →](https://www.remotejobscan.com/job/23841/ai-agent-senior-ai-agent-engineer-rd-automation/) |
 | Product Lead - Analytics & OLAP | Remote | [View →](https://www.remotejobscan.com/job/23869/product-lead-analytics-olap/) |
 | Outsourcing Manager (EU) | Remote | [View →](https://www.remotejobscan.com/job/23867/outsourcing-manager-eu/) |
@@ -39,10 +43,6 @@
 | Partner Solutions Architect, UAE | Remote | [View →](https://www.remotejobscan.com/job/23857/partner-solutions-architect-uae/) |
 | Solutions Architect, Spain | Remote | [View →](https://www.remotejobscan.com/job/23854/solutions-architect-spain/) |
 | Solutions Architect, Benelux | Remote | [View →](https://www.remotejobscan.com/job/23856/solutions-architect-benelux/) |
-| Quantitative Trading Systems Expert | Remote | [View →](https://www.remotejobscan.com/job/23852/quantitative-trading-systems-expert/) |
-| Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
-| Software Engineer Intern | Hybrid | [View →](https://www.remotejobscan.com/job/15807/software-engineer-intern/) |
-| Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/23843/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

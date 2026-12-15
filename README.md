@@ -23,8 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 应用AI架构EMEA技术销售赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
+| 创意总监助理，文案 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23903/associate-creative-director-copywriter/) |
+| 全栈工程师（后端倾向）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23895/full-stack-engineer-backend-leaning-poland/) |
+| 全栈工程师（偏前端）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23896/full-stack-engineer-front-end-leaning-poland/) |
+| 波兰全栈工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23897/full-stack-engineer-poland/) |
 | 高级客户总监 - 金融服务业，英国及爱尔兰 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23876/senior-account-executive-financial-services-uki/) |
-| 初创客户经理 - 美洲（西） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23873/startup-account-executive-americas-west/) |
 | 高级 AI Agent 工程师（研发自动化方向）Senior AI Agent Engineer (R&D Automation) | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23841/ai-agent-senior-ai-agent-engineer-rd-automation/) |
 | 产品负责人 - 分析与OLAP | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23869/product-lead-analytics-olap/) |
 | 外包经理（欧盟） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23867/outsourcing-manager-eu/) |
@@ -39,10 +43,6 @@
 | 阿联酋合作伙伴解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23857/partner-solutions-architect-uae/) |
 | 西班牙解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23854/solutions-architect-spain/) |
 | 解决方案架构师，Benelux | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23856/solutions-architect-benelux/) |
-| 量化交易系统专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23852/quantitative-trading-systems-expert/) |
-| 高级软件工程师，原生移动端 - 国际 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
-| 软件工程师实习生 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/15807/software-engineer-intern/) |
-| Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23843/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 18:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 18:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
