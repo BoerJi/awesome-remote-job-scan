@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4032</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4033</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,8 +23,15 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Forward Deployed Engineer, Agentic Platform | Remote | [View →](https://www.remotejobscan.com/job/23927/forward-deployed-engineer-agentic-platform/) |
+| Manager, Cyber - Applied AI Architect EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23921/manager-cyber-applied-ai-architect-emea/) |
+| RevOps Deal Desk Analyst | Remote | [View →](https://www.remotejobscan.com/job/23922/revops-deal-desk-analyst/) |
+| Technical Sourcer, Research | Hybrid | [View →](https://www.remotejobscan.com/job/23920/technical-sourcer-research/) |
+| Partner Development Specialist | Remote | [View →](https://www.remotejobscan.com/job/23926/partner-development-specialist/) |
 | Program Manager, Workplace Internal Events & Experiences | On-site | [View →](https://www.remotejobscan.com/job/23918/program-manager-workplace-internal-events-experiences/) |
-| Senior Principal Product Manager, Enterprise Cloud & Hybrid Offerings | Remote | [View →](https://www.remotejobscan.com/job/23913/senior-principal-product-manager-enterprise-cloud-hybrid-offerings/) |
+| Small Business Account Executive II | Remote | [View →](https://www.remotejobscan.com/job/23919/small-business-account-executive-ii/) |
+| Head of Channel Partnerships, Verticals & Platforms | Hybrid | [View →](https://www.remotejobscan.com/job/23560/head-of-channel-partnerships-verticals-platforms/) |
+| Associate Creative Director, Copywriter | Remote | [View →](https://www.remotejobscan.com/job/23903/associate-creative-director-copywriter/) |
 | Senior Manager, Programs - Global Expansion and New Initiatives | Remote | [View →](https://www.remotejobscan.com/job/23905/senior-manager-programs-global-expansion-and-new-initiatives/) |
 | Technical Sales Enablement Lead, Applied AI Architecture EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
 | Full-Stack Engineer (Backend Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/23895/full-stack-engineer-backend-leaning-poland/) |
@@ -34,15 +41,6 @@
 | Senior Account Executive - Financial Services, UK&I | Hybrid | [View →](https://www.remotejobscan.com/job/23876/senior-account-executive-financial-services-uki/) |
 | 高级 AI Agent 工程师（研发自动化方向）Senior AI Agent Engineer (R&D Automation) | Remote | [View →](https://www.remotejobscan.com/job/23841/ai-agent-senior-ai-agent-engineer-rd-automation/) |
 | Outsourcing Manager (EU) | Remote | [View →](https://www.remotejobscan.com/job/23867/outsourcing-manager-eu/) |
-| Head of Finance - Dubai | Remote | [View →](https://www.remotejobscan.com/job/22178/head-of-finance-dubai/) |
-| API Engineer | Remote | [View →](https://www.remotejobscan.com/job/23866/api-engineer/) |
-| Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/23862/compliance-analyst-market-surveillance/) |
-| B2B Marketing - France | Remote | [View →](https://www.remotejobscan.com/job/23863/b2b-marketing-france/) |
-| Senior Renewals Manager - France | Remote | [View →](https://www.remotejobscan.com/job/23858/senior-renewals-manager-france/) |
-| Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
-| Head of Compliance & MLRO (UAE) | Remote | [View →](https://www.remotejobscan.com/job/23859/head-of-compliance-mlro-uae/) |
-| Solutions Architect, UK | Remote | [View →](https://www.remotejobscan.com/job/23855/solutions-architect-uk/) |
-| Partner Solutions Architect, UAE | Remote | [View →](https://www.remotejobscan.com/job/23857/partner-solutions-architect-uae/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
