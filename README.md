@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4107</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4110</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,15 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 合规分析师，市场监控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23862/compliance-analyst-market-surveillance/) |
+| B2B营销 - 法国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23863/b2b-marketing-france/) |
+| 高级续订经理 - 法国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23858/senior-renewals-manager-france/) |
+| Institutional Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
+| 合规与MLRO主管（阿联酋） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23859/head-of-compliance-mlro-uae/) |
+| 英国解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23855/solutions-architect-uk/) |
+| 阿联酋合作伙伴解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23857/partner-solutions-architect-uae/) |
+| 西班牙解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23854/solutions-architect-spain/) |
+| 解决方案架构师，Benelux | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23856/solutions-architect-benelux/) |
 | 量化交易系统专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23852/quantitative-trading-systems-expert/) |
 | 高级软件工程师，原生移动端 - 国际 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | 软件工程师实习生 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/15807/software-engineer-intern/) |
@@ -34,15 +43,6 @@
 | 高级/资深风险控制数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
 | 高级/资深数据工程师，分析与报告 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8826/seniorstaff-data-engineer-analytics-and-reporting/) |
 | 数据工程师，产品数据开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8825/data-engineer-product-data-development/) |
-| 合规数据平台高级数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8481/senior-data-engineer-compliance-data-platform/) |
-| 高级安全运维工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19225/senior-security-operations-engineer/) |
-| 高级产品营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23829/seniorproduct-marketing-manager/) |
-| 收入运营分析师，报告与分析 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23828/revenue-operations-analyst-reporting-insights/) |
-| 全栈工程师（前端倾向）- ElevenAI | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23823/full-stack-engineer-frontend-leaning-elevenai/) |
-| 安全工程师（后端倾向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23822/safety-engineer-backend-leaning/) |
-| 工程 - 内部AI转型 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23821/engineering-internal-ai-transformation/) |
-| 欧洲法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23824/legal-counsel-europe/) |
-| 欺诈监控分析师II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23819/fraud-surveillance-analyst-ii/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 10:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 10:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

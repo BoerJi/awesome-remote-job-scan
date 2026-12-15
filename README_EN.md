@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4107</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4110</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,15 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/23862/compliance-analyst-market-surveillance/) |
+| B2B Marketing - France | Remote | [View →](https://www.remotejobscan.com/job/23863/b2b-marketing-france/) |
+| Senior Renewals Manager - France | Remote | [View →](https://www.remotejobscan.com/job/23858/senior-renewals-manager-france/) |
+| Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
+| Head of Compliance & MLRO (UAE) | Remote | [View →](https://www.remotejobscan.com/job/23859/head-of-compliance-mlro-uae/) |
+| Solutions Architect, UK | Remote | [View →](https://www.remotejobscan.com/job/23855/solutions-architect-uk/) |
+| Partner Solutions Architect, UAE | Remote | [View →](https://www.remotejobscan.com/job/23857/partner-solutions-architect-uae/) |
+| Solutions Architect, Spain | Remote | [View →](https://www.remotejobscan.com/job/23854/solutions-architect-spain/) |
+| Solutions Architect, Benelux | Remote | [View →](https://www.remotejobscan.com/job/23856/solutions-architect-benelux/) |
 | Quantitative Trading Systems Expert | Remote | [View →](https://www.remotejobscan.com/job/23852/quantitative-trading-systems-expert/) |
 | Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | Software Engineer Intern | Hybrid | [View →](https://www.remotejobscan.com/job/15807/software-engineer-intern/) |
@@ -34,15 +43,6 @@
 | Senior/Staff Data Engineer, Risk Control | On-site | [View →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
 | Senior/Staff Data Engineer, Analytics and Reporting | On-site | [View →](https://www.remotejobscan.com/job/8826/seniorstaff-data-engineer-analytics-and-reporting/) |
 | Data Engineer, Product Data Development | On-site | [View →](https://www.remotejobscan.com/job/8825/data-engineer-product-data-development/) |
-| Senior Data Engineer, Compliance Data Platform | On-site | [View →](https://www.remotejobscan.com/job/8481/senior-data-engineer-compliance-data-platform/) |
-| Senior Security Operations Engineer | Remote | [View →](https://www.remotejobscan.com/job/19225/senior-security-operations-engineer/) |
-| Senior/Product Marketing Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23829/seniorproduct-marketing-manager/) |
-| Revenue Operations Analyst, Reporting & Insights | Remote | [View →](https://www.remotejobscan.com/job/23828/revenue-operations-analyst-reporting-insights/) |
-| Full-Stack Engineer (Frontend Leaning) - ElevenAI | Remote | [View →](https://www.remotejobscan.com/job/23823/full-stack-engineer-frontend-leaning-elevenai/) |
-| Safety Engineer (Backend Leaning) | Remote | [View →](https://www.remotejobscan.com/job/23822/safety-engineer-backend-leaning/) |
-| Engineering - Internal AI Transformation | Remote | [View →](https://www.remotejobscan.com/job/23821/engineering-internal-ai-transformation/) |
-| Legal Counsel, Europe | Remote | [View →](https://www.remotejobscan.com/job/23824/legal-counsel-europe/) |
-| Fraud Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23819/fraud-surveillance-analyst-ii/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
