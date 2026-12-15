@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4108</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4101</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 产品负责人 - 分析与OLAP | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23869/product-lead-analytics-olap/) |
 | 迪拜财务主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22178/head-of-finance-dubai/) |
 | API工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23866/api-engineer/) |
 | 合规分析师，市场监控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23862/compliance-analyst-market-surveillance/) |
@@ -39,7 +40,6 @@
 | 软件工程师实习生 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/15807/software-engineer-intern/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23843/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 | 区块链平台高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9293/senior-staff-software-engineer-blockchain-platform/) |
-| 高级 AI Agent 工程师（研发自动化方向）Senior AI Agent Engineer (R&D Automation) | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23841/ai-agent-senior-ai-agent-engineer-rd-automation/) |
 | 高级/资深工程师，数据治理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20232/seniorstaff-engineer-data-governance/) |
 | 高级/资深工程师，数据平台开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19703/seniorstaff-engineer-data-platform-development/) |
 | 高级/资深风险控制数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 13:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 13:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
