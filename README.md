@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 量化交易系统专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23852/quantitative-trading-systems-expert/) |
+| 高级软件工程师，原生移动端 - 国际 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | 软件工程师实习生 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/15807/software-engineer-intern/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23843/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 | 区块链平台高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9293/senior-staff-software-engineer-blockchain-platform/) |
@@ -41,8 +43,6 @@
 | 工程 - 内部AI转型 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23821/engineering-internal-ai-transformation/) |
 | 欧洲法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23824/legal-counsel-europe/) |
 | 欺诈监控分析师II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23819/fraud-surveillance-analyst-ii/) |
-| 销售赋能经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23547/sales-enablement-manager/) |
-| 交易监控分析师II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23820/trade-surveillance-analyst-ii/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 08:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 08:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

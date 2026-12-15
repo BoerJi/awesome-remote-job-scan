@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Quantitative Trading Systems Expert | Remote | [View →](https://www.remotejobscan.com/job/23852/quantitative-trading-systems-expert/) |
+| Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | Software Engineer Intern | Hybrid | [View →](https://www.remotejobscan.com/job/15807/software-engineer-intern/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/23843/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 | Senior Staff Software Engineer - Blockchain Platform | Remote | [View →](https://www.remotejobscan.com/job/9293/senior-staff-software-engineer-blockchain-platform/) |
@@ -41,8 +43,6 @@
 | Engineering - Internal AI Transformation | Remote | [View →](https://www.remotejobscan.com/job/23821/engineering-internal-ai-transformation/) |
 | Legal Counsel, Europe | Remote | [View →](https://www.remotejobscan.com/job/23824/legal-counsel-europe/) |
 | Fraud Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23819/fraud-surveillance-analyst-ii/) |
-| Sales Enablement Manager | Remote | [View →](https://www.remotejobscan.com/job/23547/sales-enablement-manager/) |
-| Trade Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23820/trade-surveillance-analyst-ii/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 08:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 08:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
