@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4032</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4019</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 企业业务发展代表 - 澳大利亚 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23934/enterprise-business-development-representative-aus/) |
+| 研究项目经理，研究安全 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23929/research-program-manager-research-security/) |
+| 全球银行与金融服务行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23930/global-banking-financial-services-industry-lead/) |
+| 全球医疗行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23931/global-healthcare-industry-lead/) |
+| FDE产品基础设施-可靠性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23932/fde-product-infra-reliability/) |
 | 前沿部署工程师，自主平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23927/forward-deployed-engineer-agentic-platform/) |
 | 网络安全 - 应用AI架构师EMEA经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23921/manager-cyber-applied-ai-architect-emea/) |
 | RevOps交易台分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23922/revops-deal-desk-analyst/) |
@@ -32,15 +37,10 @@
 | 中小企业客户经理II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23919/small-business-account-executive-ii/) |
 | 渠道合作伙伴、垂直领域与平台负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23560/head-of-channel-partnerships-verticals-platforms/) |
 | 创意总监助理，文案 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23903/associate-creative-director-copywriter/) |
+| 高级首席产品经理，企业云与混合服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23913/senior-principal-product-manager-enterprise-cloud-hybrid-offerings/) |
 | 高级经理，项目 - 全球扩张和新计划 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23905/senior-manager-programs-global-expansion-and-new-initiatives/) |
 | 应用AI架构EMEA技术销售赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
 | 全栈工程师（后端倾向）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23895/full-stack-engineer-backend-leaning-poland/) |
-| 全栈工程师（偏前端）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23896/full-stack-engineer-front-end-leaning-poland/) |
-| 波兰全栈工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23897/full-stack-engineer-poland/) |
-| 技术文档工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23894/technical-writer/) |
-| 高级客户总监 - 金融服务业，英国及爱尔兰 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23876/senior-account-executive-financial-services-uki/) |
-| 高级 AI Agent 工程师（研发自动化方向）Senior AI Agent Engineer (R&D Automation) | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23841/ai-agent-senior-ai-agent-engineer-rd-automation/) |
-| 外包经理（欧盟） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23867/outsourcing-manager-eu/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 23:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 23:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
