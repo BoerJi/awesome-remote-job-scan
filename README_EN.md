@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4113</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4114</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior/Staff Engineer, Data Governance | On-site | [View →](https://www.remotejobscan.com/job/20232/seniorstaff-engineer-data-governance/) |
+| Senior/Staff Engineer, Data Platform Development | On-site | [View →](https://www.remotejobscan.com/job/19703/seniorstaff-engineer-data-platform-development/) |
+| Senior/Staff Data Engineer, Risk Control | On-site | [View →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
+| Senior/Staff Data Engineer, Analytics and Reporting | On-site | [View →](https://www.remotejobscan.com/job/8826/seniorstaff-data-engineer-analytics-and-reporting/) |
+| Data Engineer, Product Data Development | On-site | [View →](https://www.remotejobscan.com/job/8825/data-engineer-product-data-development/) |
+| Senior Data Engineer, Compliance Data Platform | On-site | [View →](https://www.remotejobscan.com/job/8481/senior-data-engineer-compliance-data-platform/) |
 | Senior Security Operations Engineer | Remote | [View →](https://www.remotejobscan.com/job/19225/senior-security-operations-engineer/) |
 | Senior/Product Marketing Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23829/seniorproduct-marketing-manager/) |
 | Revenue Operations Analyst, Reporting & Insights | Remote | [View →](https://www.remotejobscan.com/job/23828/revenue-operations-analyst-reporting-insights/) |
@@ -37,11 +43,6 @@
 | Account Director, SMB | Hybrid | [View →](https://www.remotejobscan.com/job/23816/account-director-smb/) |
 | DevSecOps Engineer | Remote | [View →](https://www.remotejobscan.com/job/23814/devsecops-engineer/) |
 | Senior Associate, Business Development | Remote | [View →](https://www.remotejobscan.com/job/9192/senior-associate-business-development/) |
-| Security Operations Engineer | Remote | [View →](https://www.remotejobscan.com/job/23807/security-operations-engineer/) |
-| Senior Recruiter I | Remote | [View →](https://www.remotejobscan.com/job/23803/senior-recruiter-i/) |
-| Resolutions Associate II | Remote | [View →](https://www.remotejobscan.com/job/23802/resolutions-associate-ii/) |
-| Software Engineering Manager, Enterprise Readiness & Identity | On-site | [View →](https://www.remotejobscan.com/job/23801/software-engineering-manager-enterprise-readiness-identity/) |
-| Marketing Insights Analyst, Growth Marketing | Remote | [View →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 02:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 02:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

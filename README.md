@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4113</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4114</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级/资深工程师，数据治理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20232/seniorstaff-engineer-data-governance/) |
+| 高级/资深工程师，数据平台开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19703/seniorstaff-engineer-data-platform-development/) |
+| 高级/资深风险控制数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8827/seniorstaff-data-engineer-risk-control/) |
+| 高级/资深数据工程师，分析与报告 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8826/seniorstaff-data-engineer-analytics-and-reporting/) |
+| 数据工程师，产品数据开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8825/data-engineer-product-data-development/) |
+| 合规数据平台高级数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8481/senior-data-engineer-compliance-data-platform/) |
 | 高级安全运维工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19225/senior-security-operations-engineer/) |
 | 高级产品营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23829/seniorproduct-marketing-manager/) |
 | 收入运营分析师，报告与分析 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23828/revenue-operations-analyst-reporting-insights/) |
@@ -37,11 +43,6 @@
 | 中小型企业客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23816/account-director-smb/) |
 | DevSecOps工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23814/devsecops-engineer/) |
 | 高级业务发展助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/9192/senior-associate-business-development/) |
-| 安全运维工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23807/security-operations-engineer/) |
-| 高级招聘专员I | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23803/senior-recruiter-i/) |
-| 解决方案助理 II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23802/resolutions-associate-ii/) |
-| 企业就绪与身份软件工程经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23801/software-engineering-manager-enterprise-readiness-identity/) |
-| 增长营销营销洞察分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 02:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-15 02:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
