@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Software Engineer Intern | Hybrid | [View →](https://www.remotejobscan.com/job/15807/software-engineer-intern/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/23843/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 | Senior Staff Software Engineer - Blockchain Platform | Remote | [View →](https://www.remotejobscan.com/job/9293/senior-staff-software-engineer-blockchain-platform/) |
 | 高级 AI Agent 工程师（研发自动化方向）Senior AI Agent Engineer (R&D Automation) | Remote | [View →](https://www.remotejobscan.com/job/23841/ai-agent-senior-ai-agent-engineer-rd-automation/) |
@@ -42,7 +43,6 @@
 | Fraud Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23819/fraud-surveillance-analyst-ii/) |
 | Sales Enablement Manager | Remote | [View →](https://www.remotejobscan.com/job/23547/sales-enablement-manager/) |
 | Trade Surveillance Analyst II | Remote | [View →](https://www.remotejobscan.com/job/23820/trade-surveillance-analyst-ii/) |
-| Software Engineer, Model Serving Platform (Performance) | Hybrid | [View →](https://www.remotejobscan.com/job/23523/software-engineer-model-serving-platform-performance/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 05:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-15 05:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
