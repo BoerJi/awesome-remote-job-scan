@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4018</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4017</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Technical Program Manager, Hardware NPI Lab Operations & Support | Remote | [View →](https://www.remotejobscan.com/job/23983/technical-program-manager-hardware-npi-lab-operations-support/) |
 | Safe operation 安全运营 | Remote | [View →](https://www.remotejobscan.com/job/15741/safe-operation/) |
 | Security Operations Specialist (Soc) 安全运营专家（soc） | Remote | [View →](https://www.remotejobscan.com/job/19252/security-operations-specialist-soc-soc/) |
 | Internal Controls and Testing Analyst (Malta) | Hybrid | [View →](https://www.remotejobscan.com/job/23981/internal-controls-and-testing-analyst-malta/) |
@@ -30,7 +31,6 @@
 | Enterprise Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
 | Commercial Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
 | Manager, Forward Deployed Engineering - UAE | Hybrid | [View →](https://www.remotejobscan.com/job/23973/manager-forward-deployed-engineering-uae/) |
-| Major Account Executive, Netherlands Public Sector | Remote | [View →](https://www.remotejobscan.com/job/23970/major-account-executive-netherlands-public-sector/) |
 | Head of Korea Policy, Global Affairs | Hybrid | [View →](https://www.remotejobscan.com/job/23962/head-of-korea-policy-global-affairs/) |
 | Senior Compliance Specialist (Regulatory Compliance) | Remote | [View →](https://www.remotejobscan.com/job/23963/senior-compliance-specialist-regulatory-compliance/) |
 | Child Safety Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23958/child-safety-manager/) |
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4018</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4017</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 硬件NPI实验室运营与支持技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23983/technical-program-manager-hardware-npi-lab-operations-support/) |
 | Safe operation 安全运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15741/safe-operation/) |
 | Security Operations Specialist (Soc) 安全运营专家（soc） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19252/security-operations-specialist-soc-soc/) |
 | 内部控制与测试分析师（马耳他） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23981/internal-controls-and-testing-analyst-malta/) |
@@ -30,7 +31,6 @@
 | 以色列企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
 | 以色列商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
 | 阿联酋前沿部署工程经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23973/manager-forward-deployed-engineering-uae/) |
-| 荷兰公共部门主要客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23970/major-account-executive-netherlands-public-sector/) |
 | 韩国政策主管，全球事务 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23962/head-of-korea-policy-global-affairs/) |
 | 高级合规专员（监管合规） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23963/senior-compliance-specialist-regulatory-compliance/) |
 | 儿童安全经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23958/child-safety-manager/) |
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 13:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 13:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
