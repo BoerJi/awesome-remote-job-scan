@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4015</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4011</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Derivative Sales Associate | Remote | [View →](https://www.remotejobscan.com/job/23989/derivative-sales-associate/) |
 | Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 | Strategic Team Lead, Forward-Deployed Product Management | Remote | [View →](https://www.remotejobscan.com/job/23988/strategic-team-lead-forward-deployed-product-management/) |
 | Securities Finance Analyst | Remote | [View →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
@@ -41,7 +42,6 @@
 | Commercial Account Executive (Korea) | Remote | [View →](https://www.remotejobscan.com/job/23956/commercial-account-executive-korea/) |
 | Prime Operations Assistant | Remote | [View →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
 | Staff Software Engineer (Institutional, FCM) | Remote | [View →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
-| Procurement Manager - Professional Services | Remote | [View →](https://www.remotejobscan.com/job/19993/procurement-manager-professional-services/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
