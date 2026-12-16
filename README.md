@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4013</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4014</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 儿童安全经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23958/child-safety-manager/) |
+| 应用支持工程师，印度 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23957/application-support-engineer-india/) |
 | 韩国商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23956/commercial-account-executive-korea/) |
 | 高级运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
 | 高级软件工程师（机构，FCM） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
@@ -40,8 +42,6 @@
 | 数据科学家，前部署工程 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23938/data-scientist-forward-deployed-engineering/) |
 | 高级后端软件工程师（AI赋能） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23939/staff-software-engineer-backend-ai-enablement/) |
 | 高级校园招聘专员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20201/senior-university-recruiter/) |
-| 企业业务发展代表 - 澳大利亚 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23934/enterprise-business-development-representative-aus/) |
-| 研究项目经理，研究安全 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23929/research-program-manager-research-security/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 09:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 09:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

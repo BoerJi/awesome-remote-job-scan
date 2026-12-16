@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4013</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4014</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Child Safety Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23958/child-safety-manager/) |
+| Application Support Engineer, India | Hybrid | [View →](https://www.remotejobscan.com/job/23957/application-support-engineer-india/) |
 | Commercial Account Executive (Korea) | Remote | [View →](https://www.remotejobscan.com/job/23956/commercial-account-executive-korea/) |
 | Prime Operations Assistant | Remote | [View →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
 | Staff Software Engineer (Institutional, FCM) | Remote | [View →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
@@ -40,8 +42,6 @@
 | Data Scientist, Forward Deployed Engineering | Hybrid | [View →](https://www.remotejobscan.com/job/23938/data-scientist-forward-deployed-engineering/) |
 | Staff Software Engineer, Backend (AI Enablement) | Remote | [View →](https://www.remotejobscan.com/job/23939/staff-software-engineer-backend-ai-enablement/) |
 | Senior University Recruiter | On-site | [View →](https://www.remotejobscan.com/job/20201/senior-university-recruiter/) |
-| Enterprise Business Development Representative - AUS | Remote | [View →](https://www.remotejobscan.com/job/23934/enterprise-business-development-representative-aus/) |
-| Research Program Manager, Research Security | Hybrid | [View →](https://www.remotejobscan.com/job/23929/research-program-manager-research-security/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
