@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4015</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4017</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Enterprise Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
+| Commercial Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
+| Manager, Forward Deployed Engineering - UAE | Hybrid | [View →](https://www.remotejobscan.com/job/23973/manager-forward-deployed-engineering-uae/) |
 | Major Account Executive, Netherlands Public Sector | Remote | [View →](https://www.remotejobscan.com/job/23970/major-account-executive-netherlands-public-sector/) |
 | Head of Korea Policy, Global Affairs | Hybrid | [View →](https://www.remotejobscan.com/job/23962/head-of-korea-policy-global-affairs/) |
 | Senior Compliance Specialist (Regulatory Compliance) | Remote | [View →](https://www.remotejobscan.com/job/23963/senior-compliance-specialist-regulatory-compliance/) |
@@ -38,9 +41,6 @@
 | Sr. Staff Technical Risk Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14141/sr-staff-technical-risk-architect-unified-trading/) |
 | Senior Market Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/15575/senior-market-data-engineer/) |
 | Staff Data Engineer, Market Data | Remote | [View →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
-| Sr. Staff Technical Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
-| Forward Deployed Engineer - Product Infra - Performance | Remote | [View →](https://www.remotejobscan.com/job/23940/forward-deployed-engineer-product-infra-performance/) |
-| Product Marketing, Agent Runtime and Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/23941/product-marketing-agent-runtime-and-infrastructure/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
