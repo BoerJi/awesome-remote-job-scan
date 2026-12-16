@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3979</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3975</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Head of Applied Research | Remote | [View →](https://www.remotejobscan.com/job/24027/head-of-applied-research/) |
+| Executive Assistant, Engineering | Remote | [View →](https://www.remotejobscan.com/job/24025/executive-assistant-engineering/) |
 | CX Operations Technical Specialist | On-site | [View →](https://www.remotejobscan.com/job/24021/cx-operations-technical-specialist/) |
 | Senior Manager, Marketing Analytics & Insights | Remote | [View →](https://www.remotejobscan.com/job/24019/senior-manager-marketing-analytics-insights/) |
 | Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
@@ -41,8 +43,6 @@
 | Security Researcher | On-site | [View →](https://www.remotejobscan.com/job/23979/security-researcher/) |
 | Enterprise Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
 | Commercial Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
-| Manager, Forward Deployed Engineering - UAE | Hybrid | [View →](https://www.remotejobscan.com/job/23973/manager-forward-deployed-engineering-uae/) |
-| Head of Korea Policy, Global Affairs | Hybrid | [View →](https://www.remotejobscan.com/job/23962/head-of-korea-policy-global-affairs/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

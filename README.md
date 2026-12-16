@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3979</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3975</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 应用研究负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24027/head-of-applied-research/) |
+| 工程执行助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24025/executive-assistant-engineering/) |
 | 客户体验运营技术专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24021/cx-operations-technical-specialist/) |
 | 高级市场分析与洞察经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24019/senior-manager-marketing-analytics-insights/) |
 | 高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
@@ -41,8 +43,6 @@
 | 安全研究员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23979/security-researcher/) |
 | 以色列企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
 | 以色列商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
-| 阿联酋前沿部署工程经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23973/manager-forward-deployed-engineering-uae/) |
-| 韩国政策主管，全球事务 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23962/head-of-korea-policy-global-affairs/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
