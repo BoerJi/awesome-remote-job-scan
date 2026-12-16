@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4015</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4013</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 日本解决方案架构师主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23950/solutions-architect-lead-japan/) |
 | 高级网络工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15572/senior-network-engineer/) |
 | 高级技术风险架构师，统一交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14141/sr-staff-technical-risk-architect-unified-trading/) |
 | 高级市场数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15575/senior-market-data-engineer/) |
@@ -42,7 +43,6 @@
 | FDE产品基础设施-可靠性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23932/fde-product-infra-reliability/) |
 | 前沿部署工程师，自主平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23927/forward-deployed-engineer-agentic-platform/) |
 | 网络安全 - 应用AI架构师EMEA经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23921/manager-cyber-applied-ai-architect-emea/) |
-| RevOps交易台分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23922/revops-deal-desk-analyst/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 04:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 04:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

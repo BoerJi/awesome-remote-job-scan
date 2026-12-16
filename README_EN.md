@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4015</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4013</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Solutions Architect Lead, Japan | Remote | [View →](https://www.remotejobscan.com/job/23950/solutions-architect-lead-japan/) |
 | Senior Network Engineer | Remote | [View →](https://www.remotejobscan.com/job/15572/senior-network-engineer/) |
 | Sr. Staff Technical Risk Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14141/sr-staff-technical-risk-architect-unified-trading/) |
 | Senior Market Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/15575/senior-market-data-engineer/) |
@@ -42,7 +43,6 @@
 | FDE Product Infra - Reliability | Remote | [View →](https://www.remotejobscan.com/job/23932/fde-product-infra-reliability/) |
 | Forward Deployed Engineer, Agentic Platform | Remote | [View →](https://www.remotejobscan.com/job/23927/forward-deployed-engineer-agentic-platform/) |
 | Manager, Cyber - Applied AI Architect EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23921/manager-cyber-applied-ai-architect-emea/) |
-| RevOps Deal Desk Analyst | Remote | [View →](https://www.remotejobscan.com/job/23922/revops-deal-desk-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 04:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 04:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
