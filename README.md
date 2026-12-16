@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4013</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4014</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,13 +23,14 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 采购经理 - 专业服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/procurement-manager-professional-services/) |
+| AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | 日本解决方案架构师主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23950/solutions-architect-lead-japan/) |
 | 高级网络工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15572/senior-network-engineer/) |
 | 高级技术风险架构师，统一交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14141/sr-staff-technical-risk-architect-unified-trading/) |
 | 高级市场数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15575/senior-market-data-engineer/) |
 | 市场数据高级数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
 | 高级资深技术架构师，统一交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
-| 首席运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
 | 前沿部署工程师 - 产品基础设施 - 性能 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23940/forward-deployed-engineer-product-infra-performance/) |
 | 产品营销、代理运行时与基础设施 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23941/product-marketing-agent-runtime-and-infrastructure/) |
 | 核心可靠性高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19887/senior-software-engineer-core-reliability/) |
@@ -41,8 +42,6 @@
 | 全球银行与金融服务行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23930/global-banking-financial-services-industry-lead/) |
 | 全球医疗行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23931/global-healthcare-industry-lead/) |
 | FDE产品基础设施-可靠性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23932/fde-product-infra-reliability/) |
-| 前沿部署工程师，自主平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23927/forward-deployed-engineer-agentic-platform/) |
-| 网络安全 - 应用AI架构师EMEA经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23921/manager-cyber-applied-ai-architect-emea/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 05:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 05:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

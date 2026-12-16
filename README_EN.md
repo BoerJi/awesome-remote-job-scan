@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4013</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4014</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,13 +23,14 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Procurement Manager - Professional Services | Remote | [View →](https://www.remotejobscan.com/job/19993/procurement-manager-professional-services/) |
+| Principal/Senior Product Manager, AI & Web3 Wallet | On-site | [View →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | Solutions Architect Lead, Japan | Remote | [View →](https://www.remotejobscan.com/job/23950/solutions-architect-lead-japan/) |
 | Senior Network Engineer | Remote | [View →](https://www.remotejobscan.com/job/15572/senior-network-engineer/) |
 | Sr. Staff Technical Risk Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14141/sr-staff-technical-risk-architect-unified-trading/) |
 | Senior Market Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/15575/senior-market-data-engineer/) |
 | Staff Data Engineer, Market Data | Remote | [View →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
 | Sr. Staff Technical Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
-| Prime Operations Assistant | Remote | [View →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
 | Forward Deployed Engineer - Product Infra - Performance | Remote | [View →](https://www.remotejobscan.com/job/23940/forward-deployed-engineer-product-infra-performance/) |
 | Product Marketing, Agent Runtime and Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/23941/product-marketing-agent-runtime-and-infrastructure/) |
 | Senior Software Engineer, Core Reliability | Remote | [View →](https://www.remotejobscan.com/job/19887/senior-software-engineer-core-reliability/) |
@@ -41,8 +42,6 @@
 | Global Banking & Financial Services Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/23930/global-banking-financial-services-industry-lead/) |
 | Global Healthcare Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/23931/global-healthcare-industry-lead/) |
 | FDE Product Infra - Reliability | Remote | [View →](https://www.remotejobscan.com/job/23932/fde-product-infra-reliability/) |
-| Forward Deployed Engineer, Agentic Platform | Remote | [View →](https://www.remotejobscan.com/job/23927/forward-deployed-engineer-agentic-platform/) |
-| Manager, Cyber - Applied AI Architect EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23921/manager-cyber-applied-ai-architect-emea/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 05:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 05:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
