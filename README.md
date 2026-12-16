@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4014</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4016</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 韩国商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23956/commercial-account-executive-korea/) |
+| 高级运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
+| 高级软件工程师（机构，FCM） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
 | 采购经理 - 专业服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/procurement-manager-professional-services/) |
 | AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | 日本解决方案架构师主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23950/solutions-architect-lead-japan/) |
@@ -39,9 +42,6 @@
 | 高级校园招聘专员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20201/senior-university-recruiter/) |
 | 企业业务发展代表 - 澳大利亚 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23934/enterprise-business-development-representative-aus/) |
 | 研究项目经理，研究安全 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23929/research-program-manager-research-security/) |
-| 全球银行与金融服务行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23930/global-banking-financial-services-industry-lead/) |
-| 全球医疗行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23931/global-healthcare-industry-lead/) |
-| FDE产品基础设施-可靠性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23932/fde-product-infra-reliability/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 06:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 06:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
