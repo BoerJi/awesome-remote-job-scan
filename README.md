@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4019</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4022</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 前沿部署工程师 - 产品基础设施 - 性能 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23940/forward-deployed-engineer-product-infra-performance/) |
+| 产品营销、代理运行时与基础设施 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23941/product-marketing-agent-runtime-and-infrastructure/) |
+| 核心可靠性高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19887/senior-software-engineer-core-reliability/) |
+| 数据科学家，前部署工程 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23938/data-scientist-forward-deployed-engineering/) |
+| 高级后端软件工程师（AI赋能） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23939/staff-software-engineer-backend-ai-enablement/) |
+| 高级校园招聘专员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20201/senior-university-recruiter/) |
 | 企业业务发展代表 - 澳大利亚 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23934/enterprise-business-development-representative-aus/) |
 | 研究项目经理，研究安全 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23929/research-program-manager-research-security/) |
 | 全球银行与金融服务行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23930/global-banking-financial-services-industry-lead/) |
@@ -35,12 +41,6 @@
 | 合作伙伴发展专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23926/partner-development-specialist/) |
 | 工作场所内部活动与体验项目经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23918/program-manager-workplace-internal-events-experiences/) |
 | 中小企业客户经理II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23919/small-business-account-executive-ii/) |
-| 渠道合作伙伴、垂直领域与平台负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23560/head-of-channel-partnerships-verticals-platforms/) |
-| 创意总监助理，文案 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23903/associate-creative-director-copywriter/) |
-| 高级首席产品经理，企业云与混合服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23913/senior-principal-product-manager-enterprise-cloud-hybrid-offerings/) |
-| 高级经理，项目 - 全球扩张和新计划 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23905/senior-manager-programs-global-expansion-and-new-initiatives/) |
-| 应用AI架构EMEA技术销售赋能主管 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
-| 全栈工程师（后端倾向）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23895/full-stack-engineer-backend-leaning-poland/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 00:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 00:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

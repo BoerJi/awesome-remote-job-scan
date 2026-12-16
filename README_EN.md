@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4019</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4022</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Forward Deployed Engineer - Product Infra - Performance | Remote | [View →](https://www.remotejobscan.com/job/23940/forward-deployed-engineer-product-infra-performance/) |
+| Product Marketing, Agent Runtime and Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/23941/product-marketing-agent-runtime-and-infrastructure/) |
+| Senior Software Engineer, Core Reliability | Remote | [View →](https://www.remotejobscan.com/job/19887/senior-software-engineer-core-reliability/) |
+| Data Scientist, Forward Deployed Engineering | Hybrid | [View →](https://www.remotejobscan.com/job/23938/data-scientist-forward-deployed-engineering/) |
+| Staff Software Engineer, Backend (AI Enablement) | Remote | [View →](https://www.remotejobscan.com/job/23939/staff-software-engineer-backend-ai-enablement/) |
+| Senior University Recruiter | On-site | [View →](https://www.remotejobscan.com/job/20201/senior-university-recruiter/) |
 | Enterprise Business Development Representative - AUS | Remote | [View →](https://www.remotejobscan.com/job/23934/enterprise-business-development-representative-aus/) |
 | Research Program Manager, Research Security | Hybrid | [View →](https://www.remotejobscan.com/job/23929/research-program-manager-research-security/) |
 | Global Banking & Financial Services Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/23930/global-banking-financial-services-industry-lead/) |
@@ -35,12 +41,6 @@
 | Partner Development Specialist | Remote | [View →](https://www.remotejobscan.com/job/23926/partner-development-specialist/) |
 | Program Manager, Workplace Internal Events & Experiences | On-site | [View →](https://www.remotejobscan.com/job/23918/program-manager-workplace-internal-events-experiences/) |
 | Small Business Account Executive II | Remote | [View →](https://www.remotejobscan.com/job/23919/small-business-account-executive-ii/) |
-| Head of Channel Partnerships, Verticals & Platforms | Hybrid | [View →](https://www.remotejobscan.com/job/23560/head-of-channel-partnerships-verticals-platforms/) |
-| Associate Creative Director, Copywriter | Remote | [View →](https://www.remotejobscan.com/job/23903/associate-creative-director-copywriter/) |
-| Senior Principal Product Manager, Enterprise Cloud & Hybrid Offerings | Remote | [View →](https://www.remotejobscan.com/job/23913/senior-principal-product-manager-enterprise-cloud-hybrid-offerings/) |
-| Senior Manager, Programs - Global Expansion and New Initiatives | Remote | [View →](https://www.remotejobscan.com/job/23905/senior-manager-programs-global-expansion-and-new-initiatives/) |
-| Technical Sales Enablement Lead, Applied AI Architecture EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23904/technical-sales-enablement-lead-applied-ai-architecture-emea/) |
-| Full-Stack Engineer (Backend Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/23895/full-stack-engineer-backend-leaning-poland/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
