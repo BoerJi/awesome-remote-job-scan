@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4014</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4015</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Major Account Executive, Netherlands Public Sector | Remote | [View →](https://www.remotejobscan.com/job/23970/major-account-executive-netherlands-public-sector/) |
+| Head of Korea Policy, Global Affairs | Hybrid | [View →](https://www.remotejobscan.com/job/23962/head-of-korea-policy-global-affairs/) |
+| Senior Compliance Specialist (Regulatory Compliance) | Remote | [View →](https://www.remotejobscan.com/job/23963/senior-compliance-specialist-regulatory-compliance/) |
 | Child Safety Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23958/child-safety-manager/) |
 | Application Support Engineer, India | Hybrid | [View →](https://www.remotejobscan.com/job/23957/application-support-engineer-india/) |
 | Commercial Account Executive (Korea) | Remote | [View →](https://www.remotejobscan.com/job/23956/commercial-account-executive-korea/) |
@@ -38,10 +41,6 @@
 | Sr. Staff Technical Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
 | Forward Deployed Engineer - Product Infra - Performance | Remote | [View →](https://www.remotejobscan.com/job/23940/forward-deployed-engineer-product-infra-performance/) |
 | Product Marketing, Agent Runtime and Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/23941/product-marketing-agent-runtime-and-infrastructure/) |
-| Senior Software Engineer, Core Reliability | Remote | [View →](https://www.remotejobscan.com/job/19887/senior-software-engineer-core-reliability/) |
-| Data Scientist, Forward Deployed Engineering | Hybrid | [View →](https://www.remotejobscan.com/job/23938/data-scientist-forward-deployed-engineering/) |
-| Staff Software Engineer, Backend (AI Enablement) | Remote | [View →](https://www.remotejobscan.com/job/23939/staff-software-engineer-backend-ai-enablement/) |
-| Senior University Recruiter | On-site | [View →](https://www.remotejobscan.com/job/20201/senior-university-recruiter/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
