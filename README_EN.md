@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4017</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4018</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Safe operation 安全运营 | Remote | [View →](https://www.remotejobscan.com/job/15741/safe-operation/) |
+| Security Operations Specialist (Soc) 安全运营专家（soc） | Remote | [View →](https://www.remotejobscan.com/job/19252/security-operations-specialist-soc-soc/) |
+| Internal Controls and Testing Analyst (Malta) | Hybrid | [View →](https://www.remotejobscan.com/job/23981/internal-controls-and-testing-analyst-malta/) |
+| Security Researcher | On-site | [View →](https://www.remotejobscan.com/job/23979/security-researcher/) |
 | Enterprise Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
 | Commercial Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
 | Manager, Forward Deployed Engineering - UAE | Hybrid | [View →](https://www.remotejobscan.com/job/23973/manager-forward-deployed-engineering-uae/) |
@@ -37,10 +41,6 @@
 | Procurement Manager - Professional Services | Remote | [View →](https://www.remotejobscan.com/job/19993/procurement-manager-professional-services/) |
 | Principal/Senior Product Manager, AI & Web3 Wallet | On-site | [View →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | Solutions Architect Lead, Japan | Remote | [View →](https://www.remotejobscan.com/job/23950/solutions-architect-lead-japan/) |
-| Senior Network Engineer | Remote | [View →](https://www.remotejobscan.com/job/15572/senior-network-engineer/) |
-| Sr. Staff Technical Risk Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14141/sr-staff-technical-risk-architect-unified-trading/) |
-| Senior Market Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/15575/senior-market-data-engineer/) |
-| Staff Data Engineer, Market Data | Remote | [View →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 12:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 12:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

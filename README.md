@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4017</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4018</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Safe operation 安全运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15741/safe-operation/) |
+| Security Operations Specialist (Soc) 安全运营专家（soc） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19252/security-operations-specialist-soc-soc/) |
+| 内部控制与测试分析师（马耳他） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23981/internal-controls-and-testing-analyst-malta/) |
+| 安全研究员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23979/security-researcher/) |
 | 以色列企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
 | 以色列商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
 | 阿联酋前沿部署工程经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23973/manager-forward-deployed-engineering-uae/) |
@@ -37,10 +41,6 @@
 | 采购经理 - 专业服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/procurement-manager-professional-services/) |
 | AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | 日本解决方案架构师主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23950/solutions-architect-lead-japan/) |
-| 高级网络工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15572/senior-network-engineer/) |
-| 高级技术风险架构师，统一交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14141/sr-staff-technical-risk-architect-unified-trading/) |
-| 高级市场数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15575/senior-market-data-engineer/) |
-| 市场数据高级数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
