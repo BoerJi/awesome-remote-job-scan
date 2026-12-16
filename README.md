@@ -23,7 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
-| 衍生品销售专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23989/derivative-sales-associate/) |
+| 客户合作伙伴，广告解决方案 - 电信 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23999/client-partner-ads-solutions-telco/) |
+| 客户合作伙伴，广告解决方案 - 速食餐厅 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
+| 战略与发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
+| 现场活动与展会经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24001/field-events-tradeshows-manager/) |
 | 高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 | 战略团队负责人，前沿部署产品管理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23988/strategic-team-lead-forward-deployed-product-management/) |
 | 证券融资分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
@@ -39,9 +42,6 @@
 | 高级合规专员（监管合规） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23963/senior-compliance-specialist-regulatory-compliance/) |
 | 儿童安全经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23958/child-safety-manager/) |
 | 应用支持工程师，印度 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23957/application-support-engineer-india/) |
-| 韩国商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23956/commercial-account-executive-korea/) |
-| 高级运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
-| 高级软件工程师（机构，FCM） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

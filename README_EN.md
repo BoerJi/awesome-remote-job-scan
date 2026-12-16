@@ -23,7 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
-| Derivative Sales Associate | Remote | [View →](https://www.remotejobscan.com/job/23989/derivative-sales-associate/) |
+| Client Partner, Ads Solutions - Telco | On-site | [View →](https://www.remotejobscan.com/job/23999/client-partner-ads-solutions-telco/) |
+| Client Partner, Ads Solutions - QSR | Hybrid | [View →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
+| Director, Strategy & Development | Remote | [View →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
+| Field Events & Tradeshows Manager | Remote | [View →](https://www.remotejobscan.com/job/24001/field-events-tradeshows-manager/) |
 | Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 | Strategic Team Lead, Forward-Deployed Product Management | Remote | [View →](https://www.remotejobscan.com/job/23988/strategic-team-lead-forward-deployed-product-management/) |
 | Securities Finance Analyst | Remote | [View →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
@@ -39,9 +42,6 @@
 | Senior Compliance Specialist (Regulatory Compliance) | Remote | [View →](https://www.remotejobscan.com/job/23963/senior-compliance-specialist-regulatory-compliance/) |
 | Child Safety Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23958/child-safety-manager/) |
 | Application Support Engineer, India | Hybrid | [View →](https://www.remotejobscan.com/job/23957/application-support-engineer-india/) |
-| Commercial Account Executive (Korea) | Remote | [View →](https://www.remotejobscan.com/job/23956/commercial-account-executive-korea/) |
-| Prime Operations Assistant | Remote | [View →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
-| Staff Software Engineer (Institutional, FCM) | Remote | [View →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
