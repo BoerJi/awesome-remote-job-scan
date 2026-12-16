@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3996</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3986</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,11 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级工程经理，GitLab交付 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24018/senior-engineering-manager-gitlab-delivery/) |
 | 客户合作伙伴，广告解决方案 - 电信 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23999/client-partner-ads-solutions-telco/) |
 | 客户合作伙伴，广告解决方案 - 速食餐厅 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
 | 战略与发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
 | 现场活动与展会经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24001/field-events-tradeshows-manager/) |
-| 高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 | 战略团队负责人，前沿部署产品管理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23988/strategic-team-lead-forward-deployed-product-management/) |
 | 证券融资分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
 | 硬件NPI实验室运营与支持技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23983/technical-program-manager-hardware-npi-lab-operations-support/) |
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 19:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 19:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

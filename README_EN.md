@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3996</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3986</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,11 +23,11 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Engineering Manager, GitLab Delivery | Remote | [View →](https://www.remotejobscan.com/job/24018/senior-engineering-manager-gitlab-delivery/) |
 | Client Partner, Ads Solutions - Telco | On-site | [View →](https://www.remotejobscan.com/job/23999/client-partner-ads-solutions-telco/) |
 | Client Partner, Ads Solutions - QSR | Hybrid | [View →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
 | Director, Strategy & Development | Remote | [View →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
 | Field Events & Tradeshows Manager | Remote | [View →](https://www.remotejobscan.com/job/24001/field-events-tradeshows-manager/) |
-| Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 | Strategic Team Lead, Forward-Deployed Product Management | Remote | [View →](https://www.remotejobscan.com/job/23988/strategic-team-lead-forward-deployed-product-management/) |
 | Securities Finance Analyst | Remote | [View →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
 | Technical Program Manager, Hardware NPI Lab Operations & Support | Remote | [View →](https://www.remotejobscan.com/job/23983/technical-program-manager-hardware-npi-lab-operations-support/) |
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
