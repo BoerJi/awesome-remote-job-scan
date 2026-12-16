@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4010</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4015</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级网络工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15572/senior-network-engineer/) |
+| 高级技术风险架构师，统一交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14141/sr-staff-technical-risk-architect-unified-trading/) |
+| 高级市场数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15575/senior-market-data-engineer/) |
+| 市场数据高级数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
+| 高级资深技术架构师，统一交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
+| 首席运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
 | 前沿部署工程师 - 产品基础设施 - 性能 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23940/forward-deployed-engineer-product-infra-performance/) |
 | 产品营销、代理运行时与基础设施 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23941/product-marketing-agent-runtime-and-infrastructure/) |
 | 核心可靠性高级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19887/senior-software-engineer-core-reliability/) |
@@ -37,10 +43,6 @@
 | 前沿部署工程师，自主平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23927/forward-deployed-engineer-agentic-platform/) |
 | 网络安全 - 应用AI架构师EMEA经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23921/manager-cyber-applied-ai-architect-emea/) |
 | RevOps交易台分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23922/revops-deal-desk-analyst/) |
-| 研究技术招聘专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23920/technical-sourcer-research/) |
-| 合作伙伴发展专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23926/partner-development-specialist/) |
-| 工作场所内部活动与体验项目经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23918/program-manager-workplace-internal-events-experiences/) |
-| 中小企业客户经理II | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23919/small-business-account-executive-ii/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 03:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 03:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

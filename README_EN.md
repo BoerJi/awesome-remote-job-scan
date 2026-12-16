@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4010</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4015</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Network Engineer | Remote | [View →](https://www.remotejobscan.com/job/15572/senior-network-engineer/) |
+| Sr. Staff Technical Risk Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14141/sr-staff-technical-risk-architect-unified-trading/) |
+| Senior Market Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/15575/senior-market-data-engineer/) |
+| Staff Data Engineer, Market Data | Remote | [View →](https://www.remotejobscan.com/job/14048/staff-data-engineer-market-data/) |
+| Sr. Staff Technical Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
+| Prime Operations Assistant | Remote | [View →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
 | Forward Deployed Engineer - Product Infra - Performance | Remote | [View →](https://www.remotejobscan.com/job/23940/forward-deployed-engineer-product-infra-performance/) |
 | Product Marketing, Agent Runtime and Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/23941/product-marketing-agent-runtime-and-infrastructure/) |
 | Senior Software Engineer, Core Reliability | Remote | [View →](https://www.remotejobscan.com/job/19887/senior-software-engineer-core-reliability/) |
@@ -37,10 +43,6 @@
 | Forward Deployed Engineer, Agentic Platform | Remote | [View →](https://www.remotejobscan.com/job/23927/forward-deployed-engineer-agentic-platform/) |
 | Manager, Cyber - Applied AI Architect EMEA | Hybrid | [View →](https://www.remotejobscan.com/job/23921/manager-cyber-applied-ai-architect-emea/) |
 | RevOps Deal Desk Analyst | Remote | [View →](https://www.remotejobscan.com/job/23922/revops-deal-desk-analyst/) |
-| Technical Sourcer, Research | Hybrid | [View →](https://www.remotejobscan.com/job/23920/technical-sourcer-research/) |
-| Partner Development Specialist | Remote | [View →](https://www.remotejobscan.com/job/23926/partner-development-specialist/) |
-| Program Manager, Workplace Internal Events & Experiences | On-site | [View →](https://www.remotejobscan.com/job/23918/program-manager-workplace-internal-events-experiences/) |
-| Small Business Account Executive II | Remote | [View →](https://www.remotejobscan.com/job/23919/small-business-account-executive-ii/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 03:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 03:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
