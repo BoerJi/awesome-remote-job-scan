@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4016</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4015</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
+| 战略团队负责人，前沿部署产品管理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23988/strategic-team-lead-forward-deployed-product-management/) |
+| 证券融资分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
 | 硬件NPI实验室运营与支持技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23983/technical-program-manager-hardware-npi-lab-operations-support/) |
 | Safe operation 安全运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15741/safe-operation/) |
 | Security Operations Specialist (Soc) 安全运营专家（soc） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19252/security-operations-specialist-soc-soc/) |
@@ -39,8 +42,6 @@
 | 高级运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17844/prime-operations-assistant/) |
 | 高级软件工程师（机构，FCM） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17589/staff-software-engineer-institutional-fcm/) |
 | 采购经理 - 专业服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/procurement-manager-professional-services/) |
-| AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
-| 日本解决方案架构师主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23950/solutions-architect-lead-japan/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-16 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
