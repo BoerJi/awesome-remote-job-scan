@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3984</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3979</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,7 +23,11 @@
 
 | Position | Location | Details |
 |---|---|---|
+| CX Operations Technical Specialist | On-site | [View →](https://www.remotejobscan.com/job/24021/cx-operations-technical-specialist/) |
+| Senior Manager, Marketing Analytics & Insights | Remote | [View →](https://www.remotejobscan.com/job/24019/senior-manager-marketing-analytics-insights/) |
+| Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 | Senior Engineering Manager, GitLab Delivery | Remote | [View →](https://www.remotejobscan.com/job/24018/senior-engineering-manager-gitlab-delivery/) |
+| Derivative Sales Associate | Remote | [View →](https://www.remotejobscan.com/job/23989/derivative-sales-associate/) |
 | Client Partner, Ads Solutions - Telco | On-site | [View →](https://www.remotejobscan.com/job/23999/client-partner-ads-solutions-telco/) |
 | Client Partner, Ads Solutions - QSR | Hybrid | [View →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
 | Director, Strategy & Development | Remote | [View →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
@@ -39,9 +43,6 @@
 | Commercial Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
 | Manager, Forward Deployed Engineering - UAE | Hybrid | [View →](https://www.remotejobscan.com/job/23973/manager-forward-deployed-engineering-uae/) |
 | Head of Korea Policy, Global Affairs | Hybrid | [View →](https://www.remotejobscan.com/job/23962/head-of-korea-policy-global-affairs/) |
-| Senior Compliance Specialist (Regulatory Compliance) | Remote | [View →](https://www.remotejobscan.com/job/23963/senior-compliance-specialist-regulatory-compliance/) |
-| Child Safety Manager | Hybrid | [View →](https://www.remotejobscan.com/job/23958/child-safety-manager/) |
-| Application Support Engineer, India | Hybrid | [View →](https://www.remotejobscan.com/job/23957/application-support-engineer-india/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-16 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
