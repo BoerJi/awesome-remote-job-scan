@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3961</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3958</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Staff Software Engineer, Native Mobile (iOS/Android) | Remote | [View →](https://www.remotejobscan.com/job/24056/staff-software-engineer-native-mobile-iosandroid/) |
+| Strategic Finance Lead - Sales | Hybrid | [View →](https://www.remotejobscan.com/job/24058/strategic-finance-lead-sales/) |
 | Head of Applied Research | Remote | [View →](https://www.remotejobscan.com/job/24027/head-of-applied-research/) |
 | Executive Assistant, Engineering | Remote | [View →](https://www.remotejobscan.com/job/24025/executive-assistant-engineering/) |
 | CX Operations Technical Specialist | On-site | [View →](https://www.remotejobscan.com/job/24021/cx-operations-technical-specialist/) |
@@ -34,7 +36,6 @@
 | Client Partner, Ads Solutions - QSR | Hybrid | [View →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
 | Director, Strategy & Development | Remote | [View →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
 | Field Events & Tradeshows Manager | Remote | [View →](https://www.remotejobscan.com/job/24001/field-events-tradeshows-manager/) |
-| Strategic Team Lead, Forward-Deployed Product Management | Remote | [View →](https://www.remotejobscan.com/job/23988/strategic-team-lead-forward-deployed-product-management/) |
 | Securities Finance Analyst | Remote | [View →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
 | Technical Program Manager, Hardware NPI Lab Operations & Support | Remote | [View →](https://www.remotejobscan.com/job/23983/technical-program-manager-hardware-npi-lab-operations-support/) |
 | Safe operation 安全运营 | Remote | [View →](https://www.remotejobscan.com/job/15741/safe-operation/) |
@@ -42,7 +43,6 @@
 | Internal Controls and Testing Analyst (Malta) | Hybrid | [View →](https://www.remotejobscan.com/job/23981/internal-controls-and-testing-analyst-malta/) |
 | Security Researcher | On-site | [View →](https://www.remotejobscan.com/job/23979/security-researcher/) |
 | Enterprise Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
-| Commercial Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

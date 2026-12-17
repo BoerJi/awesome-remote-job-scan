@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3961</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3958</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 原生移动软件工程师（iOS/Android） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24056/staff-software-engineer-native-mobile-iosandroid/) |
+| 战略财务主管 - 销售 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24058/strategic-finance-lead-sales/) |
 | 应用研究负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24027/head-of-applied-research/) |
 | 工程执行助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24025/executive-assistant-engineering/) |
 | 客户体验运营技术专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24021/cx-operations-technical-specialist/) |
@@ -34,7 +36,6 @@
 | 客户合作伙伴，广告解决方案 - 速食餐厅 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
 | 战略与发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
 | 现场活动与展会经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24001/field-events-tradeshows-manager/) |
-| 战略团队负责人，前沿部署产品管理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23988/strategic-team-lead-forward-deployed-product-management/) |
 | 证券融资分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
 | 硬件NPI实验室运营与支持技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23983/technical-program-manager-hardware-npi-lab-operations-support/) |
 | Safe operation 安全运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15741/safe-operation/) |
@@ -42,7 +43,6 @@
 | 内部控制与测试分析师（马耳他） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23981/internal-controls-and-testing-analyst-malta/) |
 | 安全研究员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23979/security-researcher/) |
 | 以色列企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
-| 以色列商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23975/commercial-account-executive-israel/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 00:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 00:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
