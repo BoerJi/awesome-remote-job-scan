@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3908</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3910</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,13 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Solutions Architect - Germany | Remote | [View →](https://www.remotejobscan.com/job/24149/solutions-architect-germany/) |
+| Commercial Account Executive - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24148/commercial-account-executive-united-kingdom/) |
+| Senior Accountant | On-site | [View →](https://www.remotejobscan.com/job/24147/senior-accountant/) |
+| Global Safety Investigations Specialist | Hybrid | [View →](https://www.remotejobscan.com/job/24145/global-safety-investigations-specialist/) |
+| Business Operations, Senior Associate | Remote | [View →](https://www.remotejobscan.com/job/24146/business-operations-senior-associate/) |
+| Senior Visual Designer | On-site | [View →](https://www.remotejobscan.com/job/24128/senior-visual-designer/) |
+| AI Support Engineer, Ads - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | Manufacturing & Quality Engineer, PCBA and Manufacturing Processes | Hybrid | [View →](https://www.remotejobscan.com/job/24132/manufacturing-quality-engineer-pcba-and-manufacturing-processes/) |
 | Solutions Architect - Sweden | Remote | [View →](https://www.remotejobscan.com/job/24139/solutions-architect-sweden/) |
 | Solutions Architect - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24140/solutions-architect-netherlands/) |
@@ -35,13 +42,6 @@
 | Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24134/solutions-engineer-ads-solutions-portuguese-speaking-san-francisco/) |
 | Software Engineer, Distributed Systems Reliability | On-site | [View →](https://www.remotejobscan.com/job/24130/software-engineer-distributed-systems-reliability/) |
 | Majors Account Executive, DACH | Remote | [View →](https://www.remotejobscan.com/job/24095/majors-account-executive-dach/) |
-| Senior Technical Account Manager | Remote | [View →](https://www.remotejobscan.com/job/24118/senior-technical-account-manager/) |
-| Senior Machine Learning Engineer, CX | Remote | [View →](https://www.remotejobscan.com/job/18321/senior-machine-learning-engineer-cx/) |
-| Solutions Architect - France | Remote | [View →](https://www.remotejobscan.com/job/24102/solutions-architect-france/) |
-| Enterprise Account Executive - Spain | Remote | [View →](https://www.remotejobscan.com/job/24103/enterprise-account-executive-spain/) |
-| Engineering Manager | Remote | [View →](https://www.remotejobscan.com/job/24105/engineering-manager/) |
-| Engineering Manager, Architecture Engineering | Remote | [View →](https://www.remotejobscan.com/job/24101/engineering-manager-architecture-engineering/) |
-| Senior Events Manager | Remote | [View →](https://www.remotejobscan.com/job/24106/senior-events-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3908</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3910</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,13 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 德国解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24149/solutions-architect-germany/) |
+| 英国商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24148/commercial-account-executive-united-kingdom/) |
+| 高级会计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24147/senior-accountant/) |
+| 全球安全调查专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24145/global-safety-investigations-specialist/) |
+| 业务运营高级助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24146/business-operations-senior-associate/) |
+| 高级视觉设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24128/senior-visual-designer/) |
+| AI支持工程师，广告 - 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | PCBA及制造工艺制造与质量工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24132/manufacturing-quality-engineer-pcba-and-manufacturing-processes/) |
 | 瑞典解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24139/solutions-architect-sweden/) |
 | 解决方案架构师 - 荷兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24140/solutions-architect-netherlands/) |
@@ -35,13 +42,6 @@
 | 广告解决方案工程师，葡萄牙语（旧金山） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24134/solutions-engineer-ads-solutions-portuguese-speaking-san-francisco/) |
 | 分布式系统可靠性软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24130/software-engineer-distributed-systems-reliability/) |
 | DACH重点客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24095/majors-account-executive-dach/) |
-| 高级技术客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24118/senior-technical-account-manager/) |
-| 高级机器学习工程师，客户体验 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18321/senior-machine-learning-engineer-cx/) |
-| 法国解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24102/solutions-architect-france/) |
-| 西班牙企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24103/enterprise-account-executive-spain/) |
-| 工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24105/engineering-manager/) |
-| 架构工程工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24101/engineering-manager-architecture-engineering/) |
-| 高级活动经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24106/senior-events-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
