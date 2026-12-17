@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3930</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3926</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Technical Account Manager | Remote | [View →](https://www.remotejobscan.com/job/24118/senior-technical-account-manager/) |
 | Senior Machine Learning Engineer, CX | Remote | [View →](https://www.remotejobscan.com/job/18321/senior-machine-learning-engineer-cx/) |
 | Solutions Architect - France | Remote | [View →](https://www.remotejobscan.com/job/24102/solutions-architect-france/) |
 | Enterprise Account Executive - Spain | Remote | [View →](https://www.remotejobscan.com/job/24103/enterprise-account-executive-spain/) |
@@ -41,7 +42,6 @@
 | AI Enablement Team Lead | Remote | [View →](https://www.remotejobscan.com/job/24083/ai-enablement-team-lead/) |
 | Senior Backend Engineer (Python), AI Platform: AI Model Services | Remote | [View →](https://www.remotejobscan.com/job/24081/senior-backend-engineer-python-ai-platform-ai-model-services/) |
 | Threat Intelligence Platform Engineer | Remote | [View →](https://www.remotejobscan.com/job/15436/threat-intelligence-platform-engineer/) |
-| Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
