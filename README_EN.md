@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3932</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3930</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Machine Learning Engineer, CX | Remote | [View →](https://www.remotejobscan.com/job/18321/senior-machine-learning-engineer-cx/) |
+| Solutions Architect - France | Remote | [View →](https://www.remotejobscan.com/job/24102/solutions-architect-france/) |
+| Enterprise Account Executive - Spain | Remote | [View →](https://www.remotejobscan.com/job/24103/enterprise-account-executive-spain/) |
+| Engineering Manager | Remote | [View →](https://www.remotejobscan.com/job/24105/engineering-manager/) |
+| Engineering Manager, Architecture Engineering | Remote | [View →](https://www.remotejobscan.com/job/24101/engineering-manager-architecture-engineering/) |
+| Senior Events Manager | Remote | [View →](https://www.remotejobscan.com/job/24106/senior-events-manager/) |
 | Enterprise Account Associate - EMEA (Arabic Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24096/enterprise-account-associate-emea-arabic-speaking/) |
 | Manager, Startup Sales - Activations | Hybrid | [View →](https://www.remotejobscan.com/job/19365/manager-startup-sales-activations/) |
 | Majors Account Executive, Berlin | Hybrid | [View →](https://www.remotejobscan.com/job/24095/majors-account-executive-berlin/) |
@@ -36,13 +42,6 @@
 | Senior Backend Engineer (Python), AI Platform: AI Model Services | Remote | [View →](https://www.remotejobscan.com/job/24081/senior-backend-engineer-python-ai-platform-ai-model-services/) |
 | Threat Intelligence Platform Engineer | Remote | [View →](https://www.remotejobscan.com/job/15436/threat-intelligence-platform-engineer/) |
 | Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
-| Offline DWH Development Engineer 离线数仓开发工程师 出海 | Remote | [View →](https://www.remotejobscan.com/job/13281/offline-dwh-development-engineer/) |
-| Senior Social Media Manager/Global Social Media Lead | Remote | [View →](https://www.remotejobscan.com/job/21265/senior-social-media-managerglobal-social-media-lead/) |
-| Senior Finance Transformation & Strategy PMO (BI / AI) | On-site | [View →](https://www.remotejobscan.com/job/18694/senior-finance-transformation-strategy-pmo-bi-ai/) |
-| Senior Strategy PMO / Project Manager (AI & Org Efficiency) | On-site | [View →](https://www.remotejobscan.com/job/9145/senior-strategy-pmo-project-manager-ai-org-efficiency/) |
-| Senior Manager, Finance Systems (NetSuite) & Automation | Hybrid | [View →](https://www.remotejobscan.com/job/24073/senior-manager-finance-systems-netsuite-automation/) |
-| Business Development Operations Associate, OKX Brazil | On-site | [View →](https://www.remotejobscan.com/job/24071/business-development-operations-associate-okx-brazil/) |
-| Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

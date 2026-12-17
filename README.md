@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3932</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3930</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级机器学习工程师，客户体验 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18321/senior-machine-learning-engineer-cx/) |
+| 法国解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24102/solutions-architect-france/) |
+| 西班牙企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24103/enterprise-account-executive-spain/) |
+| 工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24105/engineering-manager/) |
+| 架构工程工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24101/engineering-manager-architecture-engineering/) |
+| 高级活动经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24106/senior-events-manager/) |
 | 企业账户助理 - EMEA（阿拉伯语） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24096/enterprise-account-associate-emea-arabic-speaking/) |
 | 初创企业销售激活经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19365/manager-startup-sales-activations/) |
 | 柏林主要客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24095/majors-account-executive-berlin/) |
@@ -36,13 +42,6 @@
 | 高级后端工程师（Python），AI平台：AI模型服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24081/senior-backend-engineer-python-ai-platform-ai-model-services/) |
 | 威胁情报平台工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15436/threat-intelligence-platform-engineer/) |
 | 高级采购专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
-| Offline DWH Development Engineer 离线数仓开发工程师 出海 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/13281/offline-dwh-development-engineer/) |
-| 高级社交媒体经理/全球社交媒体负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21265/senior-social-media-managerglobal-social-media-lead/) |
-| 高级财务转型与战略PMO（BI / AI） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18694/senior-finance-transformation-strategy-pmo-bi-ai/) |
-| 高级战略PMO/项目经理（AI与组织效率） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9145/senior-strategy-pmo-project-manager-ai-org-efficiency/) |
-| 高级经理，财务系统（NetSuite）与自动化 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24073/senior-manager-finance-systems-netsuite-automation/) |
-| OKX巴西业务发展运营助理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24071/business-development-operations-associate-okx-brazil/) |
-| Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 17:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 17:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
