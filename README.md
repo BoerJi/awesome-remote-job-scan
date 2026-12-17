@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3926</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3913</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -32,7 +32,6 @@
 | 高级活动经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24106/senior-events-manager/) |
 | 企业账户助理 - EMEA（阿拉伯语） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24096/enterprise-account-associate-emea-arabic-speaking/) |
 | 初创企业销售激活经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19365/manager-startup-sales-activations/) |
-| 柏林主要客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24095/majors-account-executive-berlin/) |
 | 德国战略客户总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24097/strategic-account-executive-germany/) |
 | 分析师关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24087/analyst-relations-manager/) |
 | 商业运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24089/commercial-operations-analyst/) |
@@ -42,6 +41,7 @@
 | AI赋能团队负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24083/ai-enablement-team-lead/) |
 | 高级后端工程师（Python），AI平台：AI模型服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24081/senior-backend-engineer-python-ai-platform-ai-model-services/) |
 | 威胁情报平台工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15436/threat-intelligence-platform-engineer/) |
+| 高级采购专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 19:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 19:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
