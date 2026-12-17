@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3936</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3933</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Enterprise Account Associate - EMEA (Arabic Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24096/enterprise-account-associate-emea-arabic-speaking/) |
+| Manager, Startup Sales - Activations | Hybrid | [View →](https://www.remotejobscan.com/job/19365/manager-startup-sales-activations/) |
+| Majors Account Executive, Berlin | Hybrid | [View →](https://www.remotejobscan.com/job/24095/majors-account-executive-berlin/) |
+| Strategic Account Executive - Germany | On-site | [View →](https://www.remotejobscan.com/job/24097/strategic-account-executive-germany/) |
+| Analyst Relations Manager | Remote | [View →](https://www.remotejobscan.com/job/24087/analyst-relations-manager/) |
+| Commercial Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24089/commercial-operations-analyst/) |
 | Software Engineer (Early Career) | Remote | [View →](https://www.remotejobscan.com/job/24086/software-engineer-early-career/) |
 | Application Support Engineer (Weekend Coverage) | Hybrid | [View →](https://www.remotejobscan.com/job/23957/application-support-engineer-weekend-coverage/) |
 | Engineering Operations TPM | Remote | [View →](https://www.remotejobscan.com/job/24084/engineering-operations-tpm/) |
@@ -37,12 +43,6 @@
 | Senior Manager, Finance Systems (NetSuite) & Automation | Hybrid | [View →](https://www.remotejobscan.com/job/24073/senior-manager-finance-systems-netsuite-automation/) |
 | Business Development Operations Associate, OKX Brazil | On-site | [View →](https://www.remotejobscan.com/job/24071/business-development-operations-associate-okx-brazil/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
-| Content Moderation & Community Governance Specialist (Web3) | On-site | [View →](https://www.remotejobscan.com/job/24072/content-moderation-community-governance-specialist-web3/) |
-| UI Designer UI 设计师 | Remote | [View →](https://www.remotejobscan.com/job/18766/ui-designer-ui/) |
-| User Operations Specialist, KOL – Web3 Community Growth | On-site | [View →](https://www.remotejobscan.com/job/24069/user-operations-specialist-kol-web3-community-growth/) |
-| On-Chain Data Operations Specialist | On-site | [View →](https://www.remotejobscan.com/job/24068/on-chain-data-operations-specialist/) |
-| VIP客户关系总监 | On-site | [View →](https://www.remotejobscan.com/job/24070/vip/) |
-| Staff Software Engineer, Native Mobile (iOS/Android) | Remote | [View →](https://www.remotejobscan.com/job/24056/staff-software-engineer-native-mobile-iosandroid/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

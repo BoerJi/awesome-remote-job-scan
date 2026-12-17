@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3936</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3933</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 企业账户助理 - EMEA（阿拉伯语） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24096/enterprise-account-associate-emea-arabic-speaking/) |
+| 初创企业销售激活经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/19365/manager-startup-sales-activations/) |
+| 柏林主要客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24095/majors-account-executive-berlin/) |
+| 德国战略客户总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24097/strategic-account-executive-germany/) |
+| 分析师关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24087/analyst-relations-manager/) |
+| 商业运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24089/commercial-operations-analyst/) |
 | 初级软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24086/software-engineer-early-career/) |
 | 应用支持工程师（周末覆盖） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23957/application-support-engineer-weekend-coverage/) |
 | 工程运营技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24084/engineering-operations-tpm/) |
@@ -37,12 +43,6 @@
 | 高级经理，财务系统（NetSuite）与自动化 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24073/senior-manager-finance-systems-netsuite-automation/) |
 | OKX巴西业务发展运营助理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24071/business-development-operations-associate-okx-brazil/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
-| Content Moderation & Community Governance Specialist (Web3) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24072/content-moderation-community-governance-specialist-web3/) |
-| UI Designer UI 设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18766/ui-designer-ui/) |
-| User Operations Specialist, KOL – Web3 Community Growth | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24069/user-operations-specialist-kol-web3-community-growth/) |
-| On-Chain Data Operations Specialist | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24068/on-chain-data-operations-specialist/) |
-| VIP客户关系总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24070/vip/) |
-| 原生移动软件工程师（iOS/Android） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24056/staff-software-engineer-native-mobile-iosandroid/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
