@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3947</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3944</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Backend Engineer (Python), AI Platform: AI Model Services | Remote | [View →](https://www.remotejobscan.com/job/24081/senior-backend-engineer-python-ai-platform-ai-model-services/) |
+| Strategic Account Executive | Remote | [View →](https://www.remotejobscan.com/job/24079/strategic-account-executive/) |
 | Threat Intelligence Platform Engineer | Remote | [View →](https://www.remotejobscan.com/job/15436/threat-intelligence-platform-engineer/) |
 | Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
 | Offline DWH Development Engineer 离线数仓开发工程师 出海 | Remote | [View →](https://www.remotejobscan.com/job/13281/offline-dwh-development-engineer/) |
@@ -41,8 +43,6 @@
 | Strategic Finance Lead - Sales | Hybrid | [View →](https://www.remotejobscan.com/job/24058/strategic-finance-lead-sales/) |
 | Head of Applied Research | Remote | [View →](https://www.remotejobscan.com/job/24027/head-of-applied-research/) |
 | Executive Assistant, Engineering | Remote | [View →](https://www.remotejobscan.com/job/24025/executive-assistant-engineering/) |
-| CX Operations Technical Specialist | On-site | [View →](https://www.remotejobscan.com/job/24021/cx-operations-technical-specialist/) |
-| Senior Manager, Marketing Analytics & Insights | Remote | [View →](https://www.remotejobscan.com/job/24019/senior-manager-marketing-analytics-insights/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 12:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 12:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
