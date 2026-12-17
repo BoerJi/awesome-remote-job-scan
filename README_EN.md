@@ -23,25 +23,25 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Inbound Specialist II, Premium & Wealth | On-site | [View →](https://www.remotejobscan.com/job/24151/inbound-specialist-ii-premium-wealth/) |
+| Director, Credit Risk | Remote | [View →](https://www.remotejobscan.com/job/20077/director-credit-risk/) |
+| Senior Program Manager - Disaster Recovery | Remote | [View →](https://www.remotejobscan.com/job/24155/senior-program-manager-disaster-recovery/) |
+| Counsel, Institutional | Remote | [View →](https://www.remotejobscan.com/job/22218/counsel-institutional/) |
+| Account Executive, Startups, Activations | Hybrid | [View →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
+| Site Reliability Engineer | Remote | [View →](https://www.remotejobscan.com/job/16222/site-reliability-engineer/) |
+| Principal Security Engineer | Remote | [View →](https://www.remotejobscan.com/job/24150/principal-security-engineer/) |
 | Solutions Architect - Germany | Remote | [View →](https://www.remotejobscan.com/job/24149/solutions-architect-germany/) |
 | Commercial Account Executive - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24148/commercial-account-executive-united-kingdom/) |
 | Senior Accountant | On-site | [View →](https://www.remotejobscan.com/job/24147/senior-accountant/) |
 | Global Safety Investigations Specialist | Hybrid | [View →](https://www.remotejobscan.com/job/24145/global-safety-investigations-specialist/) |
 | Business Operations, Senior Associate | Remote | [View →](https://www.remotejobscan.com/job/24146/business-operations-senior-associate/) |
 | Senior Visual Designer | On-site | [View →](https://www.remotejobscan.com/job/24128/senior-visual-designer/) |
-| AI Support Engineer, Ads - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | Manufacturing & Quality Engineer, PCBA and Manufacturing Processes | Hybrid | [View →](https://www.remotejobscan.com/job/24132/manufacturing-quality-engineer-pcba-and-manufacturing-processes/) |
 | Solutions Architect - Sweden | Remote | [View →](https://www.remotejobscan.com/job/24139/solutions-architect-sweden/) |
 | Solutions Architect - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24140/solutions-architect-netherlands/) |
 | Commercial Solutions Architect - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24136/commercial-solutions-architect-united-kingdom/) |
 | Solutions Architect - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24138/solutions-architect-united-kingdom/) |
 | Commercial Account Executive - Germany | Remote | [View →](https://www.remotejobscan.com/job/24135/commercial-account-executive-germany/) |
-| Enterprise Account Executive - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24142/enterprise-account-executive-netherlands/) |
-| Strategic Account Executive - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24137/strategic-account-executive-united-kingdom/) |
-| Enterprise Account Executive - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24141/enterprise-account-executive-united-kingdom/) |
-| Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24134/solutions-engineer-ads-solutions-portuguese-speaking-san-francisco/) |
-| Software Engineer, Distributed Systems Reliability | On-site | [View →](https://www.remotejobscan.com/job/24130/software-engineer-distributed-systems-reliability/) |
-| Majors Account Executive, DACH | Remote | [View →](https://www.remotejobscan.com/job/24095/majors-account-executive-dach/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

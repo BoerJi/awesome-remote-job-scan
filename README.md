@@ -23,25 +23,25 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高端与财富业务入站专员II | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24151/inbound-specialist-ii-premium-wealth/) |
+| 信用风险总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20077/director-credit-risk/) |
+| 灾难恢复高级项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24155/senior-program-manager-disaster-recovery/) |
+| 机构法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22218/counsel-institutional/) |
+| 初创企业激活商务专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
+| 站点可靠性工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/16222/site-reliability-engineer/) |
+| 首席安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24150/principal-security-engineer/) |
 | 德国解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24149/solutions-architect-germany/) |
 | 英国商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24148/commercial-account-executive-united-kingdom/) |
 | 高级会计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24147/senior-accountant/) |
 | 全球安全调查专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24145/global-safety-investigations-specialist/) |
 | 业务运营高级助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24146/business-operations-senior-associate/) |
 | 高级视觉设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24128/senior-visual-designer/) |
-| AI支持工程师，广告 - 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | PCBA及制造工艺制造与质量工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24132/manufacturing-quality-engineer-pcba-and-manufacturing-processes/) |
 | 瑞典解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24139/solutions-architect-sweden/) |
 | 解决方案架构师 - 荷兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24140/solutions-architect-netherlands/) |
 | 英国商业解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24136/commercial-solutions-architect-united-kingdom/) |
 | 解决方案架构师 - 英国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24138/solutions-architect-united-kingdom/) |
 | 德国商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24135/commercial-account-executive-germany/) |
-| 荷兰企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24142/enterprise-account-executive-netherlands/) |
-| 战略客户经理 - 英国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24137/strategic-account-executive-united-kingdom/) |
-| 英国企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24141/enterprise-account-executive-united-kingdom/) |
-| 广告解决方案工程师，葡萄牙语（旧金山） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24134/solutions-engineer-ads-solutions-portuguese-speaking-san-francisco/) |
-| 分布式系统可靠性软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24130/software-engineer-distributed-systems-reliability/) |
-| DACH重点客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24095/majors-account-executive-dach/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
