@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3944</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3945</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,8 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 应用支持工程师（周末覆盖） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23957/application-support-engineer-weekend-coverage/) |
+| 工程运营技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24084/engineering-operations-tpm/) |
+| AI赋能团队负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24083/ai-enablement-team-lead/) |
 | 高级后端工程师（Python），AI平台：AI模型服务 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24081/senior-backend-engineer-python-ai-platform-ai-model-services/) |
-| 战略客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24079/strategic-account-executive/) |
 | 威胁情报平台工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15436/threat-intelligence-platform-engineer/) |
 | 高级采购专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
 | Offline DWH Development Engineer 离线数仓开发工程师 出海 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/13281/offline-dwh-development-engineer/) |
@@ -41,8 +43,6 @@
 | VIP客户关系总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24070/vip/) |
 | 原生移动软件工程师（iOS/Android） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24056/staff-software-engineer-native-mobile-iosandroid/) |
 | 战略财务主管 - 销售 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24058/strategic-finance-lead-sales/) |
-| 应用研究负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24027/head-of-applied-research/) |
-| 工程执行助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24025/executive-assistant-engineering/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 13:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 13:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
