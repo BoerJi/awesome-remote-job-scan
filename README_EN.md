@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3912</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3908</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,18 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Manufacturing & Quality Engineer, PCBA and Manufacturing Processes | Hybrid | [View →](https://www.remotejobscan.com/job/24132/manufacturing-quality-engineer-pcba-and-manufacturing-processes/) |
+| Solutions Architect - Sweden | Remote | [View →](https://www.remotejobscan.com/job/24139/solutions-architect-sweden/) |
+| Solutions Architect - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24140/solutions-architect-netherlands/) |
+| Commercial Solutions Architect - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24136/commercial-solutions-architect-united-kingdom/) |
+| Solutions Architect - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24138/solutions-architect-united-kingdom/) |
+| Commercial Account Executive - Germany | Remote | [View →](https://www.remotejobscan.com/job/24135/commercial-account-executive-germany/) |
+| Enterprise Account Executive - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24142/enterprise-account-executive-netherlands/) |
+| Strategic Account Executive - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24137/strategic-account-executive-united-kingdom/) |
+| Enterprise Account Executive - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24141/enterprise-account-executive-united-kingdom/) |
+| Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24134/solutions-engineer-ads-solutions-portuguese-speaking-san-francisco/) |
+| Software Engineer, Distributed Systems Reliability | On-site | [View →](https://www.remotejobscan.com/job/24130/software-engineer-distributed-systems-reliability/) |
+| Majors Account Executive, DACH | Remote | [View →](https://www.remotejobscan.com/job/24095/majors-account-executive-dach/) |
 | Senior Technical Account Manager | Remote | [View →](https://www.remotejobscan.com/job/24118/senior-technical-account-manager/) |
 | Senior Machine Learning Engineer, CX | Remote | [View →](https://www.remotejobscan.com/job/18321/senior-machine-learning-engineer-cx/) |
 | Solutions Architect - France | Remote | [View →](https://www.remotejobscan.com/job/24102/solutions-architect-france/) |
@@ -30,18 +42,6 @@
 | Engineering Manager | Remote | [View →](https://www.remotejobscan.com/job/24105/engineering-manager/) |
 | Engineering Manager, Architecture Engineering | Remote | [View →](https://www.remotejobscan.com/job/24101/engineering-manager-architecture-engineering/) |
 | Senior Events Manager | Remote | [View →](https://www.remotejobscan.com/job/24106/senior-events-manager/) |
-| Enterprise Account Associate - EMEA (Arabic Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24096/enterprise-account-associate-emea-arabic-speaking/) |
-| Manager, Startup Sales - Activations | Hybrid | [View →](https://www.remotejobscan.com/job/19365/manager-startup-sales-activations/) |
-| Strategic Account Executive - Germany | On-site | [View →](https://www.remotejobscan.com/job/24097/strategic-account-executive-germany/) |
-| Analyst Relations Manager | Remote | [View →](https://www.remotejobscan.com/job/24087/analyst-relations-manager/) |
-| Commercial Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24089/commercial-operations-analyst/) |
-| Software Engineer (Early Career) | Remote | [View →](https://www.remotejobscan.com/job/24086/software-engineer-early-career/) |
-| Application Support Engineer (Weekend Coverage) | Hybrid | [View →](https://www.remotejobscan.com/job/23957/application-support-engineer-weekend-coverage/) |
-| Engineering Operations TPM | Remote | [View →](https://www.remotejobscan.com/job/24084/engineering-operations-tpm/) |
-| AI Enablement Team Lead | Remote | [View →](https://www.remotejobscan.com/job/24083/ai-enablement-team-lead/) |
-| Senior Backend Engineer (Python), AI Platform: AI Model Services | Remote | [View →](https://www.remotejobscan.com/job/24081/senior-backend-engineer-python-ai-platform-ai-model-services/) |
-| Threat Intelligence Platform Engineer | Remote | [View →](https://www.remotejobscan.com/job/15436/threat-intelligence-platform-engineer/) |
-| Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
