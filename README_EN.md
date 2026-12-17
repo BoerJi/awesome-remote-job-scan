@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3949</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3956</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,14 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Manager, Finance Systems (NetSuite) & Automation | Hybrid | [View →](https://www.remotejobscan.com/job/24073/senior-manager-finance-systems-netsuite-automation/) |
+| Business Development Operations Associate, OKX Brazil | On-site | [View →](https://www.remotejobscan.com/job/24071/business-development-operations-associate-okx-brazil/) |
+| Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
+| Content Moderation & Community Governance Specialist (Web3) | On-site | [View →](https://www.remotejobscan.com/job/24072/content-moderation-community-governance-specialist-web3/) |
+| UI Designer UI 设计师 | Remote | [View →](https://www.remotejobscan.com/job/18766/ui-designer-ui/) |
+| User Operations Specialist, KOL – Web3 Community Growth | On-site | [View →](https://www.remotejobscan.com/job/24069/user-operations-specialist-kol-web3-community-growth/) |
+| On-Chain Data Operations Specialist | On-site | [View →](https://www.remotejobscan.com/job/24068/on-chain-data-operations-specialist/) |
+| VIP客户关系总监 | On-site | [View →](https://www.remotejobscan.com/job/24070/vip/) |
 | Staff Software Engineer, Native Mobile (iOS/Android) | Remote | [View →](https://www.remotejobscan.com/job/24056/staff-software-engineer-native-mobile-iosandroid/) |
 | Strategic Finance Lead - Sales | Hybrid | [View →](https://www.remotejobscan.com/job/24058/strategic-finance-lead-sales/) |
 | Head of Applied Research | Remote | [View →](https://www.remotejobscan.com/job/24027/head-of-applied-research/) |
@@ -35,14 +43,6 @@
 | Client Partner, Ads Solutions - Telco | On-site | [View →](https://www.remotejobscan.com/job/23999/client-partner-ads-solutions-telco/) |
 | Client Partner, Ads Solutions - QSR | Hybrid | [View →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
 | Director, Strategy & Development | Remote | [View →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
-| Field Events & Tradeshows Manager | Remote | [View →](https://www.remotejobscan.com/job/24001/field-events-tradeshows-manager/) |
-| Securities Finance Analyst | Remote | [View →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
-| Technical Program Manager, Hardware NPI Lab Operations & Support | Remote | [View →](https://www.remotejobscan.com/job/23983/technical-program-manager-hardware-npi-lab-operations-support/) |
-| Safe operation 安全运营 | Remote | [View →](https://www.remotejobscan.com/job/15741/safe-operation/) |
-| Security Operations Specialist (Soc) 安全运营专家（soc） | Remote | [View →](https://www.remotejobscan.com/job/19252/security-operations-specialist-soc-soc/) |
-| Internal Controls and Testing Analyst (Malta) | Hybrid | [View →](https://www.remotejobscan.com/job/23981/internal-controls-and-testing-analyst-malta/) |
-| Security Researcher | On-site | [View →](https://www.remotejobscan.com/job/23979/security-researcher/) |
-| Enterprise Account Executive - Israel | Remote | [View →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 04:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 04:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

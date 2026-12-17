@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3949</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3956</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,14 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级经理，财务系统（NetSuite）与自动化 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24073/senior-manager-finance-systems-netsuite-automation/) |
+| OKX巴西业务发展运营助理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24071/business-development-operations-associate-okx-brazil/) |
+| Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
+| Content Moderation & Community Governance Specialist (Web3) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24072/content-moderation-community-governance-specialist-web3/) |
+| UI Designer UI 设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18766/ui-designer-ui/) |
+| User Operations Specialist, KOL – Web3 Community Growth | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24069/user-operations-specialist-kol-web3-community-growth/) |
+| On-Chain Data Operations Specialist | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24068/on-chain-data-operations-specialist/) |
+| VIP客户关系总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24070/vip/) |
 | 原生移动软件工程师（iOS/Android） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24056/staff-software-engineer-native-mobile-iosandroid/) |
 | 战略财务主管 - 销售 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24058/strategic-finance-lead-sales/) |
 | 应用研究负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24027/head-of-applied-research/) |
@@ -35,14 +43,6 @@
 | 客户合作伙伴，广告解决方案 - 电信 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23999/client-partner-ads-solutions-telco/) |
 | 客户合作伙伴，广告解决方案 - 速食餐厅 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
 | 战略与发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
-| 现场活动与展会经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24001/field-events-tradeshows-manager/) |
-| 证券融资分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23987/securities-finance-analyst/) |
-| 硬件NPI实验室运营与支持技术项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23983/technical-program-manager-hardware-npi-lab-operations-support/) |
-| Safe operation 安全运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/15741/safe-operation/) |
-| Security Operations Specialist (Soc) 安全运营专家（soc） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19252/security-operations-specialist-soc-soc/) |
-| 内部控制与测试分析师（马耳他） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23981/internal-controls-and-testing-analyst-malta/) |
-| 安全研究员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23979/security-researcher/) |
-| 以色列企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23974/enterprise-account-executive-israel/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 04:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 04:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
