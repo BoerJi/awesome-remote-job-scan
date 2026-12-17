@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Threat Intelligence Platform Engineer | Remote | [View →](https://www.remotejobscan.com/job/15436/threat-intelligence-platform-engineer/) |
 | Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
 | Offline DWH Development Engineer 离线数仓开发工程师 出海 | Remote | [View →](https://www.remotejobscan.com/job/13281/offline-dwh-development-engineer/) |
 | Senior Social Media Manager/Global Social Media Lead | Remote | [View →](https://www.remotejobscan.com/job/21265/senior-social-media-managerglobal-social-media-lead/) |
@@ -42,7 +43,6 @@
 | Executive Assistant, Engineering | Remote | [View →](https://www.remotejobscan.com/job/24025/executive-assistant-engineering/) |
 | CX Operations Technical Specialist | On-site | [View →](https://www.remotejobscan.com/job/24021/cx-operations-technical-specialist/) |
 | Senior Manager, Marketing Analytics & Insights | Remote | [View →](https://www.remotejobscan.com/job/24019/senior-manager-marketing-analytics-insights/) |
-| Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
