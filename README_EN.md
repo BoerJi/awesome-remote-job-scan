@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3950</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3951</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
+| Offline DWH Development Engineer 离线数仓开发工程师 出海 | Remote | [View →](https://www.remotejobscan.com/job/13281/offline-dwh-development-engineer/) |
 | Senior Social Media Manager/Global Social Media Lead | Remote | [View →](https://www.remotejobscan.com/job/21265/senior-social-media-managerglobal-social-media-lead/) |
 | Senior Finance Transformation & Strategy PMO (BI / AI) | On-site | [View →](https://www.remotejobscan.com/job/18694/senior-finance-transformation-strategy-pmo-bi-ai/) |
 | Senior Strategy PMO / Project Manager (AI & Org Efficiency) | On-site | [View →](https://www.remotejobscan.com/job/9145/senior-strategy-pmo-project-manager-ai-org-efficiency/) |
@@ -41,8 +43,6 @@
 | CX Operations Technical Specialist | On-site | [View →](https://www.remotejobscan.com/job/24021/cx-operations-technical-specialist/) |
 | Senior Manager, Marketing Analytics & Insights | Remote | [View →](https://www.remotejobscan.com/job/24019/senior-manager-marketing-analytics-insights/) |
 | Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
-| Senior Engineering Manager, GitLab Delivery | Remote | [View →](https://www.remotejobscan.com/job/24018/senior-engineering-manager-gitlab-delivery/) |
-| Derivative Sales Associate | Remote | [View →](https://www.remotejobscan.com/job/23989/derivative-sales-associate/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 08:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 08:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

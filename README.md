@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3950</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3951</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级采购专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/senior-procurement-specialist/) |
+| Offline DWH Development Engineer 离线数仓开发工程师 出海 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/13281/offline-dwh-development-engineer/) |
 | 高级社交媒体经理/全球社交媒体负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21265/senior-social-media-managerglobal-social-media-lead/) |
 | 高级财务转型与战略PMO（BI / AI） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18694/senior-finance-transformation-strategy-pmo-bi-ai/) |
 | 高级战略PMO/项目经理（AI与组织效率） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9145/senior-strategy-pmo-project-manager-ai-org-efficiency/) |
@@ -41,8 +43,6 @@
 | 客户体验运营技术专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24021/cx-operations-technical-specialist/) |
 | 高级市场分析与洞察经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24019/senior-manager-marketing-analytics-insights/) |
 | 高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
-| 高级工程经理，GitLab交付 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24018/senior-engineering-manager-gitlab-delivery/) |
-| 衍生品销售专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23989/derivative-sales-associate/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 08:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 08:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
