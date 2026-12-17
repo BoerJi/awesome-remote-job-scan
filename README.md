@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3953</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3955</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级社交媒体经理/全球社交媒体负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21265/senior-social-media-managerglobal-social-media-lead/) |
+| 高级财务转型与战略PMO（BI / AI） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18694/senior-finance-transformation-strategy-pmo-bi-ai/) |
+| 高级战略PMO/项目经理（AI与组织效率） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9145/senior-strategy-pmo-project-manager-ai-org-efficiency/) |
 | 高级经理，财务系统（NetSuite）与自动化 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24073/senior-manager-finance-systems-netsuite-automation/) |
 | OKX巴西业务发展运营助理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24071/business-development-operations-associate-okx-brazil/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
@@ -40,9 +43,6 @@
 | 高级软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 | 高级工程经理，GitLab交付 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24018/senior-engineering-manager-gitlab-delivery/) |
 | 衍生品销售专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23989/derivative-sales-associate/) |
-| 客户合作伙伴，广告解决方案 - 电信 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23999/client-partner-ads-solutions-telco/) |
-| 客户合作伙伴，广告解决方案 - 速食餐厅 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
-| 战略与发展总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 06:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 06:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

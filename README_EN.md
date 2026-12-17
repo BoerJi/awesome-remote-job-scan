@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3953</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3955</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Social Media Manager/Global Social Media Lead | Remote | [View →](https://www.remotejobscan.com/job/21265/senior-social-media-managerglobal-social-media-lead/) |
+| Senior Finance Transformation & Strategy PMO (BI / AI) | On-site | [View →](https://www.remotejobscan.com/job/18694/senior-finance-transformation-strategy-pmo-bi-ai/) |
+| Senior Strategy PMO / Project Manager (AI & Org Efficiency) | On-site | [View →](https://www.remotejobscan.com/job/9145/senior-strategy-pmo-project-manager-ai-org-efficiency/) |
 | Senior Manager, Finance Systems (NetSuite) & Automation | Hybrid | [View →](https://www.remotejobscan.com/job/24073/senior-manager-finance-systems-netsuite-automation/) |
 | Business Development Operations Associate, OKX Brazil | On-site | [View →](https://www.remotejobscan.com/job/24071/business-development-operations-associate-okx-brazil/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
@@ -40,9 +43,6 @@
 | Senior Software Engineer | On-site | [View →](https://www.remotejobscan.com/job/23218/senior-software-engineer/) |
 | Senior Engineering Manager, GitLab Delivery | Remote | [View →](https://www.remotejobscan.com/job/24018/senior-engineering-manager-gitlab-delivery/) |
 | Derivative Sales Associate | Remote | [View →](https://www.remotejobscan.com/job/23989/derivative-sales-associate/) |
-| Client Partner, Ads Solutions - Telco | On-site | [View →](https://www.remotejobscan.com/job/23999/client-partner-ads-solutions-telco/) |
-| Client Partner, Ads Solutions - QSR | Hybrid | [View →](https://www.remotejobscan.com/job/23998/client-partner-ads-solutions-qsr/) |
-| Director, Strategy & Development | Remote | [View →](https://www.remotejobscan.com/job/24002/director-strategy-development/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 06:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 06:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
