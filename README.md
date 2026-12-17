@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3909</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3904</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 美国政策高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
+| 信任与安全总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24169/director-trust-safety/) |
 | 高端与财富业务入站专员II | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24151/inbound-specialist-ii-premium-wealth/) |
 | 信用风险总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20077/director-credit-risk/) |
 | 灾难恢复高级项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24155/senior-program-manager-disaster-recovery/) |
@@ -40,8 +42,6 @@
 | 瑞典解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24139/solutions-architect-sweden/) |
 | 解决方案架构师 - 荷兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24140/solutions-architect-netherlands/) |
 | 英国商业解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24136/commercial-solutions-architect-united-kingdom/) |
-| 解决方案架构师 - 英国 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24138/solutions-architect-united-kingdom/) |
-| 德国商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24135/commercial-account-executive-germany/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 23:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-17 23:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

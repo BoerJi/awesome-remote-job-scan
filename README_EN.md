@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3909</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3904</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Manager, US Policy | Remote | [View →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
+| Director, Trust & Safety | Remote | [View →](https://www.remotejobscan.com/job/24169/director-trust-safety/) |
 | Inbound Specialist II, Premium & Wealth | On-site | [View →](https://www.remotejobscan.com/job/24151/inbound-specialist-ii-premium-wealth/) |
 | Director, Credit Risk | Remote | [View →](https://www.remotejobscan.com/job/20077/director-credit-risk/) |
 | Senior Program Manager - Disaster Recovery | Remote | [View →](https://www.remotejobscan.com/job/24155/senior-program-manager-disaster-recovery/) |
@@ -40,8 +42,6 @@
 | Solutions Architect - Sweden | Remote | [View →](https://www.remotejobscan.com/job/24139/solutions-architect-sweden/) |
 | Solutions Architect - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24140/solutions-architect-netherlands/) |
 | Commercial Solutions Architect - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24136/commercial-solutions-architect-united-kingdom/) |
-| Solutions Architect - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24138/solutions-architect-united-kingdom/) |
-| Commercial Account Executive - Germany | Remote | [View →](https://www.remotejobscan.com/job/24135/commercial-account-executive-germany/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 23:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 23:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
