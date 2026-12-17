@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3945</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3941</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Software Engineer (Early Career) | Remote | [View →](https://www.remotejobscan.com/job/24086/software-engineer-early-career/) |
 | Application Support Engineer (Weekend Coverage) | Hybrid | [View →](https://www.remotejobscan.com/job/23957/application-support-engineer-weekend-coverage/) |
 | Engineering Operations TPM | Remote | [View →](https://www.remotejobscan.com/job/24084/engineering-operations-tpm/) |
 | AI Enablement Team Lead | Remote | [View →](https://www.remotejobscan.com/job/24083/ai-enablement-team-lead/) |
@@ -42,7 +43,6 @@
 | On-Chain Data Operations Specialist | On-site | [View →](https://www.remotejobscan.com/job/24068/on-chain-data-operations-specialist/) |
 | VIP客户关系总监 | On-site | [View →](https://www.remotejobscan.com/job/24070/vip/) |
 | Staff Software Engineer, Native Mobile (iOS/Android) | Remote | [View →](https://www.remotejobscan.com/job/24056/staff-software-engineer-native-mobile-iosandroid/) |
-| Strategic Finance Lead - Sales | Hybrid | [View →](https://www.remotejobscan.com/job/24058/strategic-finance-lead-sales/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-17 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
