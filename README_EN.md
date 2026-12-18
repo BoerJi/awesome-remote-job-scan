@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3904</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3905</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,7 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
-| Senior Manager, US Policy | Remote | [View →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
+| Senior Legal Operations Associate | Remote | [View →](https://www.remotejobscan.com/job/23423/senior-legal-operations-associate/) |
+| Engineering Manager, FDE Agentic Platform | Remote | [View →](https://www.remotejobscan.com/job/24171/engineering-manager-fde-agentic-platform/) |
+| Senior Director, Revenue Enablement | Remote | [View →](https://www.remotejobscan.com/job/24174/senior-director-revenue-enablement/) |
+| Enterprise Account Executive - Benelux | Remote | [View →](https://www.remotejobscan.com/job/24173/enterprise-account-executive-benelux/) |
 | Director, Trust & Safety | Remote | [View →](https://www.remotejobscan.com/job/24169/director-trust-safety/) |
 | Inbound Specialist II, Premium & Wealth | On-site | [View →](https://www.remotejobscan.com/job/24151/inbound-specialist-ii-premium-wealth/) |
 | Director, Credit Risk | Remote | [View →](https://www.remotejobscan.com/job/20077/director-credit-risk/) |
@@ -39,9 +42,6 @@
 | Business Operations, Senior Associate | Remote | [View →](https://www.remotejobscan.com/job/24146/business-operations-senior-associate/) |
 | Senior Visual Designer | On-site | [View →](https://www.remotejobscan.com/job/24128/senior-visual-designer/) |
 | Manufacturing & Quality Engineer, PCBA and Manufacturing Processes | Hybrid | [View →](https://www.remotejobscan.com/job/24132/manufacturing-quality-engineer-pcba-and-manufacturing-processes/) |
-| Solutions Architect - Sweden | Remote | [View →](https://www.remotejobscan.com/job/24139/solutions-architect-sweden/) |
-| Solutions Architect - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24140/solutions-architect-netherlands/) |
-| Commercial Solutions Architect - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24136/commercial-solutions-architect-united-kingdom/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
