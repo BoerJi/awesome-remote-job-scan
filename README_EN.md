@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3878</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3879</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Accountant | Remote | [View →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
+| Chief of Staff, CTO | Remote | [View →](https://www.remotejobscan.com/job/19903/chief-of-staff-cto/) |
 | Solutions Engineer, Ads Solutions | Hybrid | [View →](https://www.remotejobscan.com/job/24219/solutions-engineer-ads-solutions/) |
 | Technical Program Manager, AI Infrastructure & Software Optimization | Hybrid | [View →](https://www.remotejobscan.com/job/24221/technical-program-manager-ai-infrastructure-software-optimization/) |
 | Technical Program Manager, AI for Chip Design | Hybrid | [View →](https://www.remotejobscan.com/job/24222/technical-program-manager-ai-for-chip-design/) |
@@ -40,8 +42,6 @@
 | Principal Engineer, Agent Infrastructure & Memory Architecture | On-site | [View →](https://www.remotejobscan.com/job/7608/principal-engineer-agent-infrastructure-memory-architecture/) |
 | Principal AI Engineer, Chatbot Development | On-site | [View →](https://www.remotejobscan.com/job/7607/principal-ai-engineer-chatbot-development/) |
 | Principal AI Engineer, AI Agent Development | On-site | [View →](https://www.remotejobscan.com/job/7606/principal-ai-engineer-ai-agent-development/) |
-| VIP Relationship Director, LatAm | Remote | [View →](https://www.remotejobscan.com/job/24187/vip-relationship-director-latam/) |
-| Sr. VIP Relationship Manager, LatAm | Remote | [View →](https://www.remotejobscan.com/job/24186/sr-vip-relationship-manager-latam/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

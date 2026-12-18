@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3878</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3879</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级会计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
+| 首席运营官，首席技术官 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19903/chief-of-staff-cto/) |
 | 广告解决方案解决方案工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24219/solutions-engineer-ads-solutions/) |
 | AI基础设施与软件优化技术项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24221/technical-program-manager-ai-infrastructure-software-optimization/) |
 | 芯片设计AI技术项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24222/technical-program-manager-ai-for-chip-design/) |
@@ -40,8 +42,6 @@
 | 首席工程师，智能体基础设施与内存架构 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7608/principal-engineer-agent-infrastructure-memory-architecture/) |
 | 首席AI工程师，聊天机器人开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7607/principal-ai-engineer-chatbot-development/) |
 | 首席AI工程师，AI代理开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7606/principal-ai-engineer-ai-agent-development/) |
-| 拉丁美洲VIP关系总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24187/vip-relationship-director-latam/) |
-| 拉美高级VIP关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24186/sr-vip-relationship-manager-latam/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
