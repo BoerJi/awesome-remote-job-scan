@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3851</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3850</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -28,7 +28,6 @@
 | Software Engineer (L2) Supernetwork | Remote | [View →](https://www.remotejobscan.com/job/24268/software-engineer-l2-supernetwork/) |
 | Applied AI Delivery Lead (Spanish-Speaking) - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24262/applied-ai-delivery-lead-spanish-speaking-san-francisco/) |
 | Staff Product Manager, AI Infrastructure (Fleet Management) | On-site | [View →](https://www.remotejobscan.com/job/23710/staff-product-manager-ai-infrastructure-fleet-management/) |
-| Marketing Insights Analyst, Growth Marketing | Remote | [View →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
 | Financial Reporting Manager | Remote | [View →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
 | Content Designer | Hybrid | [View →](https://www.remotejobscan.com/job/24259/content-designer/) |
 | Staff Product Manager, Open Banking | Remote | [View →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
@@ -43,6 +42,7 @@
 | Member of Technical Staff (Detection & Response Engineer) | Remote | [View →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
 | Security Risk Management Lead (Security Risk & Compliance) | Remote | [View →](https://www.remotejobscan.com/job/24238/security-risk-management-lead-security-risk-compliance/) |
 | Senior Software Engineer, Data Engineering Platform | Remote | [View →](https://www.remotejobscan.com/job/19056/senior-software-engineer-data-engineering-platform/) |
+| Election Liaison (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24237/election-liaison-contract/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 21:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 22:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
