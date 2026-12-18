@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3875</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3878</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级交易运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24211/senior-deal-operations-analyst/) |
+| 高级业务运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24212/senior-business-operations-analyst/) |
+| 首席产品经理 - 专业交易工具与体验 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17104/principal-product-manager-professional-trading-tools-experience/) |
 | DEX Trading System Expert DEX交易系统专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
 | Senior Blockchain Wallet Development Engineer (Funding / Settlement Direction) 资深区块链钱包开发工程师（充提 / 对账方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19080/senior-blockchain-wallet-development-engineer-funding-settlement-direction/) |
 | 移动端Web3软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
@@ -39,9 +42,6 @@
 | 拉美地区助理关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24184/assistant-relationship-manager-latam/) |
 | 企业销售工程师 - 中央 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24183/enterprise-sales-engineer-central/) |
 | 美国政策高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
-| ChatSRE首席全栈软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24177/principal-full-stack-software-engineer-chatsre/) |
-| ChatSRE首席应用AI工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24178/principal-applied-ai-engineer-chatsre/) |
-| 高级法律运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23423/senior-legal-operations-associate/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

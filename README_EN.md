@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3875</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3878</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Deal Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24211/senior-deal-operations-analyst/) |
+| Senior Business Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24212/senior-business-operations-analyst/) |
+| Principal Product Manager - Professional Trading Tools & Experience | Remote | [View →](https://www.remotejobscan.com/job/17104/principal-product-manager-professional-trading-tools-experience/) |
 | DEX Trading System Expert DEX交易系统专家 | Remote | [View →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
 | Senior Blockchain Wallet Development Engineer (Funding / Settlement Direction) 资深区块链钱包开发工程师（充提 / 对账方向） | Remote | [View →](https://www.remotejobscan.com/job/19080/senior-blockchain-wallet-development-engineer-funding-settlement-direction/) |
 | Software Engineer, Mobile, Web3 | On-site | [View →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
@@ -39,9 +42,6 @@
 | Assistant Relationship Manager, LatAm | Remote | [View →](https://www.remotejobscan.com/job/24184/assistant-relationship-manager-latam/) |
 | Enterprise Sales Engineer - Central | Remote | [View →](https://www.remotejobscan.com/job/24183/enterprise-sales-engineer-central/) |
 | Senior Manager, US Policy | Remote | [View →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
-| Principal Full Stack Software Engineer, ChatSRE | Hybrid | [View →](https://www.remotejobscan.com/job/24177/principal-full-stack-software-engineer-chatsre/) |
-| Principal Applied AI Engineer, ChatSRE | Hybrid | [View →](https://www.remotejobscan.com/job/24178/principal-applied-ai-engineer-chatsre/) |
-| Senior Legal Operations Associate | Remote | [View →](https://www.remotejobscan.com/job/23423/senior-legal-operations-associate/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 12:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 12:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
