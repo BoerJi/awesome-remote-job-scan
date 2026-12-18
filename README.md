@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3903</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3905</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 首席工程师，智能体基础设施与内存架构 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7608/principal-engineer-agent-infrastructure-memory-architecture/) |
+| 首席AI工程师，聊天机器人开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7607/principal-ai-engineer-chatbot-development/) |
+| 首席AI工程师，AI代理开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7606/principal-ai-engineer-ai-agent-development/) |
+| 拉丁美洲VIP关系总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24187/vip-relationship-director-latam/) |
+| 拉美高级VIP关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24186/sr-vip-relationship-manager-latam/) |
+| 高级业务发展经理，联盟与KOL | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24185/sr-business-development-manager-affiliates-kols/) |
 | 美国政策高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
 | ChatSRE首席全栈软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24177/principal-full-stack-software-engineer-chatsre/) |
 | ChatSRE首席应用AI工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24178/principal-applied-ai-engineer-chatsre/) |
@@ -37,12 +43,6 @@
 | 机构法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22218/counsel-institutional/) |
 | 初创企业激活商务专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
 | 站点可靠性工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/16222/site-reliability-engineer/) |
-| 首席安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24150/principal-security-engineer/) |
-| 德国解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24149/solutions-architect-germany/) |
-| 英国商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24148/commercial-account-executive-united-kingdom/) |
-| 高级会计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24147/senior-accountant/) |
-| 全球安全调查专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24145/global-safety-investigations-specialist/) |
-| 业务运营高级助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24146/business-operations-senior-associate/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 02:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 02:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

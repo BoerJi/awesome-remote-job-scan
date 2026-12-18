@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3903</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3905</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Principal Engineer, Agent Infrastructure & Memory Architecture | On-site | [View →](https://www.remotejobscan.com/job/7608/principal-engineer-agent-infrastructure-memory-architecture/) |
+| Principal AI Engineer, Chatbot Development | On-site | [View →](https://www.remotejobscan.com/job/7607/principal-ai-engineer-chatbot-development/) |
+| Principal AI Engineer, AI Agent Development | On-site | [View →](https://www.remotejobscan.com/job/7606/principal-ai-engineer-ai-agent-development/) |
+| VIP Relationship Director, LatAm | Remote | [View →](https://www.remotejobscan.com/job/24187/vip-relationship-director-latam/) |
+| Sr. VIP Relationship Manager, LatAm | Remote | [View →](https://www.remotejobscan.com/job/24186/sr-vip-relationship-manager-latam/) |
+| Sr. Business Development Manager, Affiliates & KOLs | Remote | [View →](https://www.remotejobscan.com/job/24185/sr-business-development-manager-affiliates-kols/) |
 | Senior Manager, US Policy | Remote | [View →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
 | Principal Full Stack Software Engineer, ChatSRE | Hybrid | [View →](https://www.remotejobscan.com/job/24177/principal-full-stack-software-engineer-chatsre/) |
 | Principal Applied AI Engineer, ChatSRE | Hybrid | [View →](https://www.remotejobscan.com/job/24178/principal-applied-ai-engineer-chatsre/) |
@@ -37,12 +43,6 @@
 | Counsel, Institutional | Remote | [View →](https://www.remotejobscan.com/job/22218/counsel-institutional/) |
 | Account Executive, Startups, Activations | Hybrid | [View →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
 | Site Reliability Engineer | Remote | [View →](https://www.remotejobscan.com/job/16222/site-reliability-engineer/) |
-| Principal Security Engineer | Remote | [View →](https://www.remotejobscan.com/job/24150/principal-security-engineer/) |
-| Solutions Architect - Germany | Remote | [View →](https://www.remotejobscan.com/job/24149/solutions-architect-germany/) |
-| Commercial Account Executive - United Kingdom | Remote | [View →](https://www.remotejobscan.com/job/24148/commercial-account-executive-united-kingdom/) |
-| Senior Accountant | On-site | [View →](https://www.remotejobscan.com/job/24147/senior-accountant/) |
-| Global Safety Investigations Specialist | Hybrid | [View →](https://www.remotejobscan.com/job/24145/global-safety-investigations-specialist/) |
-| Business Operations, Senior Associate | Remote | [View →](https://www.remotejobscan.com/job/24146/business-operations-senior-associate/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 02:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 02:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
