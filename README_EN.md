@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3898</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3881</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| DEX Trading System Expert DEX交易系统专家 | Remote | [View →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
+| Senior Blockchain Wallet Development Engineer (Funding / Settlement Direction) 资深区块链钱包开发工程师（充提 / 对账方向） | Remote | [View →](https://www.remotejobscan.com/job/19080/senior-blockchain-wallet-development-engineer-funding-settlement-direction/) |
 | Software Engineer, Mobile, Web3 | On-site | [View →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
 | Group-VIP Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/19807/group-vip-relationship-management/) |
 | Software Engineer, Product Infrastructure — Performance and Scalability | Remote | [View →](https://www.remotejobscan.com/job/23940/software-engineer-product-infrastructure-performance-and-scalability/) |
@@ -40,8 +42,6 @@
 | Principal Full Stack Software Engineer, ChatSRE | Hybrid | [View →](https://www.remotejobscan.com/job/24177/principal-full-stack-software-engineer-chatsre/) |
 | Principal Applied AI Engineer, ChatSRE | Hybrid | [View →](https://www.remotejobscan.com/job/24178/principal-applied-ai-engineer-chatsre/) |
 | Senior Legal Operations Associate | Remote | [View →](https://www.remotejobscan.com/job/23423/senior-legal-operations-associate/) |
-| Engineering Manager, FDE Agentic Platform | Remote | [View →](https://www.remotejobscan.com/job/24171/engineering-manager-fde-agentic-platform/) |
-| Senior Director, Revenue Enablement | Remote | [View →](https://www.remotejobscan.com/job/24174/senior-director-revenue-enablement/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

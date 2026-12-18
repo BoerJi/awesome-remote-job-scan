@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3898</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3881</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| DEX Trading System Expert DEX交易系统专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
+| Senior Blockchain Wallet Development Engineer (Funding / Settlement Direction) 资深区块链钱包开发工程师（充提 / 对账方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19080/senior-blockchain-wallet-development-engineer-funding-settlement-direction/) |
 | 移动端Web3软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
 | Group-VIP Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19807/group-vip-relationship-management/) |
 | 软件工程师，产品基础设施 — 性能与可扩展性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23940/software-engineer-product-infrastructure-performance-and-scalability/) |
@@ -40,8 +42,6 @@
 | ChatSRE首席全栈软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24177/principal-full-stack-software-engineer-chatsre/) |
 | ChatSRE首席应用AI工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24178/principal-applied-ai-engineer-chatsre/) |
 | 高级法律运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23423/senior-legal-operations-associate/) |
-| FDE自主平台工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24171/engineering-manager-fde-agentic-platform/) |
-| 高级总监，收入赋能 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24174/senior-director-revenue-enablement/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 10:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 10:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
