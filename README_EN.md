@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3850</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3849</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| AI Support Engineer, Ads - Singapore (Weekend Shift) | Hybrid | [View →](https://www.remotejobscan.com/job/24283/ai-support-engineer-ads-singapore-weekend-shift/) |
+| AI Support Engineer, Ads - Dublin | On-site | [View →](https://www.remotejobscan.com/job/24282/ai-support-engineer-ads-dublin/) |
+| People Operations Associate Generalist | Remote | [View →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
+| Sales Development Representative (German Speaking) | Remote | [View →](https://www.remotejobscan.com/job/24287/sales-development-representative-german-speaking/) |
+| Sales Development Representative (French Speaking) | Remote | [View →](https://www.remotejobscan.com/job/24288/sales-development-representative-french-speaking/) |
+| Sales Development Representative | Remote | [View →](https://www.remotejobscan.com/job/24286/sales-development-representative/) |
 | Applied AI Delivery Lead (Spanish-Speaking) - US Remote | Remote | [View →](https://www.remotejobscan.com/job/24272/applied-ai-delivery-lead-spanish-speaking-us-remote/) |
 | Applied AI Delivery Lead (Spanish-Speaking) - NYC | Hybrid | [View →](https://www.remotejobscan.com/job/24271/applied-ai-delivery-lead-spanish-speaking-nyc/) |
 | Software Engineer (L2) Supernetwork | Remote | [View →](https://www.remotejobscan.com/job/24268/software-engineer-l2-supernetwork/) |
@@ -37,12 +43,6 @@
 | Senior Software Engineer, Backend (PBA - Core) | Remote | [View →](https://www.remotejobscan.com/job/24248/senior-software-engineer-backend-pba-core/) |
 | Account Director, Partnerships - International Public Sector | Hybrid | [View →](https://www.remotejobscan.com/job/24245/account-director-partnerships-international-public-sector/) |
 | Staff Product Manager, Social Support | Remote | [View →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
-| Loan Funding & Servicing Operations Lead | Remote | [View →](https://www.remotejobscan.com/job/24246/loan-funding-servicing-operations-lead/) |
-| AI Support Engineer, Ads - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
-| Member of Technical Staff (Detection & Response Engineer) | Remote | [View →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
-| Security Risk Management Lead (Security Risk & Compliance) | Remote | [View →](https://www.remotejobscan.com/job/24238/security-risk-management-lead-security-risk-compliance/) |
-| Senior Software Engineer, Data Engineering Platform | Remote | [View →](https://www.remotejobscan.com/job/19056/senior-software-engineer-data-engineering-platform/) |
-| Election Liaison (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24237/election-liaison-contract/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
