@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Solutions Engineer, Ads Solutions | Hybrid | [View →](https://www.remotejobscan.com/job/24219/solutions-engineer-ads-solutions/) |
+| Technical Program Manager, AI Infrastructure & Software Optimization | Hybrid | [View →](https://www.remotejobscan.com/job/24221/technical-program-manager-ai-infrastructure-software-optimization/) |
+| Technical Program Manager, AI for Chip Design | Hybrid | [View →](https://www.remotejobscan.com/job/24222/technical-program-manager-ai-for-chip-design/) |
 | Executive Recruiter, APAC & Japan | Hybrid | [View →](https://www.remotejobscan.com/job/24216/executive-recruiter-apac-japan/) |
 | Senior Deal Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24211/senior-deal-operations-analyst/) |
 | Senior Business Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24212/senior-business-operations-analyst/) |
@@ -39,9 +42,6 @@
 | Principal AI Engineer, AI Agent Development | On-site | [View →](https://www.remotejobscan.com/job/7606/principal-ai-engineer-ai-agent-development/) |
 | VIP Relationship Director, LatAm | Remote | [View →](https://www.remotejobscan.com/job/24187/vip-relationship-director-latam/) |
 | Sr. VIP Relationship Manager, LatAm | Remote | [View →](https://www.remotejobscan.com/job/24186/sr-vip-relationship-manager-latam/) |
-| Sr. Business Development Manager, Affiliates & KOLs | Remote | [View →](https://www.remotejobscan.com/job/24185/sr-business-development-manager-affiliates-kols/) |
-| Assistant Relationship Manager, LatAm | Remote | [View →](https://www.remotejobscan.com/job/24184/assistant-relationship-manager-latam/) |
-| Enterprise Sales Engineer - Central | Remote | [View →](https://www.remotejobscan.com/job/24183/enterprise-sales-engineer-central/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

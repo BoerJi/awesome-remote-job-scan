@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 广告解决方案解决方案工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24219/solutions-engineer-ads-solutions/) |
+| AI基础设施与软件优化技术项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24221/technical-program-manager-ai-infrastructure-software-optimization/) |
+| 芯片设计AI技术项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24222/technical-program-manager-ai-for-chip-design/) |
 | 亚太及日本高级招聘专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24216/executive-recruiter-apac-japan/) |
 | 高级交易运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24211/senior-deal-operations-analyst/) |
 | 高级业务运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24212/senior-business-operations-analyst/) |
@@ -39,9 +42,6 @@
 | 首席AI工程师，AI代理开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7606/principal-ai-engineer-ai-agent-development/) |
 | 拉丁美洲VIP关系总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24187/vip-relationship-director-latam/) |
 | 拉美高级VIP关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24186/sr-vip-relationship-manager-latam/) |
-| 高级业务发展经理，联盟与KOL | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24185/sr-business-development-manager-affiliates-kols/) |
-| 拉美地区助理关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24184/assistant-relationship-manager-latam/) |
-| 企业销售工程师 - 中央 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24183/enterprise-sales-engineer-central/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
