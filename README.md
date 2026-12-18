@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3849</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3851</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,10 +23,19 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 应用AI交付主管（西班牙语）- 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24262/applied-ai-delivery-lead-spanish-speaking-san-francisco/) |
+| AI基础设施（机队管理）高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23710/staff-product-manager-ai-infrastructure-fleet-management/) |
+| 增长营销营销洞察分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
+| 财务报告经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
+| 内容设计师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24259/content-designer/) |
+| 开放银行高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
 | 高级业务发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24249/sr-business-development-representative/) |
 | 解决方案架构师 - ESP | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24250/solutions-architect-esp/) |
 | 合同特别安全官 (CSSO) / 本地设施安全官 (FSO) | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24243/contractor-special-security-officer-csso-local-facility-security-officer-fso/) |
 | 高级软件工程师，后端（PBA - 核心） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24248/senior-software-engineer-backend-pba-core/) |
+| 国际公共部门合作伙伴关系总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24245/account-director-partnerships-international-public-sector/) |
+| 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
+| 贷款融资与服务运营主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24246/loan-funding-servicing-operations-lead/) |
 | AI支持工程师，广告 - 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | 技术专家（检测与响应工程师） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
 | 高级会计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
@@ -34,14 +43,6 @@
 | 广告解决方案解决方案工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24219/solutions-engineer-ads-solutions/) |
 | AI基础设施与软件优化技术项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24221/technical-program-manager-ai-infrastructure-software-optimization/) |
 | 芯片设计AI技术项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24222/technical-program-manager-ai-for-chip-design/) |
-| 亚太及日本高级招聘专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24216/executive-recruiter-apac-japan/) |
-| 高级交易运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24211/senior-deal-operations-analyst/) |
-| 高级业务运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24212/senior-business-operations-analyst/) |
-| 首席产品经理 - 专业交易工具与体验 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17104/principal-product-manager-professional-trading-tools-experience/) |
-| DEX Trading System Expert DEX交易系统专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
-| Senior Blockchain Wallet Development Engineer (Funding / Settlement Direction) 资深区块链钱包开发工程师（充提 / 对账方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19080/senior-blockchain-wallet-development-engineer-funding-settlement-direction/) |
-| 移动端Web3软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
-| Group-VIP Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19807/group-vip-relationship-management/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 20:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 20:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

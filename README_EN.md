@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3849</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3851</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,10 +23,19 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Applied AI Delivery Lead (Spanish-Speaking) - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24262/applied-ai-delivery-lead-spanish-speaking-san-francisco/) |
+| Staff Product Manager, AI Infrastructure (Fleet Management) | On-site | [View →](https://www.remotejobscan.com/job/23710/staff-product-manager-ai-infrastructure-fleet-management/) |
+| Marketing Insights Analyst, Growth Marketing | Remote | [View →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
+| Financial Reporting Manager | Remote | [View →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
+| Content Designer | Hybrid | [View →](https://www.remotejobscan.com/job/24259/content-designer/) |
+| Staff Product Manager, Open Banking | Remote | [View →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
 | Sr. Business Development Representative | Remote | [View →](https://www.remotejobscan.com/job/24249/sr-business-development-representative/) |
 | Solutions Architect - ESP | Remote | [View →](https://www.remotejobscan.com/job/24250/solutions-architect-esp/) |
 | Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO) | Hybrid | [View →](https://www.remotejobscan.com/job/24243/contractor-special-security-officer-csso-local-facility-security-officer-fso/) |
 | Senior Software Engineer, Backend (PBA - Core) | Remote | [View →](https://www.remotejobscan.com/job/24248/senior-software-engineer-backend-pba-core/) |
+| Account Director, Partnerships - International Public Sector | Hybrid | [View →](https://www.remotejobscan.com/job/24245/account-director-partnerships-international-public-sector/) |
+| Staff Product Manager, Social Support | Remote | [View →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
+| Loan Funding & Servicing Operations Lead | Remote | [View →](https://www.remotejobscan.com/job/24246/loan-funding-servicing-operations-lead/) |
 | AI Support Engineer, Ads - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | Member of Technical Staff (Detection & Response Engineer) | Remote | [View →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
 | Senior Accountant | Remote | [View →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
@@ -34,14 +43,6 @@
 | Solutions Engineer, Ads Solutions | Hybrid | [View →](https://www.remotejobscan.com/job/24219/solutions-engineer-ads-solutions/) |
 | Technical Program Manager, AI Infrastructure & Software Optimization | Hybrid | [View →](https://www.remotejobscan.com/job/24221/technical-program-manager-ai-infrastructure-software-optimization/) |
 | Technical Program Manager, AI for Chip Design | Hybrid | [View →](https://www.remotejobscan.com/job/24222/technical-program-manager-ai-for-chip-design/) |
-| Executive Recruiter, APAC & Japan | Hybrid | [View →](https://www.remotejobscan.com/job/24216/executive-recruiter-apac-japan/) |
-| Senior Deal Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24211/senior-deal-operations-analyst/) |
-| Senior Business Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24212/senior-business-operations-analyst/) |
-| Principal Product Manager - Professional Trading Tools & Experience | Remote | [View →](https://www.remotejobscan.com/job/17104/principal-product-manager-professional-trading-tools-experience/) |
-| DEX Trading System Expert DEX交易系统专家 | Remote | [View →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
-| Senior Blockchain Wallet Development Engineer (Funding / Settlement Direction) 资深区块链钱包开发工程师（充提 / 对账方向） | Remote | [View →](https://www.remotejobscan.com/job/19080/senior-blockchain-wallet-development-engineer-funding-settlement-direction/) |
-| Software Engineer, Mobile, Web3 | On-site | [View →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
-| Group-VIP Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/19807/group-vip-relationship-management/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
