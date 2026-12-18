@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3902</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3899</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Software Engineer, Mobile, Web3 | On-site | [View →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
+| Group-VIP Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/19807/group-vip-relationship-management/) |
 | Software Engineer, Product Infrastructure — Performance and Scalability | Remote | [View →](https://www.remotejobscan.com/job/23940/software-engineer-product-infrastructure-performance-and-scalability/) |
 | Software Engineer, Product Infrastructure — Reliability & Observability | Remote | [View →](https://www.remotejobscan.com/job/23932/software-engineer-product-infrastructure-reliability-observability/) |
 | Developer Experiences Manager | Hybrid | [View →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
@@ -40,9 +42,6 @@
 | Senior Legal Operations Associate | Remote | [View →](https://www.remotejobscan.com/job/23423/senior-legal-operations-associate/) |
 | Engineering Manager, FDE Agentic Platform | Remote | [View →](https://www.remotejobscan.com/job/24171/engineering-manager-fde-agentic-platform/) |
 | Senior Director, Revenue Enablement | Remote | [View →](https://www.remotejobscan.com/job/24174/senior-director-revenue-enablement/) |
-| Enterprise Account Executive - Benelux | Remote | [View →](https://www.remotejobscan.com/job/24173/enterprise-account-executive-benelux/) |
-| Director, Trust & Safety | Remote | [View →](https://www.remotejobscan.com/job/24169/director-trust-safety/) |
-| Head of Channel Partnerships, Resellers & SIs | On-site | [View →](https://www.remotejobscan.com/job/24160/head-of-channel-partnerships-resellers-sis/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 08:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 08:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

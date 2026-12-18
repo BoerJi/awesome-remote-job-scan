@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3902</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3899</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 移动端Web3软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
+| Group-VIP Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19807/group-vip-relationship-management/) |
 | 软件工程师，产品基础设施 — 性能与可扩展性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23940/software-engineer-product-infrastructure-performance-and-scalability/) |
 | 软件工程师，产品基础设施—可靠性与可观测性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23932/software-engineer-product-infrastructure-reliability-observability/) |
 | 开发者体验经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
@@ -40,9 +42,6 @@
 | 高级法律运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23423/senior-legal-operations-associate/) |
 | FDE自主平台工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24171/engineering-manager-fde-agentic-platform/) |
 | 高级总监，收入赋能 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24174/senior-director-revenue-enablement/) |
-| 企业客户经理 - 贝尼尔克斯 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24173/enterprise-account-executive-benelux/) |
-| 信任与安全总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24169/director-trust-safety/) |
-| 渠道合作伙伴、经销商及系统集成商负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24160/head-of-channel-partnerships-resellers-sis/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 08:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 08:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
