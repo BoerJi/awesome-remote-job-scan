@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Strategic Account Executive | Hybrid | [View →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
+| Senior Audit Manager, FinCrime | On-site | [View →](https://www.remotejobscan.com/job/24294/senior-audit-manager-fincrime/) |
+| Commissioning Lead - Data Centers | Remote | [View →](https://www.remotejobscan.com/job/24299/commissioning-lead-data-centers/) |
 | AI Support Engineer, Ads - Singapore (Weekend Shift) | Hybrid | [View →](https://www.remotejobscan.com/job/24283/ai-support-engineer-ads-singapore-weekend-shift/) |
 | AI Support Engineer, Ads - Dublin | On-site | [View →](https://www.remotejobscan.com/job/24282/ai-support-engineer-ads-dublin/) |
 | People Operations Associate Generalist | Remote | [View →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
@@ -39,10 +42,6 @@
 | Staff Product Manager, Open Banking | Remote | [View →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
 | Sr. Business Development Representative | Remote | [View →](https://www.remotejobscan.com/job/24249/sr-business-development-representative/) |
 | Solutions Architect - ESP | Remote | [View →](https://www.remotejobscan.com/job/24250/solutions-architect-esp/) |
-| Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO) | Hybrid | [View →](https://www.remotejobscan.com/job/24243/contractor-special-security-officer-csso-local-facility-security-officer-fso/) |
-| Senior Software Engineer, Backend (PBA - Core) | Remote | [View →](https://www.remotejobscan.com/job/24248/senior-software-engineer-backend-pba-core/) |
-| Account Director, Partnerships - International Public Sector | Hybrid | [View →](https://www.remotejobscan.com/job/24245/account-director-partnerships-international-public-sector/) |
-| Staff Product Manager, Social Support | Remote | [View →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 23:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 23:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

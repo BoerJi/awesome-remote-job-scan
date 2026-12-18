@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 战略客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
+| 高级审计经理，FinCrime | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24294/senior-audit-manager-fincrime/) |
+| 数据中心运维主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24299/commissioning-lead-data-centers/) |
 | AI支持工程师，广告 - 新加坡（周末班） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24283/ai-support-engineer-ads-singapore-weekend-shift/) |
 | AI广告支持工程师 - 都柏林 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24282/ai-support-engineer-ads-dublin/) |
 | 人力资源运营专员（通用） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
@@ -39,10 +42,6 @@
 | 开放银行高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
 | 高级业务发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24249/sr-business-development-representative/) |
 | 解决方案架构师 - ESP | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24250/solutions-architect-esp/) |
-| 合同特别安全官 (CSSO) / 本地设施安全官 (FSO) | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24243/contractor-special-security-officer-csso-local-facility-security-officer-fso/) |
-| 高级软件工程师，后端（PBA - 核心） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24248/senior-software-engineer-backend-pba-core/) |
-| 国际公共部门合作伙伴关系总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24245/account-director-partnerships-international-public-sector/) |
-| 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 23:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 23:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
