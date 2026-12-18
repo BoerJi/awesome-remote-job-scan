@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3905</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3911</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,12 +23,17 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 软件工程师，产品基础设施 — 性能与可扩展性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23940/software-engineer-product-infrastructure-performance-and-scalability/) |
+| 软件工程师，产品基础设施—可靠性与可观测性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23932/software-engineer-product-infrastructure-reliability-observability/) |
+| 开发者体验经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
 | 首席工程师，智能体基础设施与内存架构 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7608/principal-engineer-agent-infrastructure-memory-architecture/) |
 | 首席AI工程师，聊天机器人开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7607/principal-ai-engineer-chatbot-development/) |
 | 首席AI工程师，AI代理开发 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7606/principal-ai-engineer-ai-agent-development/) |
 | 拉丁美洲VIP关系总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24187/vip-relationship-director-latam/) |
 | 拉美高级VIP关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24186/sr-vip-relationship-manager-latam/) |
 | 高级业务发展经理，联盟与KOL | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24185/sr-business-development-manager-affiliates-kols/) |
+| 拉美地区助理关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24184/assistant-relationship-manager-latam/) |
+| 企业销售工程师 - 中央 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24183/enterprise-sales-engineer-central/) |
 | 美国政策高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
 | ChatSRE首席全栈软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24177/principal-full-stack-software-engineer-chatsre/) |
 | ChatSRE首席应用AI工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24178/principal-applied-ai-engineer-chatsre/) |
@@ -37,12 +42,7 @@
 | 高级总监，收入赋能 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24174/senior-director-revenue-enablement/) |
 | 企业客户经理 - 贝尼尔克斯 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24173/enterprise-account-executive-benelux/) |
 | 信任与安全总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24169/director-trust-safety/) |
-| 高端与财富业务入站专员II | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24151/inbound-specialist-ii-premium-wealth/) |
-| 信用风险总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20077/director-credit-risk/) |
-| 灾难恢复高级项目经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24155/senior-program-manager-disaster-recovery/) |
-| 机构法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/22218/counsel-institutional/) |
-| 初创企业激活商务专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
-| 站点可靠性工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/16222/site-reliability-engineer/) |
+| 渠道合作伙伴、经销商及系统集成商负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24160/head-of-channel-partnerships-resellers-sis/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 04:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 04:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
