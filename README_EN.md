@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Applied AI Delivery Lead (Spanish-Speaking) - US Remote | Remote | [View →](https://www.remotejobscan.com/job/24272/applied-ai-delivery-lead-spanish-speaking-us-remote/) |
+| Applied AI Delivery Lead (Spanish-Speaking) - NYC | Hybrid | [View →](https://www.remotejobscan.com/job/24271/applied-ai-delivery-lead-spanish-speaking-nyc/) |
+| Software Engineer (L2) Supernetwork | Remote | [View →](https://www.remotejobscan.com/job/24268/software-engineer-l2-supernetwork/) |
 | Applied AI Delivery Lead (Spanish-Speaking) - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24262/applied-ai-delivery-lead-spanish-speaking-san-francisco/) |
 | Staff Product Manager, AI Infrastructure (Fleet Management) | On-site | [View →](https://www.remotejobscan.com/job/23710/staff-product-manager-ai-infrastructure-fleet-management/) |
 | Marketing Insights Analyst, Growth Marketing | Remote | [View →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
@@ -38,11 +41,8 @@
 | Loan Funding & Servicing Operations Lead | Remote | [View →](https://www.remotejobscan.com/job/24246/loan-funding-servicing-operations-lead/) |
 | AI Support Engineer, Ads - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | Member of Technical Staff (Detection & Response Engineer) | Remote | [View →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
-| Senior Accountant | Remote | [View →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
-| Chief of Staff, CTO | Remote | [View →](https://www.remotejobscan.com/job/19903/chief-of-staff-cto/) |
-| Solutions Engineer, Ads Solutions | Hybrid | [View →](https://www.remotejobscan.com/job/24219/solutions-engineer-ads-solutions/) |
-| Technical Program Manager, AI Infrastructure & Software Optimization | Hybrid | [View →](https://www.remotejobscan.com/job/24221/technical-program-manager-ai-infrastructure-software-optimization/) |
-| Technical Program Manager, AI for Chip Design | Hybrid | [View →](https://www.remotejobscan.com/job/24222/technical-program-manager-ai-for-chip-design/) |
+| Security Risk Management Lead (Security Risk & Compliance) | Remote | [View →](https://www.remotejobscan.com/job/24238/security-risk-management-lead-security-risk-compliance/) |
+| Senior Software Engineer, Data Engineering Platform | Remote | [View →](https://www.remotejobscan.com/job/19056/senior-software-engineer-data-engineering-platform/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

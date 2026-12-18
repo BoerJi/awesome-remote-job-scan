@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 应用AI交付主管（西班牙语）- 美国远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24272/applied-ai-delivery-lead-spanish-speaking-us-remote/) |
+| 应用AI交付主管（西班牙语）- 纽约 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24271/applied-ai-delivery-lead-spanish-speaking-nyc/) |
+| 软件工程师（L2）超级网络 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24268/software-engineer-l2-supernetwork/) |
 | 应用AI交付主管（西班牙语）- 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24262/applied-ai-delivery-lead-spanish-speaking-san-francisco/) |
 | AI基础设施（机队管理）高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23710/staff-product-manager-ai-infrastructure-fleet-management/) |
 | 增长营销营销洞察分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21112/marketing-insights-analyst-growth-marketing/) |
@@ -38,11 +41,8 @@
 | 贷款融资与服务运营主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24246/loan-funding-servicing-operations-lead/) |
 | AI支持工程师，广告 - 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | 技术专家（检测与响应工程师） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
-| 高级会计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
-| 首席运营官，首席技术官 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19903/chief-of-staff-cto/) |
-| 广告解决方案解决方案工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24219/solutions-engineer-ads-solutions/) |
-| AI基础设施与软件优化技术项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24221/technical-program-manager-ai-infrastructure-software-optimization/) |
-| 芯片设计AI技术项目经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24222/technical-program-manager-ai-for-chip-design/) |
+| 安全风险管理主管（安全风险与合规） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24238/security-risk-management-lead-security-risk-compliance/) |
+| 高级软件工程师，数据工程平台 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19056/senior-software-engineer-data-engineering-platform/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
