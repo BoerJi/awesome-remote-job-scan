@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3878</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3879</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 亚太及日本高级招聘专员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24216/executive-recruiter-apac-japan/) |
 | 高级交易运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24211/senior-deal-operations-analyst/) |
 | 高级业务运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24212/senior-business-operations-analyst/) |
 | 首席产品经理 - 专业交易工具与体验 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17104/principal-product-manager-professional-trading-tools-experience/) |
@@ -41,7 +42,6 @@
 | 高级业务发展经理，联盟与KOL | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24185/sr-business-development-manager-affiliates-kols/) |
 | 拉美地区助理关系经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24184/assistant-relationship-manager-latam/) |
 | 企业销售工程师 - 中央 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24183/enterprise-sales-engineer-central/) |
-| 美国政策高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 13:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 13:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

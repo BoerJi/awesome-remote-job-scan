@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3878</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3879</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Executive Recruiter, APAC & Japan | Hybrid | [View →](https://www.remotejobscan.com/job/24216/executive-recruiter-apac-japan/) |
 | Senior Deal Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24211/senior-deal-operations-analyst/) |
 | Senior Business Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24212/senior-business-operations-analyst/) |
 | Principal Product Manager - Professional Trading Tools & Experience | Remote | [View →](https://www.remotejobscan.com/job/17104/principal-product-manager-professional-trading-tools-experience/) |
@@ -41,7 +42,6 @@
 | Sr. Business Development Manager, Affiliates & KOLs | Remote | [View →](https://www.remotejobscan.com/job/24185/sr-business-development-manager-affiliates-kols/) |
 | Assistant Relationship Manager, LatAm | Remote | [View →](https://www.remotejobscan.com/job/24184/assistant-relationship-manager-latam/) |
 | Enterprise Sales Engineer - Central | Remote | [View →](https://www.remotejobscan.com/job/24183/enterprise-sales-engineer-central/) |
-| Senior Manager, US Policy | Remote | [View →](https://www.remotejobscan.com/job/24165/senior-manager-us-policy/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
