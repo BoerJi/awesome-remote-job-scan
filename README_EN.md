@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3868</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3864</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| AI Support Engineer, Ads - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
+| Member of Technical Staff (Detection & Response Engineer) | Remote | [View →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
 | Senior Accountant | Remote | [View →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
 | Chief of Staff, CTO | Remote | [View →](https://www.remotejobscan.com/job/19903/chief-of-staff-cto/) |
 | Solutions Engineer, Ads Solutions | Hybrid | [View →](https://www.remotejobscan.com/job/24219/solutions-engineer-ads-solutions/) |
@@ -40,8 +42,6 @@
 | Software Engineer, Product Infrastructure — Reliability & Observability | Remote | [View →](https://www.remotejobscan.com/job/23932/software-engineer-product-infrastructure-reliability-observability/) |
 | Developer Experiences Manager | Hybrid | [View →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
 | Principal Engineer, Agent Infrastructure & Memory Architecture | On-site | [View →](https://www.remotejobscan.com/job/7608/principal-engineer-agent-infrastructure-memory-architecture/) |
-| Principal AI Engineer, Chatbot Development | On-site | [View →](https://www.remotejobscan.com/job/7607/principal-ai-engineer-chatbot-development/) |
-| Principal AI Engineer, AI Agent Development | On-site | [View →](https://www.remotejobscan.com/job/7606/principal-ai-engineer-ai-agent-development/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
