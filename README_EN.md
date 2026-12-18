@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3864</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3855</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Solutions Architect - ESP | Remote | [View →](https://www.remotejobscan.com/job/24250/solutions-architect-esp/) |
 | AI Support Engineer, Ads - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | Member of Technical Staff (Detection & Response Engineer) | Remote | [View →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
 | Senior Accountant | Remote | [View →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
@@ -41,7 +42,6 @@
 | Software Engineer, Product Infrastructure — Performance and Scalability | Remote | [View →](https://www.remotejobscan.com/job/23940/software-engineer-product-infrastructure-performance-and-scalability/) |
 | Software Engineer, Product Infrastructure — Reliability & Observability | Remote | [View →](https://www.remotejobscan.com/job/23932/software-engineer-product-infrastructure-reliability-observability/) |
 | Developer Experiences Manager | Hybrid | [View →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
-| Principal Engineer, Agent Infrastructure & Memory Architecture | On-site | [View →](https://www.remotejobscan.com/job/7608/principal-engineer-agent-infrastructure-memory-architecture/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3864</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3855</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 解决方案架构师 - ESP | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24250/solutions-architect-esp/) |
 | AI支持工程师，广告 - 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | 技术专家（检测与响应工程师） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
 | 高级会计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
@@ -41,7 +42,6 @@
 | 软件工程师，产品基础设施 — 性能与可扩展性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23940/software-engineer-product-infrastructure-performance-and-scalability/) |
 | 软件工程师，产品基础设施—可靠性与可观测性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23932/software-engineer-product-infrastructure-reliability-observability/) |
 | 开发者体验经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
-| 首席工程师，智能体基础设施与内存架构 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/7608/principal-engineer-agent-infrastructure-memory-architecture/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 18:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 18:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
