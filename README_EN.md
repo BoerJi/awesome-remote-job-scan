@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3854</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3850</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,7 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Sr. Business Development Representative | Remote | [View →](https://www.remotejobscan.com/job/24249/sr-business-development-representative/) |
 | Solutions Architect - ESP | Remote | [View →](https://www.remotejobscan.com/job/24250/solutions-architect-esp/) |
+| Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO) | Hybrid | [View →](https://www.remotejobscan.com/job/24243/contractor-special-security-officer-csso-local-facility-security-officer-fso/) |
+| Senior Software Engineer, Backend (PBA - Core) | Remote | [View →](https://www.remotejobscan.com/job/24248/senior-software-engineer-backend-pba-core/) |
 | AI Support Engineer, Ads - San Francisco | On-site | [View →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | Member of Technical Staff (Detection & Response Engineer) | Remote | [View →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
 | Senior Accountant | Remote | [View →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
@@ -39,9 +42,6 @@
 | Senior Blockchain Wallet Development Engineer (Funding / Settlement Direction) 资深区块链钱包开发工程师（充提 / 对账方向） | Remote | [View →](https://www.remotejobscan.com/job/19080/senior-blockchain-wallet-development-engineer-funding-settlement-direction/) |
 | Software Engineer, Mobile, Web3 | On-site | [View →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
 | Group-VIP Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/19807/group-vip-relationship-management/) |
-| Software Engineer, Product Infrastructure — Performance and Scalability | Remote | [View →](https://www.remotejobscan.com/job/23940/software-engineer-product-infrastructure-performance-and-scalability/) |
-| Software Engineer, Product Infrastructure — Reliability & Observability | Remote | [View →](https://www.remotejobscan.com/job/23932/software-engineer-product-infrastructure-reliability-observability/) |
-| Developer Experiences Manager | Hybrid | [View →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-18 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3854</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3850</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,7 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级业务发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24249/sr-business-development-representative/) |
 | 解决方案架构师 - ESP | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24250/solutions-architect-esp/) |
+| 合同特别安全官 (CSSO) / 本地设施安全官 (FSO) | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24243/contractor-special-security-officer-csso-local-facility-security-officer-fso/) |
+| 高级软件工程师，后端（PBA - 核心） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24248/senior-software-engineer-backend-pba-core/) |
 | AI支持工程师，广告 - 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24143/ai-support-engineer-ads-san-francisco/) |
 | 技术专家（检测与响应工程师） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24239/member-of-technical-staff-detection-response-engineer/) |
 | 高级会计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24226/senior-accountant/) |
@@ -39,9 +42,6 @@
 | Senior Blockchain Wallet Development Engineer (Funding / Settlement Direction) 资深区块链钱包开发工程师（充提 / 对账方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19080/senior-blockchain-wallet-development-engineer-funding-settlement-direction/) |
 | 移动端Web3软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8726/software-engineer-mobile-web3/) |
 | Group-VIP Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19807/group-vip-relationship-management/) |
-| 软件工程师，产品基础设施 — 性能与可扩展性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23940/software-engineer-product-infrastructure-performance-and-scalability/) |
-| 软件工程师，产品基础设施—可靠性与可观测性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23932/software-engineer-product-infrastructure-reliability-observability/) |
-| 开发者体验经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/20257/developer-experiences-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 19:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-18 19:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
