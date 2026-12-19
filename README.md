@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3845</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3846</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级客户总监，美国联邦国防与情报 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24311/senior-account-executive-us-federal-defense-and-intelligence/) |
 | 前沿部署创意设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24310/forward-deployed-creative-designer/) |
 | 课程开发者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24309/curriculum-developer/) |
 | 持续测试工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24302/sustaining-test-engineer/) |
@@ -41,7 +42,6 @@
 | 应用AI交付主管（西班牙语）- 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24262/applied-ai-delivery-lead-spanish-speaking-san-francisco/) |
 | AI基础设施（机队管理）高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23710/staff-product-manager-ai-infrastructure-fleet-management/) |
 | 财务报告经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
-| 内容设计师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24259/content-designer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 05:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 05:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
