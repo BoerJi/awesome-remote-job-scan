@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3848</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3846</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Sustaining Test Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/24302/sustaining-test-engineer/) |
+| Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10 | Hybrid | [View →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
 | Strategic Account Executive | Hybrid | [View →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
 | Senior Audit Manager, FinCrime | On-site | [View →](https://www.remotejobscan.com/job/24294/senior-audit-manager-fincrime/) |
 | Commissioning Lead - Data Centers | Remote | [View →](https://www.remotejobscan.com/job/24299/commissioning-lead-data-centers/) |
@@ -40,8 +42,6 @@
 | Financial Reporting Manager | Remote | [View →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
 | Content Designer | Hybrid | [View →](https://www.remotejobscan.com/job/24259/content-designer/) |
 | Staff Product Manager, Open Banking | Remote | [View →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
-| Sr. Business Development Representative | Remote | [View →](https://www.remotejobscan.com/job/24249/sr-business-development-representative/) |
-| Solutions Architect - ESP | Remote | [View →](https://www.remotejobscan.com/job/24250/solutions-architect-esp/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
