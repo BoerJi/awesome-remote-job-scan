@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（17 featured jobs）
+## 🆕 Latest Updates（11 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -33,12 +33,6 @@
 | Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10 | Hybrid | [View →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
 | Strategic Account Executive | Hybrid | [View →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
 | Senior Audit Manager, FinCrime | On-site | [View →](https://www.remotejobscan.com/job/24294/senior-audit-manager-fincrime/) |
-| AI Support Engineer, Ads - Singapore (Weekend Shift) | Hybrid | [View →](https://www.remotejobscan.com/job/24283/ai-support-engineer-ads-singapore-weekend-shift/) |
-| AI Support Engineer, Ads - Dublin | On-site | [View →](https://www.remotejobscan.com/job/24282/ai-support-engineer-ads-dublin/) |
-| People Operations Associate Generalist | Remote | [View →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
-| Sales Development Representative (German Speaking) | Remote | [View →](https://www.remotejobscan.com/job/24287/sales-development-representative-german-speaking/) |
-| Sales Development Representative (French Speaking) | Remote | [View →](https://www.remotejobscan.com/job/24288/sales-development-representative-french-speaking/) |
-| Sales Development Representative | Remote | [View →](https://www.remotejobscan.com/job/24286/sales-development-representative/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -149,6 +143,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 21:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 22:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

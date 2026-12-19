@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（17 个精选职位）
+## 🆕 今日更新（11 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -33,12 +33,6 @@
 | 制造与质量工程师，全制造流程L6 - L10 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
 | 战略客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
 | 高级审计经理，FinCrime | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24294/senior-audit-manager-fincrime/) |
-| AI支持工程师，广告 - 新加坡（周末班） | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24283/ai-support-engineer-ads-singapore-weekend-shift/) |
-| AI广告支持工程师 - 都柏林 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24282/ai-support-engineer-ads-dublin/) |
-| 人力资源运营专员（通用） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
-| 德语销售发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24287/sales-development-representative-german-speaking/) |
-| 法语销售发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24288/sales-development-representative-french-speaking/) |
-| 销售发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24286/sales-development-representative/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -149,6 +143,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 21:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 22:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
