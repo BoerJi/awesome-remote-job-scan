@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3845</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3846</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -24,6 +24,7 @@
 | Position | Location | Details |
 |---|---|---|
 | Forward Deployed Creative Designer | Remote | [View →](https://www.remotejobscan.com/job/24310/forward-deployed-creative-designer/) |
+| Curriculum Developer | Remote | [View →](https://www.remotejobscan.com/job/24309/curriculum-developer/) |
 | Sustaining Test Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/24302/sustaining-test-engineer/) |
 | Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10 | Hybrid | [View →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
 | Strategic Account Executive | Hybrid | [View →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
@@ -41,7 +42,6 @@
 | Staff Product Manager, AI Infrastructure (Fleet Management) | On-site | [View →](https://www.remotejobscan.com/job/23710/staff-product-manager-ai-infrastructure-fleet-management/) |
 | Financial Reporting Manager | Remote | [View →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
 | Content Designer | Hybrid | [View →](https://www.remotejobscan.com/job/24259/content-designer/) |
-| Staff Product Manager, Open Banking | Remote | [View →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 03:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 03:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

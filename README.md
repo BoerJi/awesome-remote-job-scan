@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3845</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3846</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -24,6 +24,7 @@
 | 职位 | 地点 | 详情 |
 |---|---|---|
 | 前沿部署创意设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24310/forward-deployed-creative-designer/) |
+| 课程开发者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24309/curriculum-developer/) |
 | 持续测试工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24302/sustaining-test-engineer/) |
 | 制造与质量工程师，全制造流程L6 - L10 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
 | 战略客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
@@ -41,7 +42,6 @@
 | AI基础设施（机队管理）高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23710/staff-product-manager-ai-infrastructure-fleet-management/) |
 | 财务报告经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
 | 内容设计师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24259/content-designer/) |
-| 开放银行高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 03:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 03:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
