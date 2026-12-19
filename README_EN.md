@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3846</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3845</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -27,7 +27,6 @@
 | Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10 | Hybrid | [View →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
 | Strategic Account Executive | Hybrid | [View →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
 | Senior Audit Manager, FinCrime | On-site | [View →](https://www.remotejobscan.com/job/24294/senior-audit-manager-fincrime/) |
-| Commissioning Lead - Data Centers | Remote | [View →](https://www.remotejobscan.com/job/24299/commissioning-lead-data-centers/) |
 | AI Support Engineer, Ads - Singapore (Weekend Shift) | Hybrid | [View →](https://www.remotejobscan.com/job/24283/ai-support-engineer-ads-singapore-weekend-shift/) |
 | AI Support Engineer, Ads - Dublin | On-site | [View →](https://www.remotejobscan.com/job/24282/ai-support-engineer-ads-dublin/) |
 | People Operations Associate Generalist | Remote | [View →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
@@ -42,6 +41,7 @@
 | Financial Reporting Manager | Remote | [View →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
 | Content Designer | Hybrid | [View →](https://www.remotejobscan.com/job/24259/content-designer/) |
 | Staff Product Manager, Open Banking | Remote | [View →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
+| Sr. Business Development Representative | Remote | [View →](https://www.remotejobscan.com/job/24249/sr-business-development-representative/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 01:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 01:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
