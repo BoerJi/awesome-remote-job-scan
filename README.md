@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3843</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3846</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 保加利亚交易监控规则调优经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24316/transaction-monitoring-rules-tuning-manager-bulgaria/) |
+| 保加利亚金融犯罪合规数据科学家 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24315/financial-crime-compliance-data-scientist-bulgaria/) |
+| 客户体验助理（英语，日班），保加利亚 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24314/customer-experience-associate-with-english-day-shift-bulgaria/) |
 | 高级客户总监，美国联邦国防与情报 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24311/senior-account-executive-us-federal-defense-and-intelligence/) |
 | 前沿部署创意设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24310/forward-deployed-creative-designer/) |
 | 课程开发者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24309/curriculum-developer/) |
@@ -39,9 +42,6 @@
 | 应用AI交付主管（西班牙语）- 美国远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24272/applied-ai-delivery-lead-spanish-speaking-us-remote/) |
 | 应用AI交付主管（西班牙语）- 纽约 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24271/applied-ai-delivery-lead-spanish-speaking-nyc/) |
 | 软件工程师（L2）超级网络 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24268/software-engineer-l2-supernetwork/) |
-| 应用AI交付主管（西班牙语）- 旧金山 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24262/applied-ai-delivery-lead-spanish-speaking-san-francisco/) |
-| AI基础设施（机队管理）高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23710/staff-product-manager-ai-infrastructure-fleet-management/) |
-| 财务报告经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
