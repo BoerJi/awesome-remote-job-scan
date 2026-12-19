@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>3845</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3845</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 前沿部署创意设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24310/forward-deployed-creative-designer/) |
 | 持续测试工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24302/sustaining-test-engineer/) |
 | 制造与质量工程师，全制造流程L6 - L10 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
 | 战略客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
@@ -41,12 +42,11 @@
 | 财务报告经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24263/financial-reporting-manager/) |
 | 内容设计师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24259/content-designer/) |
 | 开放银行高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24261/staff-product-manager-open-banking/) |
-| 高级业务发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24249/sr-business-development-representative/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 已收录公司（95 家）
+## 🏢 已收录公司（96 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
@@ -93,6 +93,7 @@
 | <img src="images/grafana-labs.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Grafana Labs"> | <a href="https://grafana.com">Grafana Labs</a> | [查看职位 →](https://www.remotejobscan.com/?company=grafana-labs) |
 | <img src="images/hashoptima.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="HashOptima"> | <a href="https://www.hashoptima.com">HashOptima</a> | [查看职位 →](https://www.remotejobscan.com/?company=hashoptima) |
 | <img src="images/helius.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Helius"> | <a href="https://www.helius.dev">Helius</a> | [查看职位 →](https://www.remotejobscan.com/?company=helius) |
+| <img src="images/hightouch.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Hightouch"> | <a href="https://hightouch.com">Hightouch</a> | [查看职位 →](https://www.remotejobscan.com/?company=hightouch) |
 | <img src="images/hyperliquid.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Hyperliquid"> | <a href="https://hyperfoundation.org/">Hyperliquid</a> | [查看职位 →](https://www.remotejobscan.com/?company=hyperliquid) |
 | <img src="images/kraken.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Kraken"> | <a href="https://www.kraken.com/">Kraken</a> | [查看职位 →](https://www.remotejobscan.com/?company=kraken) |
 | <img src="images/kucoin.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="KuCoin"> | <a href="https://www.kucoin.com/">KuCoin</a> | [查看职位 →](https://www.remotejobscan.com/?company=kucoin) |
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 02:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 02:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
