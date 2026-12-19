@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（8 featured jobs）
+## 🆕 Latest Updates（6 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -29,8 +29,6 @@
 | Senior Account Executive, US Federal Defense and Intelligence | Remote | [View →](https://www.remotejobscan.com/job/24311/senior-account-executive-us-federal-defense-and-intelligence/) |
 | Forward Deployed Creative Designer | Remote | [View →](https://www.remotejobscan.com/job/24310/forward-deployed-creative-designer/) |
 | Curriculum Developer | Remote | [View →](https://www.remotejobscan.com/job/24309/curriculum-developer/) |
-| Sustaining Test Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/24302/sustaining-test-engineer/) |
-| Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10 | Hybrid | [View →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -141,6 +139,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 23:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 23:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
