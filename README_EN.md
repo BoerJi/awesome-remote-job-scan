@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3840</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3839</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（20 featured jobs）
+## 🆕 Latest Updates（17 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -39,9 +39,6 @@
 | Sales Development Representative (German Speaking) | Remote | [View →](https://www.remotejobscan.com/job/24287/sales-development-representative-german-speaking/) |
 | Sales Development Representative (French Speaking) | Remote | [View →](https://www.remotejobscan.com/job/24288/sales-development-representative-french-speaking/) |
 | Sales Development Representative | Remote | [View →](https://www.remotejobscan.com/job/24286/sales-development-representative/) |
-| Applied AI Delivery Lead (Spanish-Speaking) - US Remote | Remote | [View →](https://www.remotejobscan.com/job/24272/applied-ai-delivery-lead-spanish-speaking-us-remote/) |
-| Applied AI Delivery Lead (Spanish-Speaking) - NYC | Hybrid | [View →](https://www.remotejobscan.com/job/24271/applied-ai-delivery-lead-spanish-speaking-nyc/) |
-| Software Engineer (L2) Supernetwork | Remote | [View →](https://www.remotejobscan.com/job/24268/software-engineer-l2-supernetwork/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +149,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

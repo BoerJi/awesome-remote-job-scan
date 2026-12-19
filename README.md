@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3840</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3839</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（20 个精选职位）
+## 🆕 今日更新（17 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -39,9 +39,6 @@
 | 德语销售发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24287/sales-development-representative-german-speaking/) |
 | 法语销售发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24288/sales-development-representative-french-speaking/) |
 | 销售发展代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24286/sales-development-representative/) |
-| 应用AI交付主管（西班牙语）- 美国远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24272/applied-ai-delivery-lead-spanish-speaking-us-remote/) |
-| 应用AI交付主管（西班牙语）- 纽约 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24271/applied-ai-delivery-lead-spanish-speaking-nyc/) |
-| 软件工程师（L2）超级网络 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24268/software-engineer-l2-supernetwork/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +149,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 20:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 20:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
