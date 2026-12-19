@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（11 个精选职位）
+## 🆕 今日更新（8 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -31,8 +31,6 @@
 | 课程开发者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24309/curriculum-developer/) |
 | 持续测试工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24302/sustaining-test-engineer/) |
 | 制造与质量工程师，全制造流程L6 - L10 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
-| 战略客户总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
-| 高级审计经理，FinCrime | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24294/senior-audit-manager-fincrime/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -143,6 +141,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 22:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-19 23:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

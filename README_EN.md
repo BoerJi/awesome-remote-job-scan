@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（11 featured jobs）
+## 🆕 Latest Updates（8 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -31,8 +31,6 @@
 | Curriculum Developer | Remote | [View →](https://www.remotejobscan.com/job/24309/curriculum-developer/) |
 | Sustaining Test Engineer | Hybrid | [View →](https://www.remotejobscan.com/job/24302/sustaining-test-engineer/) |
 | Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10 | Hybrid | [View →](https://www.remotejobscan.com/job/24301/manufacturing-quality-engineer-full-manufacturing-processes-l6-l10/) |
-| Strategic Account Executive | Hybrid | [View →](https://www.remotejobscan.com/job/24296/strategic-account-executive/) |
-| Senior Audit Manager, FinCrime | On-site | [View →](https://www.remotejobscan.com/job/24294/senior-audit-manager-fincrime/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -143,6 +141,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 22:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-19 23:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
