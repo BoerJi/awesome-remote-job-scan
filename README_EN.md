@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3838</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3839</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（4 featured jobs）
+## 🆕 Latest Updates（5 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/24317/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 | Transaction Monitoring Rules Tuning Manager, Bulgaria | Hybrid | [View →](https://www.remotejobscan.com/job/24316/transaction-monitoring-rules-tuning-manager-bulgaria/) |
 | Financial Crime Compliance Data Scientist, Bulgaria | Hybrid | [View →](https://www.remotejobscan.com/job/24315/financial-crime-compliance-data-scientist-bulgaria/) |
 | Customer Experience Associate with English (Day Shift), Bulgaria | On-site | [View →](https://www.remotejobscan.com/job/24314/customer-experience-associate-with-english-day-shift-bulgaria/) |
@@ -137,6 +138,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-20 02:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-20 02:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
