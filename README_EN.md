@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3839</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3838</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（6 featured jobs）
+## 🆕 Latest Updates（5 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -28,7 +28,6 @@
 | Customer Experience Associate with English (Day Shift), Bulgaria | On-site | [View →](https://www.remotejobscan.com/job/24314/customer-experience-associate-with-english-day-shift-bulgaria/) |
 | Senior Account Executive, US Federal Defense and Intelligence | Remote | [View →](https://www.remotejobscan.com/job/24311/senior-account-executive-us-federal-defense-and-intelligence/) |
 | Forward Deployed Creative Designer | Remote | [View →](https://www.remotejobscan.com/job/24310/forward-deployed-creative-designer/) |
-| Curriculum Developer | Remote | [View →](https://www.remotejobscan.com/job/24309/curriculum-developer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -139,6 +138,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-20 01:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-20 01:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3839</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3838</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（6 个精选职位）
+## 🆕 今日更新（5 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -28,7 +28,6 @@
 | 客户体验助理（英语，日班），保加利亚 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24314/customer-experience-associate-with-english-day-shift-bulgaria/) |
 | 高级客户总监，美国联邦国防与情报 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24311/senior-account-executive-us-federal-defense-and-intelligence/) |
 | 前沿部署创意设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24310/forward-deployed-creative-designer/) |
-| 课程开发者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24309/curriculum-developer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -139,6 +138,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-20 01:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-20 01:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
