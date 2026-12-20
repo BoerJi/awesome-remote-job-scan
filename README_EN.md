@@ -19,15 +19,12 @@
 
 ---
 
-## 🆕 Latest Updates（5 featured jobs）
+## 🆕 Latest Updates（2 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
 | Post-Listing Operations Manager Post Listing运营专家 | Remote | [View →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/24317/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
-| Transaction Monitoring Rules Tuning Manager, Bulgaria | Hybrid | [View →](https://www.remotejobscan.com/job/24316/transaction-monitoring-rules-tuning-manager-bulgaria/) |
-| Financial Crime Compliance Data Scientist, Bulgaria | Hybrid | [View →](https://www.remotejobscan.com/job/24315/financial-crime-compliance-data-scientist-bulgaria/) |
-| Customer Experience Associate with English (Day Shift), Bulgaria | On-site | [View →](https://www.remotejobscan.com/job/24314/customer-experience-associate-with-english-day-shift-bulgaria/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -138,6 +135,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-20 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-20 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
