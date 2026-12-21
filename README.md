@@ -14,15 +14,20 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3832</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3831</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（6 个精选职位）
+## 🆕 今日更新（12 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Senior Backend Engineer (Regulated Markets Launch) 高级后端工程师（合规站建设方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24329/senior-backend-engineer-regulated-markets-launch/) |
+| Senior Backend Engineer (Regulated Financial Services) 高级后端工程师（合规金融业务方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24330/senior-backend-engineer-regulated-financial-services/) |
+| 反欺诈风险策略专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19798/fraud-risk-strategy-expert-anti-scam/) |
+| (Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24326/senior-product-manager-wallet-as-a-service-waas-enterprise-wallet/) |
+| Senior Regulatory Data Engineer (Regulatory data domain) 高级数据工程师（监管数据方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24327/senior-regulatory-data-engineer-regulatory-data-domain/) |
 | 合规分析师 / 高级合规分析师（特别调查） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17628/compliance-analyst-senior-compliance-analyst-special-investigations/) |
 | 衍生品交易员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24322/derivatives-trader/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
@@ -139,6 +144,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 09:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 09:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
