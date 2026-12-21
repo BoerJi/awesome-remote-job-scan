@@ -19,10 +19,12 @@
 
 ---
 
-## 🆕 今日更新（12 个精选职位）
+## 🆕 今日更新（14 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级产品经理，密钥管理器 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24347/staff-product-manager-secrets-manager/) |
+| 高级活动专家 - 6个月合同 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24346/senior-specialist-events-6-month-contract/) |
 | (首席/高级) 产品经理，高级交易 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24335/principalsenior-product-manager-advanced-trading/) |
 | Senior Backend Engineer (Regulated Markets Launch) 高级后端工程师（合规站建设方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24329/senior-backend-engineer-regulated-markets-launch/) |
 | Senior Backend Engineer (Regulated Financial Services) 高级后端工程师（合规金融业务方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24330/senior-backend-engineer-regulated-financial-services/) |
@@ -144,6 +146,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

@@ -19,10 +19,12 @@
 
 ---
 
-## 🆕 Latest Updates（12 featured jobs）
+## 🆕 Latest Updates（14 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Staff Product Manager, Secrets Manager | Remote | [View →](https://www.remotejobscan.com/job/24347/staff-product-manager-secrets-manager/) |
+| Senior Specialist, Events - 6 Month Contract | Remote | [View →](https://www.remotejobscan.com/job/24346/senior-specialist-events-6-month-contract/) |
 | (Principal/Senior) Product Manager, Advanced Trading | On-site | [View →](https://www.remotejobscan.com/job/24335/principalsenior-product-manager-advanced-trading/) |
 | Senior Backend Engineer (Regulated Markets Launch) 高级后端工程师（合规站建设方向） | Remote | [View →](https://www.remotejobscan.com/job/24329/senior-backend-engineer-regulated-markets-launch/) |
 | Senior Backend Engineer (Regulated Financial Services) 高级后端工程师（合规金融业务方向） | Remote | [View →](https://www.remotejobscan.com/job/24330/senior-backend-engineer-regulated-financial-services/) |
@@ -144,6 +146,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
