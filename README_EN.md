@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3789</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3791</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,7 +23,14 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Marketing Data Lead | Remote | [View →](https://www.remotejobscan.com/job/24361/marketing-data-lead/) |
+| GTM Data Lead | Remote | [View →](https://www.remotejobscan.com/job/24362/gtm-data-lead/) |
+| Sr. Staff Technical Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
+| Accounts Payable Senior Manager — Invoices | Hybrid | [View →](https://www.remotejobscan.com/job/24356/accounts-payable-senior-manager-invoices/) |
+| Commercial New Business Account Executive (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/24358/commercial-new-business-account-executive-emea/) |
 | Product Manager, Agentic Observability | Hybrid | [View →](https://www.remotejobscan.com/job/14006/product-manager-agentic-observability/) |
+| Senior Compliance Analyst | Remote | [View →](https://www.remotejobscan.com/job/19221/senior-compliance-analyst/) |
+| Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | Product Marketing Manager, Developer GTM | On-site | [View →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
 | Sr. Commission Analyst | Remote | [View →](https://www.remotejobscan.com/job/24352/sr-commission-analyst/) |
 | Engineering Director | Remote | [View →](https://www.remotejobscan.com/job/24349/engineering-director/) |
@@ -36,12 +43,6 @@
 | Staff Software Engineer (Go), Security Platform: Secrets Manager | Remote | [View →](https://www.remotejobscan.com/job/24341/staff-software-engineer-go-security-platform-secrets-manager/) |
 | (Principal/Senior) Product Manager, Advanced Trading | On-site | [View →](https://www.remotejobscan.com/job/24335/principalsenior-product-manager-advanced-trading/) |
 | Senior Backend Engineer (Regulated Markets Launch) 高级后端工程师（合规站建设方向） | Remote | [View →](https://www.remotejobscan.com/job/24329/senior-backend-engineer-regulated-markets-launch/) |
-| Senior Backend Engineer (Regulated Financial Services) 高级后端工程师（合规金融业务方向） | Remote | [View →](https://www.remotejobscan.com/job/24330/senior-backend-engineer-regulated-financial-services/) |
-| Fraud Risk Strategy Expert, Anti-Scam | On-site | [View →](https://www.remotejobscan.com/job/19798/fraud-risk-strategy-expert-anti-scam/) |
-| (Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet | On-site | [View →](https://www.remotejobscan.com/job/24326/senior-product-manager-wallet-as-a-service-waas-enterprise-wallet/) |
-| Senior Regulatory Data Engineer (Regulatory data domain) 高级数据工程师（监管数据方向） | Remote | [View →](https://www.remotejobscan.com/job/24327/senior-regulatory-data-engineer-regulatory-data-domain/) |
-| Compliance Analyst / Senior Compliance Analyst (Special Investigations) | Remote | [View →](https://www.remotejobscan.com/job/17628/compliance-analyst-senior-compliance-analyst-special-investigations/) |
-| Derivatives Trader | Hybrid | [View →](https://www.remotejobscan.com/job/24322/derivatives-trader/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
