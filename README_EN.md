@@ -19,10 +19,12 @@
 
 ---
 
-## 🆕 Latest Updates（1 featured jobs）
+## 🆕 Latest Updates（3 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Rust Developer, Exchange OS Trading Engine | On-site | [View →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
+| Senior Manager, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/24318/senior-manager-financial-crime-compliance-qa/) |
 | Post-Listing Operations Manager Post Listing运营专家 | Remote | [View →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
@@ -134,6 +136,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 03:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 03:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
