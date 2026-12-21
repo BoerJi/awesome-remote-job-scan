@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3829</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3827</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（12 featured jobs）
+## 🆕 Latest Updates（13 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| (Principal/Senior) Product Manager, Advanced Trading | On-site | [View →](https://www.remotejobscan.com/job/24335/principalsenior-product-manager-advanced-trading/) |
 | Senior Backend Engineer (Regulated Markets Launch) 高级后端工程师（合规站建设方向） | Remote | [View →](https://www.remotejobscan.com/job/24329/senior-backend-engineer-regulated-markets-launch/) |
 | Senior Backend Engineer (Regulated Financial Services) 高级后端工程师（合规金融业务方向） | Remote | [View →](https://www.remotejobscan.com/job/24330/senior-backend-engineer-regulated-financial-services/) |
 | Fraud Risk Strategy Expert, Anti-Scam | On-site | [View →](https://www.remotejobscan.com/job/19798/fraud-risk-strategy-expert-anti-scam/) |
@@ -144,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
