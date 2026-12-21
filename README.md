@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3790</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3788</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| DevOps工程师（可观测性） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24365/devops-engineer-observability/) |
+| 人力资源运营专员-通用 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
+| 绩效营销经理，PLG | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24364/performance-marketing-manager-plg/) |
 | 营销数据主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24361/marketing-data-lead/) |
 | GTM数据负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24362/gtm-data-lead/) |
 | 高级资深技术架构师，统一交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
@@ -40,8 +43,6 @@
 | 高级软件工程师，安全平台：依赖防火墙和构建安全 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24348/staff-software-engineer-security-platform-dependency-firewall-and-build-security/) |
 | 产品安全工程师，北安全 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24345/product-security-engineer-north-security/) |
 | 高级软件工程师（Go），安全平台：密钥管理器 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24340/senior-software-engineer-go-security-platform-secrets-manager/) |
-| (首席/高级) 产品经理，高级交易 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24335/principalsenior-product-manager-advanced-trading/) |
-| Senior Backend Engineer (Regulated Markets Launch) 高级后端工程师（合规站建设方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24329/senior-backend-engineer-regulated-markets-launch/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 20:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 20:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

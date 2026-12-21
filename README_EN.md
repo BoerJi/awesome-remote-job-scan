@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3790</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3788</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| DevOps Engineer (Observability) | Remote | [View →](https://www.remotejobscan.com/job/24365/devops-engineer-observability/) |
+| People Operations Associate Generalist | Remote | [View →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
+| Performance Marketing Manager, PLG | Remote | [View →](https://www.remotejobscan.com/job/24364/performance-marketing-manager-plg/) |
 | Marketing Data Lead | Remote | [View →](https://www.remotejobscan.com/job/24361/marketing-data-lead/) |
 | GTM Data Lead | Remote | [View →](https://www.remotejobscan.com/job/24362/gtm-data-lead/) |
 | Sr. Staff Technical Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
@@ -40,9 +43,6 @@
 | Staff Software Engineer, Security Platform: Dependency Firewall and Build Security | Remote | [View →](https://www.remotejobscan.com/job/24348/staff-software-engineer-security-platform-dependency-firewall-and-build-security/) |
 | Product Security Engineer, North Security | Remote | [View →](https://www.remotejobscan.com/job/24345/product-security-engineer-north-security/) |
 | Senior Software Engineer (Go), Security Platform: Secrets Manager | Remote | [View →](https://www.remotejobscan.com/job/24340/senior-software-engineer-go-security-platform-secrets-manager/) |
-| Staff Software Engineer (Go), Security Platform: Secrets Manager | Remote | [View →](https://www.remotejobscan.com/job/24341/staff-software-engineer-go-security-platform-secrets-manager/) |
-| (Principal/Senior) Product Manager, Advanced Trading | On-site | [View →](https://www.remotejobscan.com/job/24335/principalsenior-product-manager-advanced-trading/) |
-| Senior Backend Engineer (Regulated Markets Launch) 高级后端工程师（合规站建设方向） | Remote | [View →](https://www.remotejobscan.com/job/24329/senior-backend-engineer-regulated-markets-launch/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
