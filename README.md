@@ -19,12 +19,19 @@
 
 ---
 
-## 🆕 今日更新（14 个精选职位）
+## 🆕 今日更新（20 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 产品营销经理，开发者全球市场 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
+| 高级佣金分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24352/sr-commission-analyst/) |
+| 工程总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24349/engineering-director/) |
+| 企业客户经理（欧洲、中东、非洲） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24350/enterprise-account-manager-emea/) |
 | 高级产品经理，密钥管理器 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24347/staff-product-manager-secrets-manager/) |
 | 高级活动专家 - 6个月合同 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24346/senior-specialist-events-6-month-contract/) |
+| 高级软件工程师，安全平台：依赖防火墙和构建安全 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24348/staff-software-engineer-security-platform-dependency-firewall-and-build-security/) |
+| 产品安全工程师，北安全 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24345/product-security-engineer-north-security/) |
+| 高级软件工程师（Go），安全平台：密钥管理器 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24340/senior-software-engineer-go-security-platform-secrets-manager/) |
 | (首席/高级) 产品经理，高级交易 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24335/principalsenior-product-manager-advanced-trading/) |
 | Senior Backend Engineer (Regulated Markets Launch) 高级后端工程师（合规站建设方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24329/senior-backend-engineer-regulated-markets-launch/) |
 | Senior Backend Engineer (Regulated Financial Services) 高级后端工程师（合规金融业务方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24330/senior-backend-engineer-regulated-financial-services/) |
@@ -34,8 +41,6 @@
 | 合规分析师 / 高级合规分析师（特别调查） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17628/compliance-analyst-senior-compliance-analyst-special-investigations/) |
 | 衍生品交易员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24322/derivatives-trader/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
-| Rust开发工程师，交易所操作系统交易引擎 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
-| 高级经理，金融犯罪合规质量保证 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24318/senior-manager-financial-crime-compliance-qa/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -146,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 17:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 17:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

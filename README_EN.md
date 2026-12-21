@@ -19,12 +19,20 @@
 
 ---
 
-## 🆕 Latest Updates（14 featured jobs）
+## 🆕 Latest Updates（20 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Product Marketing Manager, Developer GTM | On-site | [View →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
+| Sr. Commission Analyst | Remote | [View →](https://www.remotejobscan.com/job/24352/sr-commission-analyst/) |
+| Engineering Director | Remote | [View →](https://www.remotejobscan.com/job/24349/engineering-director/) |
+| Enterprise Account Manager (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/24350/enterprise-account-manager-emea/) |
 | Staff Product Manager, Secrets Manager | Remote | [View →](https://www.remotejobscan.com/job/24347/staff-product-manager-secrets-manager/) |
 | Senior Specialist, Events - 6 Month Contract | Remote | [View →](https://www.remotejobscan.com/job/24346/senior-specialist-events-6-month-contract/) |
+| Staff Software Engineer, Security Platform: Dependency Firewall and Build Security | Remote | [View →](https://www.remotejobscan.com/job/24348/staff-software-engineer-security-platform-dependency-firewall-and-build-security/) |
+| Product Security Engineer, North Security | Remote | [View →](https://www.remotejobscan.com/job/24345/product-security-engineer-north-security/) |
+| Senior Software Engineer (Go), Security Platform: Secrets Manager | Remote | [View →](https://www.remotejobscan.com/job/24340/senior-software-engineer-go-security-platform-secrets-manager/) |
+| Staff Software Engineer (Go), Security Platform: Secrets Manager | Remote | [View →](https://www.remotejobscan.com/job/24341/staff-software-engineer-go-security-platform-secrets-manager/) |
 | (Principal/Senior) Product Manager, Advanced Trading | On-site | [View →](https://www.remotejobscan.com/job/24335/principalsenior-product-manager-advanced-trading/) |
 | Senior Backend Engineer (Regulated Markets Launch) 高级后端工程师（合规站建设方向） | Remote | [View →](https://www.remotejobscan.com/job/24329/senior-backend-engineer-regulated-markets-launch/) |
 | Senior Backend Engineer (Regulated Financial Services) 高级后端工程师（合规金融业务方向） | Remote | [View →](https://www.remotejobscan.com/job/24330/senior-backend-engineer-regulated-financial-services/) |
@@ -34,8 +42,6 @@
 | Compliance Analyst / Senior Compliance Analyst (Special Investigations) | Remote | [View →](https://www.remotejobscan.com/job/17628/compliance-analyst-senior-compliance-analyst-special-investigations/) |
 | Derivatives Trader | Hybrid | [View →](https://www.remotejobscan.com/job/24322/derivatives-trader/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
-| Rust Developer, Exchange OS Trading Engine | On-site | [View →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
-| Senior Manager, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/24318/senior-manager-financial-crime-compliance-qa/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -146,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
