@@ -19,10 +19,12 @@
 
 ---
 
-## 🆕 Latest Updates（3 featured jobs）
+## 🆕 Latest Updates（5 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Derivatives Trader | Hybrid | [View →](https://www.remotejobscan.com/job/24322/derivatives-trader/) |
+| Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
 | Rust Developer, Exchange OS Trading Engine | On-site | [View →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
 | Senior Manager, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/24318/senior-manager-financial-crime-compliance-qa/) |
 | Post-Listing Operations Manager Post Listing运营专家 | Remote | [View →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
@@ -136,6 +138,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 05:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 05:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
