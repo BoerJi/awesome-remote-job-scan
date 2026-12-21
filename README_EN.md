@@ -19,12 +19,11 @@
 
 ---
 
-## 🆕 Latest Updates（2 featured jobs）
+## 🆕 Latest Updates（1 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
 | Post-Listing Operations Manager Post Listing运营专家 | Remote | [View →](https://www.remotejobscan.com/job/19935/post-listing-operations-manager-post-listing/) |
-| Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/24317/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -135,6 +134,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 01:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 01:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
