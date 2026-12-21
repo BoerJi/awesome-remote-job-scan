@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3795</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3789</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Product Manager, Agentic Observability | Hybrid | [View →](https://www.remotejobscan.com/job/14006/product-manager-agentic-observability/) |
 | Product Marketing Manager, Developer GTM | On-site | [View →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
 | Sr. Commission Analyst | Remote | [View →](https://www.remotejobscan.com/job/24352/sr-commission-analyst/) |
 | Engineering Director | Remote | [View →](https://www.remotejobscan.com/job/24349/engineering-director/) |
@@ -41,7 +42,6 @@
 | Senior Regulatory Data Engineer (Regulatory data domain) 高级数据工程师（监管数据方向） | Remote | [View →](https://www.remotejobscan.com/job/24327/senior-regulatory-data-engineer-regulatory-data-domain/) |
 | Compliance Analyst / Senior Compliance Analyst (Special Investigations) | Remote | [View →](https://www.remotejobscan.com/job/17628/compliance-analyst-senior-compliance-analyst-special-investigations/) |
 | Derivatives Trader | Hybrid | [View →](https://www.remotejobscan.com/job/24322/derivatives-trader/) |
-| Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-21 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

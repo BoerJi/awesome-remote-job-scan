@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3795</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3789</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 产品经理，自主可观察性 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/14006/product-manager-agentic-observability/) |
 | 产品营销经理，开发者全球市场 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
 | 高级佣金分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24352/sr-commission-analyst/) |
 | 工程总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24349/engineering-director/) |
@@ -40,7 +41,6 @@
 | Senior Regulatory Data Engineer (Regulatory data domain) 高级数据工程师（监管数据方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24327/senior-regulatory-data-engineer-regulatory-data-domain/) |
 | 合规分析师 / 高级合规分析师（特别调查） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17628/compliance-analyst-senior-compliance-analyst-special-investigations/) |
 | 衍生品交易员 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24322/derivatives-trader/) |
-| Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 18:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-21 18:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
