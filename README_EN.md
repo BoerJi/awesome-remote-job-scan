@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3759</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3763</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Staff Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/24398/staff-data-engineer/) |
+| Presales Engineer (German speaker) | Remote | [View →](https://www.remotejobscan.com/job/24397/presales-engineer-german-speaker/) |
+| Senior Agent, Customer Service (German Speaker) | On-site | [View →](https://www.remotejobscan.com/job/24394/senior-agent-customer-service-german-speaker/) |
+| Senior Agent, Customer Service (Dutch Speaker) | On-site | [View →](https://www.remotejobscan.com/job/24393/senior-agent-customer-service-dutch-speaker/) |
+| Strategic Pursuits Account Executive, UKI | Remote | [View →](https://www.remotejobscan.com/job/24392/strategic-pursuits-account-executive-uki/) |
 | Software Engineer I | Remote | [View →](https://www.remotejobscan.com/job/24390/software-engineer-i/) |
 | Customer Support Specialist (EU) | Remote | [View →](https://www.remotejobscan.com/job/20321/customer-support-specialist-eu/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
@@ -37,10 +42,6 @@
 | Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
 | Sales Manager, Mid-Market | Hybrid | [View →](https://www.remotejobscan.com/job/24388/sales-manager-mid-market/) |
 | Data Scientist, Identity | On-site | [View →](https://www.remotejobscan.com/job/24387/data-scientist-identity/) |
-| Senior Product Designer | On-site | [View →](https://www.remotejobscan.com/job/16542/senior-product-designer/) |
-| Senior Product Designer, Web3 | On-site | [View →](https://www.remotejobscan.com/job/15330/senior-product-designer-web3/) |
-| Sales Strategy & Operations - Korea | Hybrid | [View →](https://www.remotejobscan.com/job/24386/sales-strategy-operations-korea/) |
-| Senior Threat Intelligence Platform Engineer | Remote | [View →](https://www.remotejobscan.com/job/24385/senior-threat-intelligence-platform-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

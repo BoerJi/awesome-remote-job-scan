@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3759</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3763</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24398/staff-data-engineer/) |
+| 销售工程师（德语） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24397/presales-engineer-german-speaker/) |
+| 高级客服代理（德语讲） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24394/senior-agent-customer-service-german-speaker/) |
+| 高级客服代理（荷兰语） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24393/senior-agent-customer-service-dutch-speaker/) |
+| 战略追求客户经理，UKI | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24392/strategic-pursuits-account-executive-uki/) |
 | 软件工程师I | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24390/software-engineer-i/) |
 | 欧盟客户支持专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20321/customer-support-specialist-eu/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
@@ -37,10 +42,6 @@
 | 人才获取合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
 | 中市场销售经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24388/sales-manager-mid-market/) |
 | 身份数据科学家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24387/data-scientist-identity/) |
-| 高级产品设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/16542/senior-product-designer/) |
-| Web3高级产品设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/15330/senior-product-designer-web3/) |
-| 韩国销售策略与运营 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24386/sales-strategy-operations-korea/) |
-| 高级威胁情报平台工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24385/senior-threat-intelligence-platform-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 13:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 13:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
