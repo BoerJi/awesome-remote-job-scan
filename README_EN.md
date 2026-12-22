@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Architect C ++架构师 | Remote | [View →](https://www.remotejobscan.com/job/19714/architect-c/) |
 | Wallet Operations (Singapore) 钱包运营（新加坡/马来西亚/香港） | Remote | [View →](https://www.remotejobscan.com/job/19715/wallet-operations-singapore/) |
 | Terminal Software Security Engineer 终端软件安全工程师 | Remote | [View →](https://www.remotejobscan.com/job/19712/terminal-software-security-engineer/) |
 | Blockchain Engineer (Asset Custody Direction) 区块链工程师（资产托管方向） | Remote | [View →](https://www.remotejobscan.com/job/19717/blockchain-engineer-asset-custody-direction/) |
@@ -40,7 +41,6 @@
 | GTM Strategy & Operations, Commercial | Hybrid | [View →](https://www.remotejobscan.com/job/24383/gtm-strategy-operations-commercial/) |
 | Principal Product Manager, AI Software Factory | Remote | [View →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
 | DevOps Engineer (Observability) | Remote | [View →](https://www.remotejobscan.com/job/24365/devops-engineer-observability/) |
-| People Operations Associate Generalist | Remote | [View →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
