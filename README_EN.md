@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3745</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3742</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,9 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Technical Support Engineer (Inference) | On-site | [View →](https://www.remotejobscan.com/job/21054/technical-support-engineer-inference/) |
 | Fraud Ops Analyst | Remote | [View →](https://www.remotejobscan.com/job/24445/fraud-ops-analyst/) |
 | Senior Manager, Indirect Tax - Brazil and LATAM | On-site | [View →](https://www.remotejobscan.com/job/24444/senior-manager-indirect-tax-brazil-and-latam/) |
 | Staff Network Engineer - IT Ops Engineering | Remote | [View →](https://www.remotejobscan.com/job/24439/staff-network-engineer-it-ops-engineering/) |
+| Program Manager, Affiliate Ecosystem Support (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24442/program-manager-affiliate-ecosystem-support-contract/) |
+| Committee Support Specialist, Affiliations Committee (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24441/committee-support-specialist-affiliations-committee-contract/) |
 | Staff Product Manager, Social Support | Remote | [View →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 | Research Program Manager & Partnerships, RL Capabilities | Hybrid | [View →](https://www.remotejobscan.com/job/24430/research-program-manager-partnerships-rl-capabilities/) |
 | Director of Strategic Partnerships | Remote | [View →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
@@ -39,9 +42,6 @@
 | Enterprise Account Executive - Denmark | Remote | [View →](https://www.remotejobscan.com/job/24411/enterprise-account-executive-denmark/) |
 | Commercial Account Executive - Switzerland and Austria | Remote | [View →](https://www.remotejobscan.com/job/24410/commercial-account-executive-switzerland-and-austria/) |
 | Commercial Account Executive - Italy | Remote | [View →](https://www.remotejobscan.com/job/24413/commercial-account-executive-italy/) |
-| Commercial Account Executive - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24409/commercial-account-executive-netherlands/) |
-| Commercial Account Executive - Sweden | Remote | [View →](https://www.remotejobscan.com/job/24412/commercial-account-executive-sweden/) |
-| Head of Live Streaming Business 直播业务负责人 | Remote | [View →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

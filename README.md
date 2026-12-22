@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3745</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3742</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,9 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 推理技术支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21054/technical-support-engineer-inference/) |
 | 欺诈运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24445/fraud-ops-analyst/) |
 | 巴西及拉丁美洲间接税高级经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24444/senior-manager-indirect-tax-brazil-and-latam/) |
 | 高级网络工程师 - IT运维工程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24439/staff-network-engineer-it-ops-engineering/) |
+| 联盟生态系统支持项目经理（合同工） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24442/program-manager-affiliate-ecosystem-support-contract/) |
+| 隶属关系委员会支持专员（合同工） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24441/committee-support-specialist-affiliations-committee-contract/) |
 | 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 | 研究项目经理与合作伙伴关系、强化学习能力 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24430/research-program-manager-partnerships-rl-capabilities/) |
 | 战略合作伙伴总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
@@ -40,9 +43,6 @@
 | 丹麦企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24411/enterprise-account-executive-denmark/) |
 | 瑞士和奥地利商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24410/commercial-account-executive-switzerland-and-austria/) |
 | 意大利商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24413/commercial-account-executive-italy/) |
-| 荷兰商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24409/commercial-account-executive-netherlands/) |
-| 瑞典商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24412/commercial-account-executive-sweden/) |
-| Head of Live Streaming Business 直播业务负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
