@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| GTM Strategy & Operations, Commercial | Hybrid | [View →](https://www.remotejobscan.com/job/24383/gtm-strategy-operations-commercial/) |
 | Principal Product Manager, AI Software Factory | Remote | [View →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
 | DevOps Engineer (Observability) | Remote | [View →](https://www.remotejobscan.com/job/24365/devops-engineer-observability/) |
 | People Operations Associate Generalist | Remote | [View →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
@@ -42,7 +43,6 @@
 | Staff Product Manager, Secrets Manager | Remote | [View →](https://www.remotejobscan.com/job/24347/staff-product-manager-secrets-manager/) |
 | Senior Specialist, Events - 6 Month Contract | Remote | [View →](https://www.remotejobscan.com/job/24346/senior-specialist-events-6-month-contract/) |
 | Staff Software Engineer, Security Platform: Dependency Firewall and Build Security | Remote | [View →](https://www.remotejobscan.com/job/24348/staff-software-engineer-security-platform-dependency-firewall-and-build-security/) |
-| Product Security Engineer, North Security | Remote | [View →](https://www.remotejobscan.com/job/24345/product-security-engineer-north-security/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

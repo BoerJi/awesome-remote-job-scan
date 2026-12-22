@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| GTM战略与运营，商业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24383/gtm-strategy-operations-commercial/) |
 | AI软件工厂首席产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
 | DevOps工程师（可观测性） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24365/devops-engineer-observability/) |
 | 人力资源运营专员-通用 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
@@ -42,7 +43,6 @@
 | 高级产品经理，密钥管理器 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24347/staff-product-manager-secrets-manager/) |
 | 高级活动专家 - 6个月合同 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24346/senior-specialist-events-6-month-contract/) |
 | 高级软件工程师，安全平台：依赖防火墙和构建安全 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24348/staff-software-engineer-security-platform-dependency-firewall-and-build-security/) |
-| 产品安全工程师，北安全 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24345/product-security-engineer-north-security/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 00:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 00:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
