@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3763</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3765</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior DevOps Engineer, United States | Hybrid | [View →](https://www.remotejobscan.com/job/24401/senior-devops-engineer-united-states/) |
+| Director of Cloud Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/24399/director-of-cloud-infrastructure/) |
+| Senior Site Reliability Engineer | Remote | [View →](https://www.remotejobscan.com/job/24400/senior-site-reliability-engineer/) |
 | Staff Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/24398/staff-data-engineer/) |
 | Presales Engineer (German speaker) | Remote | [View →](https://www.remotejobscan.com/job/24397/presales-engineer-german-speaker/) |
 | Senior Agent, Customer Service (German Speaker) | On-site | [View →](https://www.remotejobscan.com/job/24394/senior-agent-customer-service-german-speaker/) |
@@ -39,9 +42,6 @@
 | Compliance Analyst, AML Investigations | On-site | [View →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
 | Deputy General Counsel, Web3 Products | On-site | [View →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
 | Technology and Security Risk Director | On-site | [View →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
-| Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
-| Sales Manager, Mid-Market | Hybrid | [View →](https://www.remotejobscan.com/job/24388/sales-manager-mid-market/) |
-| Data Scientist, Identity | On-site | [View →](https://www.remotejobscan.com/job/24387/data-scientist-identity/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

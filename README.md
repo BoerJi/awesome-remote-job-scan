@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3763</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3765</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级DevOps工程师，美国 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24401/senior-devops-engineer-united-states/) |
+| 云基础设施总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24399/director-of-cloud-infrastructure/) |
+| 高级站点可靠性工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24400/senior-site-reliability-engineer/) |
 | 数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24398/staff-data-engineer/) |
 | 销售工程师（德语） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24397/presales-engineer-german-speaker/) |
 | 高级客服代理（德语讲） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24394/senior-agent-customer-service-german-speaker/) |
@@ -39,9 +42,6 @@
 | 合规分析师，反洗钱调查 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
 | Web3产品副总法律顾问 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
 | 技术与安全风险总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
-| 人才获取合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
-| 中市场销售经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24388/sales-manager-mid-market/) |
-| 身份数据科学家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24387/data-scientist-identity/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
