@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3761</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>3767</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,17 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Software Engineer, Privileged Access Management and Proxies | Remote | [View →](https://www.remotejobscan.com/job/24419/software-engineer-privileged-access-management-and-proxies/) |
+| Senior Manager, Solution Architecture - SEMEA and Israel | Remote | [View →](https://www.remotejobscan.com/job/24414/senior-manager-solution-architecture-semea-and-israel/) |
+| Solutions Architect - Spain | Remote | [View →](https://www.remotejobscan.com/job/24415/solutions-architect-spain/) |
+| Solutions Architect - Israel | Remote | [View →](https://www.remotejobscan.com/job/24416/solutions-architect-israel/) |
+| Enterprise Account Executive - Denmark | Remote | [View →](https://www.remotejobscan.com/job/24411/enterprise-account-executive-denmark/) |
+| Commercial Account Executive - Switzerland and Austria | Remote | [View →](https://www.remotejobscan.com/job/24410/commercial-account-executive-switzerland-and-austria/) |
+| Commercial Account Executive - Italy | Remote | [View →](https://www.remotejobscan.com/job/24413/commercial-account-executive-italy/) |
+| Commercial Account Executive - Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24409/commercial-account-executive-netherlands/) |
+| Commercial Account Executive - Sweden | Remote | [View →](https://www.remotejobscan.com/job/24412/commercial-account-executive-sweden/) |
+| Head of Live Streaming Business 直播业务负责人 | Remote | [View →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
+| Engineering Manager, TRUST & Travel Rule | Remote | [View →](https://www.remotejobscan.com/job/24407/engineering-manager-trust-travel-rule/) |
 | Senior Engineering Manager, Coinbase Business | Remote | [View →](https://www.remotejobscan.com/job/24403/senior-engineering-manager-coinbase-business/) |
 | Customer Success Manager, Enterprise Ads Solutions | Hybrid | [View →](https://www.remotejobscan.com/job/24402/customer-success-manager-enterprise-ads-solutions/) |
 | Senior DevOps Engineer, United States | Hybrid | [View →](https://www.remotejobscan.com/job/24401/senior-devops-engineer-united-states/) |
@@ -31,23 +42,11 @@
 | Staff Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/24398/staff-data-engineer/) |
 | Presales Engineer (German speaker) | Remote | [View →](https://www.remotejobscan.com/job/24397/presales-engineer-german-speaker/) |
 | Senior Agent, Customer Service (German Speaker) | On-site | [View →](https://www.remotejobscan.com/job/24394/senior-agent-customer-service-german-speaker/) |
-| Senior Agent, Customer Service (Dutch Speaker) | On-site | [View →](https://www.remotejobscan.com/job/24393/senior-agent-customer-service-dutch-speaker/) |
-| Strategic Pursuits Account Executive, UKI | Remote | [View →](https://www.remotejobscan.com/job/24392/strategic-pursuits-account-executive-uki/) |
-| Software Engineer I | Remote | [View →](https://www.remotejobscan.com/job/24390/software-engineer-i/) |
-| Customer Support Specialist (EU) | Remote | [View →](https://www.remotejobscan.com/job/20321/customer-support-specialist-eu/) |
-| Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
-| Architect C ++架构师 | Remote | [View →](https://www.remotejobscan.com/job/19714/architect-c/) |
-| Wallet Operations (Singapore) 钱包运营（新加坡/马来西亚/香港） | Remote | [View →](https://www.remotejobscan.com/job/19715/wallet-operations-singapore/) |
-| Terminal Software Security Engineer 终端软件安全工程师 | Remote | [View →](https://www.remotejobscan.com/job/19712/terminal-software-security-engineer/) |
-| Blockchain Engineer (Asset Custody Direction) 区块链工程师（资产托管方向） | Remote | [View →](https://www.remotejobscan.com/job/19717/blockchain-engineer-asset-custody-direction/) |
-| Leader of the Safety Research Team 安全研发组Leader | Remote | [View →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
-| Compliance Analyst, AML Investigations | On-site | [View →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
-| Deputy General Counsel, Web3 Products | On-site | [View →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（96 companies）
+## 🏢 Companies Tracked（95 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -69,7 +68,6 @@
 | <img src="images/certik.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CertiK"> | <a href="https://www.certik.com/">CertiK</a> | [View jobs →](https://www.remotejobscan.com/?company=certik) |
 | <img src="images/chainalysis.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Chainalysis"> | <a href="https://www.chainalysis.com">Chainalysis</a> | [View jobs →](https://www.remotejobscan.com/?company=chainalysis) |
 | <img src="images/chainguard.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Chainguard"> | <a href="https://www.chainguard.dev">Chainguard</a> | [View jobs →](https://www.remotejobscan.com/?company=chainguard) |
-| <img src="images/circle.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Circle"> | <a href="https://www.circle.com/">Circle</a> | [View jobs →](https://www.remotejobscan.com/?company=circle) |
 | <img src="images/clickhouse.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="ClickHouse"> | <a href="https://clickhouse.com">ClickHouse</a> | [View jobs →](https://www.remotejobscan.com/?company=clickhouse) |
 | <img src="images/coder.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Coder"> | <a href="https://coder.com">Coder</a> | [View jobs →](https://www.remotejobscan.com/?company=coder) |
 | <img src="images/cohere.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cohere"> | <a href="https://cohere.com/">Cohere</a> | [View jobs →](https://www.remotejobscan.com/?company=cohere) |
@@ -153,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

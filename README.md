@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3761</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>3767</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,18 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 软件工程师，特权访问管理和代理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24419/software-engineer-privileged-access-management-and-proxies/) |
+| 特权访问管理及代理软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24420/software-engineer-privileged-access-management-and-proxies/) |
+| 高级解决方案架构师 - SEMEA和以色列 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24414/senior-manager-solution-architecture-semea-and-israel/) |
+| 西班牙解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24415/solutions-architect-spain/) |
+| 解决方案架构师 - 以色列 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24416/solutions-architect-israel/) |
+| 丹麦企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24411/enterprise-account-executive-denmark/) |
+| 瑞士和奥地利商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24410/commercial-account-executive-switzerland-and-austria/) |
+| 意大利商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24413/commercial-account-executive-italy/) |
+| 荷兰商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24409/commercial-account-executive-netherlands/) |
+| 瑞典商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24412/commercial-account-executive-sweden/) |
+| Head of Live Streaming Business 直播业务负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
+| TRUST & Travel Rule 工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24407/engineering-manager-trust-travel-rule/) |
 | 高级工程经理，Coinbase 商业部门 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24403/senior-engineering-manager-coinbase-business/) |
 | 企业广告解决方案客户成功经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24402/customer-success-manager-enterprise-ads-solutions/) |
 | 高级DevOps工程师，美国 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24401/senior-devops-engineer-united-states/) |
@@ -31,23 +43,11 @@
 | 数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24398/staff-data-engineer/) |
 | 销售工程师（德语） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24397/presales-engineer-german-speaker/) |
 | 高级客服代理（德语讲） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24394/senior-agent-customer-service-german-speaker/) |
-| 高级客服代理（荷兰语） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24393/senior-agent-customer-service-dutch-speaker/) |
-| 战略追求客户经理，UKI | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24392/strategic-pursuits-account-executive-uki/) |
-| 软件工程师I | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24390/software-engineer-i/) |
-| 欧盟客户支持专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20321/customer-support-specialist-eu/) |
-| Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
-| Architect C ++架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19714/architect-c/) |
-| Wallet Operations (Singapore) 钱包运营（新加坡/马来西亚/香港） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19715/wallet-operations-singapore/) |
-| Terminal Software Security Engineer 终端软件安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19712/terminal-software-security-engineer/) |
-| Blockchain Engineer (Asset Custody Direction) 区块链工程师（资产托管方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19717/blockchain-engineer-asset-custody-direction/) |
-| Leader of the Safety Research Team 安全研发组Leader | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
-| 合规分析师，反洗钱调查 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
-| Web3产品副总法律顾问 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 已收录公司（96 家）
+## 🏢 已收录公司（95 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
@@ -69,7 +69,6 @@
 | <img src="images/certik.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CertiK"> | <a href="https://www.certik.com/">CertiK</a> | [查看职位 →](https://www.remotejobscan.com/?company=certik) |
 | <img src="images/chainalysis.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Chainalysis"> | <a href="https://www.chainalysis.com">Chainalysis</a> | [查看职位 →](https://www.remotejobscan.com/?company=chainalysis) |
 | <img src="images/chainguard.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Chainguard"> | <a href="https://www.chainguard.dev">Chainguard</a> | [查看职位 →](https://www.remotejobscan.com/?company=chainguard) |
-| <img src="images/circle.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Circle"> | <a href="https://www.circle.com/">Circle</a> | [查看职位 →](https://www.remotejobscan.com/?company=circle) |
 | <img src="images/clickhouse.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="ClickHouse"> | <a href="https://clickhouse.com">ClickHouse</a> | [查看职位 →](https://www.remotejobscan.com/?company=clickhouse) |
 | <img src="images/coder.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Coder"> | <a href="https://coder.com">Coder</a> | [查看职位 →](https://www.remotejobscan.com/?company=coder) |
 | <img src="images/cohere.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cohere"> | <a href="https://cohere.com/">Cohere</a> | [查看职位 →](https://www.remotejobscan.com/?company=cohere) |
@@ -153,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
