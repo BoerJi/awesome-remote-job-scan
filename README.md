@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 身份数据科学家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24387/data-scientist-identity/) |
 | 高级产品设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/16542/senior-product-designer/) |
 | Web3高级产品设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/15330/senior-product-designer-web3/) |
 | 韩国销售策略与运营 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24386/sales-strategy-operations-korea/) |
@@ -41,7 +42,6 @@
 | 高级合规分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19221/senior-compliance-analyst/) |
 | 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | 产品营销经理，开发者全球市场 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
-| 高级佣金分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24352/sr-commission-analyst/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 05:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 05:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

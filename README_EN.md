@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Data Scientist, Identity | On-site | [View →](https://www.remotejobscan.com/job/24387/data-scientist-identity/) |
 | Senior Product Designer | On-site | [View →](https://www.remotejobscan.com/job/16542/senior-product-designer/) |
 | Senior Product Designer, Web3 | On-site | [View →](https://www.remotejobscan.com/job/15330/senior-product-designer-web3/) |
 | Sales Strategy & Operations - Korea | Hybrid | [View →](https://www.remotejobscan.com/job/24386/sales-strategy-operations-korea/) |
@@ -41,7 +42,6 @@
 | Senior Compliance Analyst | Remote | [View →](https://www.remotejobscan.com/job/19221/senior-compliance-analyst/) |
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | Product Marketing Manager, Developer GTM | On-site | [View →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
-| Sr. Commission Analyst | Remote | [View →](https://www.remotejobscan.com/job/24352/sr-commission-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 05:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 05:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
