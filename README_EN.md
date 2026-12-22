@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3765</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3761</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Engineering Manager, Coinbase Business | Remote | [View →](https://www.remotejobscan.com/job/24403/senior-engineering-manager-coinbase-business/) |
+| Customer Success Manager, Enterprise Ads Solutions | Hybrid | [View →](https://www.remotejobscan.com/job/24402/customer-success-manager-enterprise-ads-solutions/) |
 | Senior DevOps Engineer, United States | Hybrid | [View →](https://www.remotejobscan.com/job/24401/senior-devops-engineer-united-states/) |
 | Director of Cloud Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/24399/director-of-cloud-infrastructure/) |
 | Senior Site Reliability Engineer | Remote | [View →](https://www.remotejobscan.com/job/24400/senior-site-reliability-engineer/) |
@@ -41,7 +43,6 @@
 | Leader of the Safety Research Team 安全研发组Leader | Remote | [View →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
 | Compliance Analyst, AML Investigations | On-site | [View →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
 | Deputy General Counsel, Web3 Products | On-site | [View →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
-| Technology and Security Risk Director | On-site | [View →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

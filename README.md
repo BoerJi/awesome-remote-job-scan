@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3765</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3761</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级工程经理，Coinbase 商业部门 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24403/senior-engineering-manager-coinbase-business/) |
+| 企业广告解决方案客户成功经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24402/customer-success-manager-enterprise-ads-solutions/) |
 | 高级DevOps工程师，美国 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24401/senior-devops-engineer-united-states/) |
 | 云基础设施总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24399/director-of-cloud-infrastructure/) |
 | 高级站点可靠性工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24400/senior-site-reliability-engineer/) |
@@ -41,7 +43,6 @@
 | Leader of the Safety Research Team 安全研发组Leader | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
 | 合规分析师，反洗钱调查 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
 | Web3产品副总法律顾问 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
-| 技术与安全风险总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
