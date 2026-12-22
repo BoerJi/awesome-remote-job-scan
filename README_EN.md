@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3742</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3741</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Partner Sales Manager, DACH & Nordics | Remote | [View →](https://www.remotejobscan.com/job/24451/partner-sales-manager-dach-nordics/) |
+| IT Helpdesk Technician | Remote | [View →](https://www.remotejobscan.com/job/24449/it-helpdesk-technician/) |
+| Account Executive, Startups, Activations | Hybrid | [View →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
+| GRC Security Analyst | Remote | [View →](https://www.remotejobscan.com/job/24450/grc-security-analyst/) |
 | Technical Support Engineer (Inference) | On-site | [View →](https://www.remotejobscan.com/job/21054/technical-support-engineer-inference/) |
 | Fraud Ops Analyst | Remote | [View →](https://www.remotejobscan.com/job/24445/fraud-ops-analyst/) |
 | Senior Manager, Indirect Tax - Brazil and LATAM | On-site | [View →](https://www.remotejobscan.com/job/24444/senior-manager-indirect-tax-brazil-and-latam/) |
@@ -34,14 +38,10 @@
 | Director of Strategic Partnerships | Remote | [View →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
 | Director, New Business Sales North | Remote | [View →](https://www.remotejobscan.com/job/24424/director-new-business-sales-north/) |
 | Senior Software Engineer, Native Mobile | Remote | [View →](https://www.remotejobscan.com/job/24421/senior-software-engineer-native-mobile/) |
-| Corporate Development | Remote | [View →](https://www.remotejobscan.com/job/24422/corporate-development/) |
 | Software Engineer, Privileged Access Management and Proxies | Remote | [View →](https://www.remotejobscan.com/job/24419/software-engineer-privileged-access-management-and-proxies/) |
 | Senior Manager, Solution Architecture - SEMEA and Israel | Remote | [View →](https://www.remotejobscan.com/job/24414/senior-manager-solution-architecture-semea-and-israel/) |
 | Solutions Architect - Spain | Remote | [View →](https://www.remotejobscan.com/job/24415/solutions-architect-spain/) |
 | Solutions Architect - Israel | Remote | [View →](https://www.remotejobscan.com/job/24416/solutions-architect-israel/) |
-| Enterprise Account Executive - Denmark | Remote | [View →](https://www.remotejobscan.com/job/24411/enterprise-account-executive-denmark/) |
-| Commercial Account Executive - Switzerland and Austria | Remote | [View →](https://www.remotejobscan.com/job/24410/commercial-account-executive-switzerland-and-austria/) |
-| Commercial Account Executive - Italy | Remote | [View →](https://www.remotejobscan.com/job/24413/commercial-account-executive-italy/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 23:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 23:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

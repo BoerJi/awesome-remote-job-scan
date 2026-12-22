@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3742</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3741</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| DACH与北欧合作伙伴销售经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24451/partner-sales-manager-dach-nordics/) |
+| IT帮助台技术员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24449/it-helpdesk-technician/) |
+| 初创企业激活业务发展经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
+| GRC安全分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24450/grc-security-analyst/) |
 | 推理技术支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21054/technical-support-engineer-inference/) |
 | 欺诈运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24445/fraud-ops-analyst/) |
 | 巴西及拉丁美洲间接税高级经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24444/senior-manager-indirect-tax-brazil-and-latam/) |
@@ -34,15 +38,11 @@
 | 战略合作伙伴总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
 | 新业务销售北区总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24424/director-new-business-sales-north/) |
 | 高级原生移动软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24421/senior-software-engineer-native-mobile/) |
-| 企业发展 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24422/corporate-development/) |
 | 软件工程师，特权访问管理和代理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24419/software-engineer-privileged-access-management-and-proxies/) |
 | 特权访问管理及代理软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24420/software-engineer-privileged-access-management-and-proxies/) |
 | 高级解决方案架构师 - SEMEA和以色列 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24414/senior-manager-solution-architecture-semea-and-israel/) |
 | 西班牙解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24415/solutions-architect-spain/) |
 | 解决方案架构师 - 以色列 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24416/solutions-architect-israel/) |
-| 丹麦企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24411/enterprise-account-executive-denmark/) |
-| 瑞士和奥地利商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24410/commercial-account-executive-switzerland-and-austria/) |
-| 意大利商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24413/commercial-account-executive-italy/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 23:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 23:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
