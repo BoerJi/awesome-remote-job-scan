@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3764</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3766</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,14 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Wallet Operations (Singapore) 钱包运营（新加坡/马来西亚/香港） | Remote | [View →](https://www.remotejobscan.com/job/19715/wallet-operations-singapore/) |
+| Terminal Software Security Engineer 终端软件安全工程师 | Remote | [View →](https://www.remotejobscan.com/job/19712/terminal-software-security-engineer/) |
+| Blockchain Engineer (Asset Custody Direction) 区块链工程师（资产托管方向） | Remote | [View →](https://www.remotejobscan.com/job/19717/blockchain-engineer-asset-custody-direction/) |
+| Leader of the Safety Research Team 安全研发组Leader | Remote | [View →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
+| Compliance Analyst, AML Investigations | On-site | [View →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
+| Deputy General Counsel, Web3 Products | On-site | [View →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
+| Technology and Security Risk Director | On-site | [View →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
+| Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
 | Sales Manager, Mid-Market | Hybrid | [View →](https://www.remotejobscan.com/job/24388/sales-manager-mid-market/) |
 | Data Scientist, Identity | On-site | [View →](https://www.remotejobscan.com/job/24387/data-scientist-identity/) |
 | Senior Product Designer | On-site | [View →](https://www.remotejobscan.com/job/16542/senior-product-designer/) |
@@ -33,15 +41,6 @@
 | Principal Product Manager, AI Software Factory | Remote | [View →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
 | DevOps Engineer (Observability) | Remote | [View →](https://www.remotejobscan.com/job/24365/devops-engineer-observability/) |
 | People Operations Associate Generalist | Remote | [View →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
-| Performance Marketing Manager, PLG | Remote | [View →](https://www.remotejobscan.com/job/24364/performance-marketing-manager-plg/) |
-| Marketing Data Lead | Remote | [View →](https://www.remotejobscan.com/job/24361/marketing-data-lead/) |
-| GTM Data Lead | Remote | [View →](https://www.remotejobscan.com/job/24362/gtm-data-lead/) |
-| Sr. Staff Technical Architect, Unified Trading | Remote | [View →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
-| Accounts Payable Senior Manager — Invoices | Hybrid | [View →](https://www.remotejobscan.com/job/24356/accounts-payable-senior-manager-invoices/) |
-| Commercial New Business Account Executive (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/24358/commercial-new-business-account-executive-emea/) |
-| Product Manager, Agentic Observability | Hybrid | [View →](https://www.remotejobscan.com/job/14006/product-manager-agentic-observability/) |
-| Senior Compliance Analyst | Remote | [View →](https://www.remotejobscan.com/job/19221/senior-compliance-analyst/) |
-| Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 08:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 08:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

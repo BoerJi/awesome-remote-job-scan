@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3764</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3766</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,14 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Wallet Operations (Singapore) 钱包运营（新加坡/马来西亚/香港） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19715/wallet-operations-singapore/) |
+| Terminal Software Security Engineer 终端软件安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19712/terminal-software-security-engineer/) |
+| Blockchain Engineer (Asset Custody Direction) 区块链工程师（资产托管方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19717/blockchain-engineer-asset-custody-direction/) |
+| Leader of the Safety Research Team 安全研发组Leader | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
+| 合规分析师，反洗钱调查 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
+| Web3产品副总法律顾问 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
+| 技术与安全风险总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
+| 人才获取合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
 | 中市场销售经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24388/sales-manager-mid-market/) |
 | 身份数据科学家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24387/data-scientist-identity/) |
 | 高级产品设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/16542/senior-product-designer/) |
@@ -33,15 +41,6 @@
 | AI软件工厂首席产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
 | DevOps工程师（可观测性） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24365/devops-engineer-observability/) |
 | 人力资源运营专员-通用 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24279/people-operations-associate-generalist/) |
-| 绩效营销经理，PLG | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24364/performance-marketing-manager-plg/) |
-| 营销数据主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24361/marketing-data-lead/) |
-| GTM数据负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24362/gtm-data-lead/) |
-| 高级资深技术架构师，统一交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/14033/sr-staff-technical-architect-unified-trading/) |
-| 应付账款高级经理 — 发票 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24356/accounts-payable-senior-manager-invoices/) |
-| EMEA商业新业务客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24358/commercial-new-business-account-executive-emea/) |
-| 产品经理，自主可观察性 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/14006/product-manager-agentic-observability/) |
-| 高级合规分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19221/senior-compliance-analyst/) |
-| 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 08:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 08:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
