@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>3767</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3768</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Director of Strategic Partnerships | Remote | [View →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
+| Director, New Business Sales North | Remote | [View →](https://www.remotejobscan.com/job/24424/director-new-business-sales-north/) |
+| Senior Software Engineer, Native Mobile | Remote | [View →](https://www.remotejobscan.com/job/24421/senior-software-engineer-native-mobile/) |
+| Corporate Development | Remote | [View →](https://www.remotejobscan.com/job/24422/corporate-development/) |
 | Software Engineer, Privileged Access Management and Proxies | Remote | [View →](https://www.remotejobscan.com/job/24419/software-engineer-privileged-access-management-and-proxies/) |
 | Senior Manager, Solution Architecture - SEMEA and Israel | Remote | [View →](https://www.remotejobscan.com/job/24414/senior-manager-solution-architecture-semea-and-israel/) |
 | Solutions Architect - Spain | Remote | [View →](https://www.remotejobscan.com/job/24415/solutions-architect-spain/) |
@@ -38,15 +42,11 @@
 | Customer Success Manager, Enterprise Ads Solutions | Hybrid | [View →](https://www.remotejobscan.com/job/24402/customer-success-manager-enterprise-ads-solutions/) |
 | Senior DevOps Engineer, United States | Hybrid | [View →](https://www.remotejobscan.com/job/24401/senior-devops-engineer-united-states/) |
 | Director of Cloud Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/24399/director-of-cloud-infrastructure/) |
-| Senior Site Reliability Engineer | Remote | [View →](https://www.remotejobscan.com/job/24400/senior-site-reliability-engineer/) |
-| Staff Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/24398/staff-data-engineer/) |
-| Presales Engineer (German speaker) | Remote | [View →](https://www.remotejobscan.com/job/24397/presales-engineer-german-speaker/) |
-| Senior Agent, Customer Service (German Speaker) | On-site | [View →](https://www.remotejobscan.com/job/24394/senior-agent-customer-service-german-speaker/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（95 companies）
+## 🏢 Companies Tracked（96 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -68,6 +68,7 @@
 | <img src="images/certik.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CertiK"> | <a href="https://www.certik.com/">CertiK</a> | [View jobs →](https://www.remotejobscan.com/?company=certik) |
 | <img src="images/chainalysis.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Chainalysis"> | <a href="https://www.chainalysis.com">Chainalysis</a> | [View jobs →](https://www.remotejobscan.com/?company=chainalysis) |
 | <img src="images/chainguard.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Chainguard"> | <a href="https://www.chainguard.dev">Chainguard</a> | [View jobs →](https://www.remotejobscan.com/?company=chainguard) |
+| <img src="images/circle.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Circle"> | <a href="https://www.circle.com/">Circle</a> | [View jobs →](https://www.remotejobscan.com/?company=circle) |
 | <img src="images/clickhouse.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="ClickHouse"> | <a href="https://clickhouse.com">ClickHouse</a> | [View jobs →](https://www.remotejobscan.com/?company=clickhouse) |
 | <img src="images/coder.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Coder"> | <a href="https://coder.com">Coder</a> | [View jobs →](https://www.remotejobscan.com/?company=coder) |
 | <img src="images/cohere.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cohere"> | <a href="https://cohere.com/">Cohere</a> | [View jobs →](https://www.remotejobscan.com/?company=cohere) |
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
