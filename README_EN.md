@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3768</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3760</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Research Program Manager & Partnerships, RL Capabilities | Hybrid | [View →](https://www.remotejobscan.com/job/24430/research-program-manager-partnerships-rl-capabilities/) |
 | Director of Strategic Partnerships | Remote | [View →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
 | Director, New Business Sales North | Remote | [View →](https://www.remotejobscan.com/job/24424/director-new-business-sales-north/) |
 | Senior Software Engineer, Native Mobile | Remote | [View →](https://www.remotejobscan.com/job/24421/senior-software-engineer-native-mobile/) |
@@ -41,7 +42,6 @@
 | Senior Engineering Manager, Coinbase Business | Remote | [View →](https://www.remotejobscan.com/job/24403/senior-engineering-manager-coinbase-business/) |
 | Customer Success Manager, Enterprise Ads Solutions | Hybrid | [View →](https://www.remotejobscan.com/job/24402/customer-success-manager-enterprise-ads-solutions/) |
 | Senior DevOps Engineer, United States | Hybrid | [View →](https://www.remotejobscan.com/job/24401/senior-devops-engineer-united-states/) |
-| Director of Cloud Infrastructure | Remote | [View →](https://www.remotejobscan.com/job/24399/director-of-cloud-infrastructure/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
