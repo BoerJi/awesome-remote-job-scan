@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3751</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3745</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 欺诈运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24445/fraud-ops-analyst/) |
+| 巴西及拉丁美洲间接税高级经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24444/senior-manager-indirect-tax-brazil-and-latam/) |
+| 高级网络工程师 - IT运维工程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24439/staff-network-engineer-it-ops-engineering/) |
 | 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 | 研究项目经理与合作伙伴关系、强化学习能力 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24430/research-program-manager-partnerships-rl-capabilities/) |
 | 战略合作伙伴总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
@@ -40,9 +43,6 @@
 | 荷兰商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24409/commercial-account-executive-netherlands/) |
 | 瑞典商业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24412/commercial-account-executive-sweden/) |
 | Head of Live Streaming Business 直播业务负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/23664/head-of-live-streaming-business/) |
-| TRUST & Travel Rule 工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24407/engineering-manager-trust-travel-rule/) |
-| 高级工程经理，Coinbase 商业部门 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24403/senior-engineering-manager-coinbase-business/) |
-| 企业广告解决方案客户成功经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24402/customer-success-manager-enterprise-ads-solutions/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
