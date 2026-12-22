@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3765</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3762</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
 | Architect C ++架构师 | Remote | [View →](https://www.remotejobscan.com/job/19714/architect-c/) |
 | Wallet Operations (Singapore) 钱包运营（新加坡/马来西亚/香港） | Remote | [View →](https://www.remotejobscan.com/job/19715/wallet-operations-singapore/) |
 | Terminal Software Security Engineer 终端软件安全工程师 | Remote | [View →](https://www.remotejobscan.com/job/19712/terminal-software-security-engineer/) |
@@ -40,7 +41,6 @@
 | Senior Threat Intelligence Platform Engineer | Remote | [View →](https://www.remotejobscan.com/job/24385/senior-threat-intelligence-platform-engineer/) |
 | GTM Strategy & Operations, Commercial | Hybrid | [View →](https://www.remotejobscan.com/job/24383/gtm-strategy-operations-commercial/) |
 | Principal Product Manager, AI Software Factory | Remote | [View →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
-| DevOps Engineer (Observability) | Remote | [View →](https://www.remotejobscan.com/job/24365/devops-engineer-observability/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
