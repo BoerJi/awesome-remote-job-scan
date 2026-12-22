@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3761</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3759</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 软件工程师I | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24390/software-engineer-i/) |
+| 欧盟客户支持专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20321/customer-support-specialist-eu/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
 | Architect C ++架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19714/architect-c/) |
 | Wallet Operations (Singapore) 钱包运营（新加坡/马来西亚/香港） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19715/wallet-operations-singapore/) |
@@ -39,8 +41,6 @@
 | Web3高级产品设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/15330/senior-product-designer-web3/) |
 | 韩国销售策略与运营 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24386/sales-strategy-operations-korea/) |
 | 高级威胁情报平台工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24385/senior-threat-intelligence-platform-engineer/) |
-| GTM战略与运营，商业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24383/gtm-strategy-operations-commercial/) |
-| AI软件工厂首席产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 11:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 11:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

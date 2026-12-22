@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3761</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3759</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Software Engineer I | Remote | [View →](https://www.remotejobscan.com/job/24390/software-engineer-i/) |
+| Customer Support Specialist (EU) | Remote | [View →](https://www.remotejobscan.com/job/20321/customer-support-specialist-eu/) |
 | Senior Trading Product Manager 资深交易产品经理（统一账户） | Remote | [View →](https://www.remotejobscan.com/job/24074/senior-trading-product-manager/) |
 | Architect C ++架构师 | Remote | [View →](https://www.remotejobscan.com/job/19714/architect-c/) |
 | Wallet Operations (Singapore) 钱包运营（新加坡/马来西亚/香港） | Remote | [View →](https://www.remotejobscan.com/job/19715/wallet-operations-singapore/) |
@@ -39,8 +41,6 @@
 | Senior Product Designer, Web3 | On-site | [View →](https://www.remotejobscan.com/job/15330/senior-product-designer-web3/) |
 | Sales Strategy & Operations - Korea | Hybrid | [View →](https://www.remotejobscan.com/job/24386/sales-strategy-operations-korea/) |
 | Senior Threat Intelligence Platform Engineer | Remote | [View →](https://www.remotejobscan.com/job/24385/senior-threat-intelligence-platform-engineer/) |
-| GTM Strategy & Operations, Commercial | Hybrid | [View →](https://www.remotejobscan.com/job/24383/gtm-strategy-operations-commercial/) |
-| Principal Product Manager, AI Software Factory | Remote | [View →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
