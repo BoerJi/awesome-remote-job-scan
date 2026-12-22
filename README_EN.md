@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3770</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3773</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Product Designer | On-site | [View →](https://www.remotejobscan.com/job/16542/senior-product-designer/) |
+| Senior Product Designer, Web3 | On-site | [View →](https://www.remotejobscan.com/job/15330/senior-product-designer-web3/) |
+| Sales Strategy & Operations - Korea | Hybrid | [View →](https://www.remotejobscan.com/job/24386/sales-strategy-operations-korea/) |
 | Senior Threat Intelligence Platform Engineer | Remote | [View →](https://www.remotejobscan.com/job/24385/senior-threat-intelligence-platform-engineer/) |
 | GTM Strategy & Operations, Commercial | Hybrid | [View →](https://www.remotejobscan.com/job/24383/gtm-strategy-operations-commercial/) |
 | Principal Product Manager, AI Software Factory | Remote | [View →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
@@ -39,10 +42,6 @@
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | Product Marketing Manager, Developer GTM | On-site | [View →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
 | Sr. Commission Analyst | Remote | [View →](https://www.remotejobscan.com/job/24352/sr-commission-analyst/) |
-| Engineering Director | Remote | [View →](https://www.remotejobscan.com/job/24349/engineering-director/) |
-| Enterprise Account Manager (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/24350/enterprise-account-manager-emea/) |
-| Staff Product Manager, Secrets Manager | Remote | [View →](https://www.remotejobscan.com/job/24347/staff-product-manager-secrets-manager/) |
-| Senior Specialist, Events - 6 Month Contract | Remote | [View →](https://www.remotejobscan.com/job/24346/senior-specialist-events-6-month-contract/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 03:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 03:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

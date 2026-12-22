@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3770</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3773</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级产品设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/16542/senior-product-designer/) |
+| Web3高级产品设计师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/15330/senior-product-designer-web3/) |
+| 韩国销售策略与运营 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24386/sales-strategy-operations-korea/) |
 | 高级威胁情报平台工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24385/senior-threat-intelligence-platform-engineer/) |
 | GTM战略与运营，商业 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24383/gtm-strategy-operations-commercial/) |
 | AI软件工厂首席产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24381/principal-product-manager-ai-software-factory/) |
@@ -39,10 +42,6 @@
 | 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | 产品营销经理，开发者全球市场 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
 | 高级佣金分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24352/sr-commission-analyst/) |
-| 工程总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24349/engineering-director/) |
-| 企业客户经理（欧洲、中东、非洲） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24350/enterprise-account-manager-emea/) |
-| 高级产品经理，密钥管理器 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24347/staff-product-manager-secrets-manager/) |
-| 高级活动专家 - 6个月合同 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24346/senior-specialist-events-6-month-contract/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 03:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-22 03:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
