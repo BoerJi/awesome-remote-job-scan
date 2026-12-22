@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3771</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3764</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Sales Manager, Mid-Market | Hybrid | [View →](https://www.remotejobscan.com/job/24388/sales-manager-mid-market/) |
 | Data Scientist, Identity | On-site | [View →](https://www.remotejobscan.com/job/24387/data-scientist-identity/) |
 | Senior Product Designer | On-site | [View →](https://www.remotejobscan.com/job/16542/senior-product-designer/) |
 | Senior Product Designer, Web3 | On-site | [View →](https://www.remotejobscan.com/job/15330/senior-product-designer-web3/) |
@@ -41,7 +42,6 @@
 | Product Manager, Agentic Observability | Hybrid | [View →](https://www.remotejobscan.com/job/14006/product-manager-agentic-observability/) |
 | Senior Compliance Analyst | Remote | [View →](https://www.remotejobscan.com/job/19221/senior-compliance-analyst/) |
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
-| Product Marketing Manager, Developer GTM | On-site | [View →](https://www.remotejobscan.com/job/24351/product-marketing-manager-developer-gtm/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 07:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-22 07:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
