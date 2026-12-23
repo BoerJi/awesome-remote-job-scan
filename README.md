@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3733</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3740</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,15 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Leader of the Safety Research Team 安全研发组Leader | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
+| Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24462/customer-experience-specialist-social-media-customer-complaints-mandarin-speaking/) |
+| Customer Experience Specialist, Account & Compliance (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24459/customer-experience-specialist-account-compliance-mandarin-speaking/) |
+| Customer Experience Specialist, Comprehensive Service (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24460/customer-experience-specialist-comprehensive-service-mandarin-speaking/) |
+| Customer Experience Specialist, Web3, Trading & Escalation (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24463/customer-experience-specialist-web3-trading-escalation-mandarin-speaking/) |
+| Web3产品副总法律顾问 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
+| 技术与安全风险总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
+| 反洗钱合规分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
+| 人才获取合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
 | 亚太区AI转型负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24458/head-of-ai-transformation-apac/) |
 | Rust开发者，交易所操作系统交易引擎 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
 | 全球税务业务合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20229/global-tax-business-partner/) |
@@ -34,15 +43,6 @@
 | 初创企业激活业务发展经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
 | GRC安全分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24450/grc-security-analyst/) |
 | 推理技术支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/21054/technical-support-engineer-inference/) |
-| 欺诈运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24445/fraud-ops-analyst/) |
-| 巴西及拉丁美洲间接税高级经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24444/senior-manager-indirect-tax-brazil-and-latam/) |
-| 高级网络工程师 - IT运维工程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24439/staff-network-engineer-it-ops-engineering/) |
-| 联盟生态系统支持项目经理（合同工） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24442/program-manager-affiliate-ecosystem-support-contract/) |
-| 隶属关系委员会支持专员（合同工） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24441/committee-support-specialist-affiliations-committee-contract/) |
-| 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
-| 研究项目经理与合作伙伴关系、强化学习能力 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24430/research-program-manager-partnerships-rl-capabilities/) |
-| 战略合作伙伴总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
-| 新业务销售北区总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24424/director-new-business-sales-north/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 07:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 07:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
