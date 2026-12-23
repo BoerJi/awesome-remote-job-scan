@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3732</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3731</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,8 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Institutional Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | 生命周期营销总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24464/director-of-lifecycle-marketing/) |
-| Leader of the Safety Research Team 安全研发组Leader | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
 | Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24462/customer-experience-specialist-social-media-customer-complaints-mandarin-speaking/) |
 | Customer Experience Specialist, Account & Compliance (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24459/customer-experience-specialist-account-compliance-mandarin-speaking/) |
 | Customer Experience Specialist, Comprehensive Service (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24460/customer-experience-specialist-comprehensive-service-mandarin-speaking/) |
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
