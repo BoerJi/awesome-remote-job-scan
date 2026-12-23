@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3711</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3710</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| [合同] 财务系统专家/主管（Pigment） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
+| 产品营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24495/product-marketing-lead/) |
+| 大西洋中部战略客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24492/strategic-account-executive-mid-atlantic/) |
+| 加拿大企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24491/enterprise-account-executive-canada/) |
+| AEO和SEO经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24489/aeo-and-seo-manager/) |
 | 站点可靠性工程师 II | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24486/site-reliability-engineer-ii/) |
 | 企业事务活动高级助理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
 | 客户服务专员（VIP） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
@@ -37,11 +42,6 @@
 | 交易服务副总裁/高级工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6834/vp-senior-engineering-director-trading-services/) |
 | 高级云安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24472/senior-cloud-security-engineer/) |
 | 联邦客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24471/account-executive-federal/) |
-| 日本广告解决方案客户合作伙伴 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24470/client-partner-ads-solutions-japan/) |
-| 数字销售代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24468/digital-sales-representative/) |
-| Blockchain wallet iOS development engineer 区块链钱包 iOS 开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19448/blockchain-wallet-ios-development-engineer-ios/) |
-| Leader of the Safety Research Team 安全研发组Leader | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
-| DevSecOps 专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24467/devsecops/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 20:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 20:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
