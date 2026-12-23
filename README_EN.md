@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3723</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3722</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,13 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Customer Service Specialist (VIP) | Remote | [View →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
+| CS Specialist - Risk and Compliance | Remote | [View →](https://www.remotejobscan.com/job/19244/cs-specialist-risk-and-compliance/) |
+| Account Executive - APAC | Remote | [View →](https://www.remotejobscan.com/job/24480/account-executive-apac/) |
+| Field Marketing Manager, APAC | Hybrid | [View →](https://www.remotejobscan.com/job/24477/field-marketing-manager-apac/) |
+| Sales Enablement, EMEA | On-site | [View →](https://www.remotejobscan.com/job/24475/sales-enablement-emea/) |
+| Staff Product Manager, Social Support | Remote | [View →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
+| Senior Field Marketing Manager, EMEA & UK | Hybrid | [View →](https://www.remotejobscan.com/job/24476/senior-field-marketing-manager-emea-uk/) |
 | Staff Backend Engineer (Go), Async | Remote | [View →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
 | Engineering Manager, Trigger and Catalogue | Remote | [View →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
 | VP/ Senior Engineering Director, Trading Services | On-site | [View →](https://www.remotejobscan.com/job/6834/vp-senior-engineering-director-trading-services/) |
@@ -36,13 +43,6 @@
 | Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | Director of Lifecycle Marketing | Remote | [View →](https://www.remotejobscan.com/job/24464/director-of-lifecycle-marketing/) |
 | Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24462/customer-experience-specialist-social-media-customer-complaints-mandarin-speaking/) |
-| Customer Experience Specialist, Account & Compliance (Mandarin Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24459/customer-experience-specialist-account-compliance-mandarin-speaking/) |
-| Customer Experience Specialist, Comprehensive Service (Mandarin Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24460/customer-experience-specialist-comprehensive-service-mandarin-speaking/) |
-| Customer Experience Specialist, Web3, Trading & Escalation (Mandarin Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24463/customer-experience-specialist-web3-trading-escalation-mandarin-speaking/) |
-| Deputy General Counsel, Web3 Products | On-site | [View →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
-| Technology and Security Risk Director | On-site | [View →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
-| Compliance Analyst, AML Investigations | On-site | [View →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
-| Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

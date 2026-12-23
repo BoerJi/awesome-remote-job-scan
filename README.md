@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3723</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3722</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,13 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 客户服务专员（VIP） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
+| 风险与合规客户专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19244/cs-specialist-risk-and-compliance/) |
+| 亚太区客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24480/account-executive-apac/) |
+| 亚太区现场营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24477/field-marketing-manager-apac/) |
+| 大中华区销售赋能 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24475/sales-enablement-emea/) |
+| 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
+| 大中华区高级现场营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24476/senior-field-marketing-manager-emea-uk/) |
 | 高级后端工程师（Go），异步团队 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
 | 触发和目录工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
 | 交易服务副总裁/高级工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6834/vp-senior-engineering-director-trading-services/) |
@@ -36,13 +43,6 @@
 | Institutional Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | 生命周期营销总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24464/director-of-lifecycle-marketing/) |
 | Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24462/customer-experience-specialist-social-media-customer-complaints-mandarin-speaking/) |
-| Customer Experience Specialist, Account & Compliance (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24459/customer-experience-specialist-account-compliance-mandarin-speaking/) |
-| Customer Experience Specialist, Comprehensive Service (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24460/customer-experience-specialist-comprehensive-service-mandarin-speaking/) |
-| Customer Experience Specialist, Web3, Trading & Escalation (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24463/customer-experience-specialist-web3-trading-escalation-mandarin-speaking/) |
-| Web3产品副总法律顾问 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18206/deputy-general-counsel-web3-products/) |
-| 技术与安全风险总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
-| 反洗钱合规分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
-| 人才获取合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 17:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 17:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
