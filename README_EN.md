@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3722</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3709</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Associate, Corporate Affairs Events | Hybrid | [View →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
 | Customer Service Specialist (VIP) | Remote | [View →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
 | CS Specialist - Risk and Compliance | Remote | [View →](https://www.remotejobscan.com/job/19244/cs-specialist-risk-and-compliance/) |
 | Account Executive - APAC | Remote | [View →](https://www.remotejobscan.com/job/24480/account-executive-apac/) |
@@ -42,7 +43,6 @@
 | DevSecOps 专家 | Remote | [View →](https://www.remotejobscan.com/job/24467/devsecops/) |
 | Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | Director of Lifecycle Marketing | Remote | [View →](https://www.remotejobscan.com/job/24464/director-of-lifecycle-marketing/) |
-| Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24462/customer-experience-specialist-social-media-customer-complaints-mandarin-speaking/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

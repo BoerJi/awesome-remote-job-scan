@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3722</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3709</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 企业事务活动高级助理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
 | 客户服务专员（VIP） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
 | 风险与合规客户专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19244/cs-specialist-risk-and-compliance/) |
 | 亚太区客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24480/account-executive-apac/) |
@@ -42,7 +43,6 @@
 | DevSecOps 专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24467/devsecops/) |
 | Institutional Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | 生命周期营销总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24464/director-of-lifecycle-marketing/) |
-| Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24462/customer-experience-specialist-social-media-customer-complaints-mandarin-speaking/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 18:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 18:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
