@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3709</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3711</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 站点可靠性工程师 II | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24486/site-reliability-engineer-ii/) |
 | 企业事务活动高级助理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
 | 客户服务专员（VIP） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
 | 风险与合规客户专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19244/cs-specialist-risk-and-compliance/) |
@@ -41,8 +42,6 @@
 | Blockchain wallet iOS development engineer 区块链钱包 iOS 开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19448/blockchain-wallet-ios-development-engineer-ios/) |
 | Leader of the Safety Research Team 安全研发组Leader | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
 | DevSecOps 专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24467/devsecops/) |
-| Institutional Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
-| 生命周期营销总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24464/director-of-lifecycle-marketing/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 19:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 19:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
