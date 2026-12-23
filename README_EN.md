@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3732</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3733</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Director of Lifecycle Marketing | Remote | [View →](https://www.remotejobscan.com/job/24464/director-of-lifecycle-marketing/) |
 | Leader of the Safety Research Team 安全研发组Leader | Remote | [View →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
 | Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24462/customer-experience-specialist-social-media-customer-complaints-mandarin-speaking/) |
 | Customer Experience Specialist, Account & Compliance (Mandarin Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24459/customer-experience-specialist-account-compliance-mandarin-speaking/) |
@@ -42,7 +43,6 @@
 | IT Helpdesk Technician | Remote | [View →](https://www.remotejobscan.com/job/24449/it-helpdesk-technician/) |
 | Account Executive, Startups, Activations | Hybrid | [View →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
 | GRC Security Analyst | Remote | [View →](https://www.remotejobscan.com/job/24450/grc-security-analyst/) |
-| Technical Support Engineer (Inference) | On-site | [View →](https://www.remotejobscan.com/job/21054/technical-support-engineer-inference/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
