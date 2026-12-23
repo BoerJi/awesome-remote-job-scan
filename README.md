@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3733</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3735</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Rust开发者，交易所操作系统交易引擎 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
+| 全球税务业务合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20229/global-tax-business-partner/) |
+| 软件工程师（L3） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24452/software-engineer-l3/) |
 | 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | 企业发展 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24422/corporate-development/) |
 | DACH与北欧合作伙伴销售经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24451/partner-sales-manager-dach-nordics/) |
@@ -40,9 +43,6 @@
 | 战略合作伙伴总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
 | 新业务销售北区总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24424/director-new-business-sales-north/) |
 | 高级原生移动软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24421/senior-software-engineer-native-mobile/) |
-| 软件工程师，特权访问管理和代理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24419/software-engineer-privileged-access-management-and-proxies/) |
-| 特权访问管理及代理软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24420/software-engineer-privileged-access-management-and-proxies/) |
-| 高级解决方案架构师 - SEMEA和以色列 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24414/senior-manager-solution-architecture-semea-and-israel/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 04:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 04:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

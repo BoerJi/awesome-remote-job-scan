@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3733</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3735</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Rust Developer, Exchange OS Trading Engine | On-site | [View →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
+| Global Tax Business Partner | On-site | [View →](https://www.remotejobscan.com/job/20229/global-tax-business-partner/) |
+| Software Engineer (L3) | Remote | [View →](https://www.remotejobscan.com/job/24452/software-engineer-l3/) |
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | Corporate Development | Remote | [View →](https://www.remotejobscan.com/job/24422/corporate-development/) |
 | Partner Sales Manager, DACH & Nordics | Remote | [View →](https://www.remotejobscan.com/job/24451/partner-sales-manager-dach-nordics/) |
@@ -40,8 +43,6 @@
 | Director of Strategic Partnerships | Remote | [View →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
 | Director, New Business Sales North | Remote | [View →](https://www.remotejobscan.com/job/24424/director-new-business-sales-north/) |
 | Senior Software Engineer, Native Mobile | Remote | [View →](https://www.remotejobscan.com/job/24421/senior-software-engineer-native-mobile/) |
-| Software Engineer, Privileged Access Management and Proxies | Remote | [View →](https://www.remotejobscan.com/job/24419/software-engineer-privileged-access-management-and-proxies/) |
-| Senior Manager, Solution Architecture - SEMEA and Israel | Remote | [View →](https://www.remotejobscan.com/job/24414/senior-manager-solution-architecture-semea-and-israel/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 04:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 04:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
