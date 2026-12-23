@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3731</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3729</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Client Partner, Ads Solutions - Japan | Hybrid | [View →](https://www.remotejobscan.com/job/24470/client-partner-ads-solutions-japan/) |
 | Digital Sales Representative | Remote | [View →](https://www.remotejobscan.com/job/24468/digital-sales-representative/) |
 | Blockchain wallet iOS development engineer 区块链钱包 iOS 开发工程师 | Remote | [View →](https://www.remotejobscan.com/job/19448/blockchain-wallet-ios-development-engineer-ios/) |
 | Leader of the Safety Research Team 安全研发组Leader | Remote | [View →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
@@ -42,7 +43,6 @@
 | Global Tax Business Partner | On-site | [View →](https://www.remotejobscan.com/job/20229/global-tax-business-partner/) |
 | Software Engineer (L3) | Remote | [View →](https://www.remotejobscan.com/job/24452/software-engineer-l3/) |
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
-| Corporate Development | Remote | [View →](https://www.remotejobscan.com/job/24422/corporate-development/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
