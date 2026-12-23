@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3710</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3708</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Manager, Support Engineering (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
 | [CONTRACT] Finance Systems Specialist/Lead (Pigment) | Remote | [View →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
 | Product Marketing Lead | Remote | [View →](https://www.remotejobscan.com/job/24495/product-marketing-lead/) |
 | Strategic Account Executive - Mid Atlantic | Remote | [View →](https://www.remotejobscan.com/job/24492/strategic-account-executive-mid-atlantic/) |
@@ -41,7 +42,6 @@
 | Engineering Manager, Trigger and Catalogue | Remote | [View →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
 | VP/ Senior Engineering Director, Trading Services | On-site | [View →](https://www.remotejobscan.com/job/6834/vp-senior-engineering-director-trading-services/) |
 | Senior Cloud Security Engineer | Remote | [View →](https://www.remotejobscan.com/job/24472/senior-cloud-security-engineer/) |
-| Account Executive, Federal | Remote | [View →](https://www.remotejobscan.com/job/24471/account-executive-federal/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

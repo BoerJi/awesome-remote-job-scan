@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3710</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3708</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| EMEA支持工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
 | [合同] 财务系统专家/主管（Pigment） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
 | 产品营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24495/product-marketing-lead/) |
 | 大西洋中部战略客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24492/strategic-account-executive-mid-atlantic/) |
@@ -41,7 +42,6 @@
 | 触发和目录工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
 | 交易服务副总裁/高级工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6834/vp-senior-engineering-director-trading-services/) |
 | 高级云安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24472/senior-cloud-security-engineer/) |
-| 联邦客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24471/account-executive-federal/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
