@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3708</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3704</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Technical Intelligence Analyst, Data | Hybrid | [View →](https://www.remotejobscan.com/job/24501/technical-intelligence-analyst-data/) |
 | Manager, Support Engineering (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
 | [CONTRACT] Finance Systems Specialist/Lead (Pigment) | Remote | [View →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
 | Product Marketing Lead | Remote | [View →](https://www.remotejobscan.com/job/24495/product-marketing-lead/) |
@@ -36,12 +37,11 @@
 | Account Executive - APAC | Remote | [View →](https://www.remotejobscan.com/job/24480/account-executive-apac/) |
 | Field Marketing Manager, APAC | Hybrid | [View →](https://www.remotejobscan.com/job/24477/field-marketing-manager-apac/) |
 | Sales Enablement, EMEA | On-site | [View →](https://www.remotejobscan.com/job/24475/sales-enablement-emea/) |
+| Account Executive - UK/Europe | Remote | [View →](https://www.remotejobscan.com/job/24481/account-executive-ukeurope/) |
 | Staff Product Manager, Social Support | Remote | [View →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 | Senior Field Marketing Manager, EMEA & UK | Hybrid | [View →](https://www.remotejobscan.com/job/24476/senior-field-marketing-manager-emea-uk/) |
 | Staff Backend Engineer (Go), Async | Remote | [View →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
 | Engineering Manager, Trigger and Catalogue | Remote | [View →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
-| VP/ Senior Engineering Director, Trading Services | On-site | [View →](https://www.remotejobscan.com/job/6834/vp-senior-engineering-director-trading-services/) |
-| Senior Cloud Security Engineer | Remote | [View →](https://www.remotejobscan.com/job/24472/senior-cloud-security-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

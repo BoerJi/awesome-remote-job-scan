@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3708</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3704</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 数据技术情报分析师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24501/technical-intelligence-analyst-data/) |
 | EMEA支持工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
 | [合同] 财务系统专家/主管（Pigment） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
 | 产品营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24495/product-marketing-lead/) |
@@ -36,12 +37,11 @@
 | 亚太区客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24480/account-executive-apac/) |
 | 亚太区现场营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24477/field-marketing-manager-apac/) |
 | 大中华区销售赋能 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24475/sales-enablement-emea/) |
+| 英国/欧洲客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24481/account-executive-ukeurope/) |
 | 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 | 大中华区高级现场营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24476/senior-field-marketing-manager-emea-uk/) |
 | 高级后端工程师（Go），异步团队 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
 | 触发和目录工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
-| 交易服务副总裁/高级工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6834/vp-senior-engineering-director-trading-services/) |
-| 高级云安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24472/senior-cloud-security-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
