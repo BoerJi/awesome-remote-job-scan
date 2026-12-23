@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级区域市场经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24505/senior-regional-marketing-manager/) |
 | 数据技术情报分析师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24501/technical-intelligence-analyst-data/) |
 | EMEA支持工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
 | [合同] 财务系统专家/主管（Pigment） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
@@ -41,7 +42,6 @@
 | 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 | 大中华区高级现场营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24476/senior-field-marketing-manager-emea-uk/) |
 | 高级后端工程师（Go），异步团队 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
-| 触发和目录工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 23:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 23:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

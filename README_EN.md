@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Regional Marketing Manager | Remote | [View →](https://www.remotejobscan.com/job/24505/senior-regional-marketing-manager/) |
 | Technical Intelligence Analyst, Data | Hybrid | [View →](https://www.remotejobscan.com/job/24501/technical-intelligence-analyst-data/) |
 | Manager, Support Engineering (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
 | [CONTRACT] Finance Systems Specialist/Lead (Pigment) | Remote | [View →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
@@ -41,7 +42,6 @@
 | Staff Product Manager, Social Support | Remote | [View →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 | Senior Field Marketing Manager, EMEA & UK | Hybrid | [View →](https://www.remotejobscan.com/job/24476/senior-field-marketing-manager-emea-uk/) |
 | Staff Backend Engineer (Go), Async | Remote | [View →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
-| Engineering Manager, Trigger and Catalogue | Remote | [View →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 23:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 23:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
