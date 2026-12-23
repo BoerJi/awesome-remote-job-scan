@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3726</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3723</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级后端工程师（Go），异步团队 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
+| 触发和目录工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
+| 交易服务副总裁/高级工程总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/6834/vp-senior-engineering-director-trading-services/) |
+| 高级云安全工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24472/senior-cloud-security-engineer/) |
 | 联邦客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24471/account-executive-federal/) |
 | 日本广告解决方案客户合作伙伴 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24470/client-partner-ads-solutions-japan/) |
 | 数字销售代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24468/digital-sales-representative/) |
@@ -39,10 +43,6 @@
 | 技术与安全风险总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
 | 反洗钱合规分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
 | 人才获取合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
-| 亚太区AI转型负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24458/head-of-ai-transformation-apac/) |
-| Rust开发者，交易所操作系统交易引擎 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
-| 全球税务业务合作伙伴 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20229/global-tax-business-partner/) |
-| 软件工程师（L3） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24452/software-engineer-l3/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3726</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3723</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Staff Backend Engineer (Go), Async | Remote | [View →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
+| Engineering Manager, Trigger and Catalogue | Remote | [View →](https://www.remotejobscan.com/job/24473/engineering-manager-trigger-and-catalogue/) |
+| VP/ Senior Engineering Director, Trading Services | On-site | [View →](https://www.remotejobscan.com/job/6834/vp-senior-engineering-director-trading-services/) |
+| Senior Cloud Security Engineer | Remote | [View →](https://www.remotejobscan.com/job/24472/senior-cloud-security-engineer/) |
 | Account Executive, Federal | Remote | [View →](https://www.remotejobscan.com/job/24471/account-executive-federal/) |
 | Client Partner, Ads Solutions - Japan | Hybrid | [View →](https://www.remotejobscan.com/job/24470/client-partner-ads-solutions-japan/) |
 | Digital Sales Representative | Remote | [View →](https://www.remotejobscan.com/job/24468/digital-sales-representative/) |
@@ -39,10 +43,6 @@
 | Technology and Security Risk Director | On-site | [View →](https://www.remotejobscan.com/job/17869/technology-and-security-risk-director/) |
 | Compliance Analyst, AML Investigations | On-site | [View →](https://www.remotejobscan.com/job/19631/compliance-analyst-aml-investigations/) |
 | Talent Acquisition Partner | On-site | [View →](https://www.remotejobscan.com/job/9154/talent-acquisition-partner/) |
-| Head of AI Transformation, APAC | Hybrid | [View →](https://www.remotejobscan.com/job/24458/head-of-ai-transformation-apac/) |
-| Rust Developer, Exchange OS Trading Engine | On-site | [View →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
-| Global Tax Business Partner | On-site | [View →](https://www.remotejobscan.com/job/20229/global-tax-business-partner/) |
-| Software Engineer (L3) | Remote | [View →](https://www.remotejobscan.com/job/24452/software-engineer-l3/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
