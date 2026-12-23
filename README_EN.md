@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3741</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3740</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
+| Corporate Development | Remote | [View →](https://www.remotejobscan.com/job/24422/corporate-development/) |
 | Partner Sales Manager, DACH & Nordics | Remote | [View →](https://www.remotejobscan.com/job/24451/partner-sales-manager-dach-nordics/) |
 | IT Helpdesk Technician | Remote | [View →](https://www.remotejobscan.com/job/24449/it-helpdesk-technician/) |
 | Account Executive, Startups, Activations | Hybrid | [View →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
@@ -40,8 +42,6 @@
 | Senior Software Engineer, Native Mobile | Remote | [View →](https://www.remotejobscan.com/job/24421/senior-software-engineer-native-mobile/) |
 | Software Engineer, Privileged Access Management and Proxies | Remote | [View →](https://www.remotejobscan.com/job/24419/software-engineer-privileged-access-management-and-proxies/) |
 | Senior Manager, Solution Architecture - SEMEA and Israel | Remote | [View →](https://www.remotejobscan.com/job/24414/senior-manager-solution-architecture-semea-and-israel/) |
-| Solutions Architect - Spain | Remote | [View →](https://www.remotejobscan.com/job/24415/solutions-architect-spain/) |
-| Solutions Architect - Israel | Remote | [View →](https://www.remotejobscan.com/job/24416/solutions-architect-israel/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

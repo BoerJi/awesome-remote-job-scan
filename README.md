@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3741</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3740</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
+| 企业发展 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24422/corporate-development/) |
 | DACH与北欧合作伙伴销售经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24451/partner-sales-manager-dach-nordics/) |
 | IT帮助台技术员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24449/it-helpdesk-technician/) |
 | 初创企业激活业务发展经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
@@ -41,8 +43,6 @@
 | 软件工程师，特权访问管理和代理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24419/software-engineer-privileged-access-management-and-proxies/) |
 | 特权访问管理及代理软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24420/software-engineer-privileged-access-management-and-proxies/) |
 | 高级解决方案架构师 - SEMEA和以色列 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24414/senior-manager-solution-architecture-semea-and-israel/) |
-| 西班牙解决方案架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24415/solutions-architect-spain/) |
-| 解决方案架构师 - 以色列 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24416/solutions-architect-israel/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 00:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 00:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
