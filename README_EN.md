@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Digital Sales Representative | Remote | [View →](https://www.remotejobscan.com/job/24468/digital-sales-representative/) |
+| Blockchain wallet iOS development engineer 区块链钱包 iOS 开发工程师 | Remote | [View →](https://www.remotejobscan.com/job/19448/blockchain-wallet-ios-development-engineer-ios/) |
+| Leader of the Safety Research Team 安全研发组Leader | Remote | [View →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
+| DevSecOps 专家 | Remote | [View →](https://www.remotejobscan.com/job/24467/devsecops/) |
 | Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | Director of Lifecycle Marketing | Remote | [View →](https://www.remotejobscan.com/job/24464/director-of-lifecycle-marketing/) |
 | Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking) | On-site | [View →](https://www.remotejobscan.com/job/24462/customer-experience-specialist-social-media-customer-complaints-mandarin-speaking/) |
@@ -39,10 +43,6 @@
 | Software Engineer (L3) | Remote | [View →](https://www.remotejobscan.com/job/24452/software-engineer-l3/) |
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | Corporate Development | Remote | [View →](https://www.remotejobscan.com/job/24422/corporate-development/) |
-| Partner Sales Manager, DACH & Nordics | Remote | [View →](https://www.remotejobscan.com/job/24451/partner-sales-manager-dach-nordics/) |
-| IT Helpdesk Technician | Remote | [View →](https://www.remotejobscan.com/job/24449/it-helpdesk-technician/) |
-| Account Executive, Startups, Activations | Hybrid | [View →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
-| GRC Security Analyst | Remote | [View →](https://www.remotejobscan.com/job/24450/grc-security-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

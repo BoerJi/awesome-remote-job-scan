@@ -23,6 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 数字销售代表 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24468/digital-sales-representative/) |
+| Blockchain wallet iOS development engineer 区块链钱包 iOS 开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19448/blockchain-wallet-ios-development-engineer-ios/) |
+| Leader of the Safety Research Team 安全研发组Leader | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19079/leader-of-the-safety-research-team-leader/) |
+| DevSecOps 专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24467/devsecops/) |
 | Institutional Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | 生命周期营销总监 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24464/director-of-lifecycle-marketing/) |
 | Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24462/customer-experience-specialist-social-media-customer-complaints-mandarin-speaking/) |
@@ -39,10 +43,6 @@
 | 软件工程师（L3） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24452/software-engineer-l3/) |
 | 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | 企业发展 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24422/corporate-development/) |
-| DACH与北欧合作伙伴销售经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24451/partner-sales-manager-dach-nordics/) |
-| IT帮助台技术员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24449/it-helpdesk-technician/) |
-| 初创企业激活业务发展经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24152/account-executive-startups-activations/) |
-| GRC安全分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24450/grc-security-analyst/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 13:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-23 13:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
