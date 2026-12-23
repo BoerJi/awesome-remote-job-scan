@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3735</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3733</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Head of AI Transformation, APAC | Hybrid | [View →](https://www.remotejobscan.com/job/24458/head-of-ai-transformation-apac/) |
 | Rust Developer, Exchange OS Trading Engine | On-site | [View →](https://www.remotejobscan.com/job/17716/rust-developer-exchange-os-trading-engine/) |
 | Global Tax Business Partner | On-site | [View →](https://www.remotejobscan.com/job/20229/global-tax-business-partner/) |
 | Software Engineer (L3) | Remote | [View →](https://www.remotejobscan.com/job/24452/software-engineer-l3/) |
@@ -42,7 +43,6 @@
 | Research Program Manager & Partnerships, RL Capabilities | Hybrid | [View →](https://www.remotejobscan.com/job/24430/research-program-manager-partnerships-rl-capabilities/) |
 | Director of Strategic Partnerships | Remote | [View →](https://www.remotejobscan.com/job/17349/director-of-strategic-partnerships/) |
 | Director, New Business Sales North | Remote | [View →](https://www.remotejobscan.com/job/24424/director-new-business-sales-north/) |
-| Senior Software Engineer, Native Mobile | Remote | [View →](https://www.remotejobscan.com/job/24421/senior-software-engineer-native-mobile/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 06:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-23 06:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
