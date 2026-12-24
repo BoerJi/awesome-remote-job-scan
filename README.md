@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3697</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3698</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| DEX Trading System Expert DEX交易系统专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
+| 区块链架构师 Blockchain Architect | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19078/blockchain-architect/) |
+| Futures Content Operations 合约内容运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
+| Contract Growth Operations 合约增长运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19325/contract-growth-operations/) |
+| 雇佣法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18046/counsel-employment/) |
 | 基础设施与工具软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24509/software-engineer-infrastructure-tooling/) |
 | 全球人工智能转型学院负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24507/global-head-of-ai-transformation-academy/) |
 | 高级区域市场经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24505/senior-regional-marketing-manager/) |
@@ -37,11 +42,6 @@
 | 企业事务活动高级助理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
 | 客户服务专员（VIP） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
 | 风险与合规客户专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19244/cs-specialist-risk-and-compliance/) |
-| 亚太区客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24480/account-executive-apac/) |
-| 亚太区现场营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24477/field-marketing-manager-apac/) |
-| 大中华区销售赋能 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24475/sales-enablement-emea/) |
-| 英国/欧洲客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24481/account-executive-ukeurope/) |
-| 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 06:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 06:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

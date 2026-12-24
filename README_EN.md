@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3697</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3698</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,11 @@
 
 | Position | Location | Details |
 |---|---|---|
+| DEX Trading System Expert DEX交易系统专家 | Remote | [View →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
+| 区块链架构师 Blockchain Architect | Remote | [View →](https://www.remotejobscan.com/job/19078/blockchain-architect/) |
+| Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
+| Contract Growth Operations 合约增长运营 | Remote | [View →](https://www.remotejobscan.com/job/19325/contract-growth-operations/) |
+| Counsel, Employment | Remote | [View →](https://www.remotejobscan.com/job/18046/counsel-employment/) |
 | Software Engineer, Infrastructure & Tooling | Remote | [View →](https://www.remotejobscan.com/job/24509/software-engineer-infrastructure-tooling/) |
 | Global Head of AI Transformation Academy | Hybrid | [View →](https://www.remotejobscan.com/job/24507/global-head-of-ai-transformation-academy/) |
 | Senior Regional Marketing Manager | Remote | [View →](https://www.remotejobscan.com/job/24505/senior-regional-marketing-manager/) |
@@ -37,11 +42,6 @@
 | Senior Associate, Corporate Affairs Events | Hybrid | [View →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
 | Customer Service Specialist (VIP) | Remote | [View →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
 | CS Specialist - Risk and Compliance | Remote | [View →](https://www.remotejobscan.com/job/19244/cs-specialist-risk-and-compliance/) |
-| Account Executive - APAC | Remote | [View →](https://www.remotejobscan.com/job/24480/account-executive-apac/) |
-| Field Marketing Manager, APAC | Hybrid | [View →](https://www.remotejobscan.com/job/24477/field-marketing-manager-apac/) |
-| Sales Enablement, EMEA | On-site | [View →](https://www.remotejobscan.com/job/24475/sales-enablement-emea/) |
-| Account Executive - UK/Europe | Remote | [View →](https://www.remotejobscan.com/job/24481/account-executive-ukeurope/) |
-| Staff Product Manager, Social Support | Remote | [View →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 06:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 06:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
