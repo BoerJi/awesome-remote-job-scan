@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>91</strong> companies · <strong>3520</strong> remote jobs · Updated every 30 min
+  📊 <strong>91</strong> companies · <strong>3536</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 | Lead Big Data Engineer | On-site | [View →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
 | Data Warehouse Engineer | On-site | [View →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
 | Kazakh Language Manager - Localisation & Growth Marketing | Remote | [View →](https://www.remotejobscan.com/job/24731/kazakh-language-manager-localisation-growth-marketing/) |
@@ -42,7 +43,6 @@
 | Smart Contracts & Backend Engineer - Atlas | On-site | [View →](https://www.remotejobscan.com/job/24712/smart-contracts-backend-engineer-atlas/) |
 | Quant Developer | On-site | [View →](https://www.remotejobscan.com/job/24711/quant-developer/) |
 | Community Manager Intern (Mandarin-speaking) - Web3 / DeFi / Crypto | Remote | [View →](https://www.remotejobscan.com/job/24710/community-manager-intern-mandarin-speaking-web3-defi-crypto/) |
-| 资深用户运营经理 | Remote | [View →](https://www.remotejobscan.com/job/24709/job-24709/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 12:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 12:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
