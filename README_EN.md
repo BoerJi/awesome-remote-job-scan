@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3700</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3701</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Software Engineer, Infrastructure & Tooling | Remote | [View →](https://www.remotejobscan.com/job/24509/software-engineer-infrastructure-tooling/) |
+| Global Head of AI Transformation Academy | Hybrid | [View →](https://www.remotejobscan.com/job/24507/global-head-of-ai-transformation-academy/) |
 | Senior Regional Marketing Manager | Remote | [View →](https://www.remotejobscan.com/job/24505/senior-regional-marketing-manager/) |
 | Technical Intelligence Analyst, Data | Hybrid | [View →](https://www.remotejobscan.com/job/24501/technical-intelligence-analyst-data/) |
 | Manager, Support Engineering (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
@@ -40,8 +42,6 @@
 | Sales Enablement, EMEA | On-site | [View →](https://www.remotejobscan.com/job/24475/sales-enablement-emea/) |
 | Account Executive - UK/Europe | Remote | [View →](https://www.remotejobscan.com/job/24481/account-executive-ukeurope/) |
 | Staff Product Manager, Social Support | Remote | [View →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
-| Senior Field Marketing Manager, EMEA & UK | Hybrid | [View →](https://www.remotejobscan.com/job/24476/senior-field-marketing-manager-emea-uk/) |
-| Staff Backend Engineer (Go), Async | Remote | [View →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 01:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 01:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

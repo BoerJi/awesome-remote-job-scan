@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3700</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3701</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 基础设施与工具软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24509/software-engineer-infrastructure-tooling/) |
+| 全球人工智能转型学院负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24507/global-head-of-ai-transformation-academy/) |
 | 高级区域市场经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24505/senior-regional-marketing-manager/) |
 | 数据技术情报分析师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24501/technical-intelligence-analyst-data/) |
 | EMEA支持工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
@@ -40,8 +42,6 @@
 | 大中华区销售赋能 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24475/sales-enablement-emea/) |
 | 英国/欧洲客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24481/account-executive-ukeurope/) |
 | 社交支持高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21034/staff-product-manager-social-support/) |
-| 大中华区高级现场营销经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24476/senior-field-marketing-manager-emea-uk/) |
-| 高级后端工程师（Go），异步团队 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24474/staff-backend-engineer-go-async/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 01:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 01:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
