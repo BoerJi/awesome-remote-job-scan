@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>91</strong> companies · <strong>3617</strong> remote jobs · Updated every 30 min
+  📊 <strong>91</strong> companies · <strong>3662</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Enterprise Account Executive US Central (Remote US Central) | Remote | [View →](https://www.remotejobscan.com/job/24734/enterprise-account-executive-us-central-remote-us-central/) |
 | Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 | Lead Big Data Engineer | On-site | [View →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
 | Data Warehouse Engineer | On-site | [View →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
@@ -42,7 +43,6 @@
 | Senior Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/24713/senior-data-engineer/) |
 | Smart Contracts & Backend Engineer - Atlas | On-site | [View →](https://www.remotejobscan.com/job/24712/smart-contracts-backend-engineer-atlas/) |
 | Quant Developer | On-site | [View →](https://www.remotejobscan.com/job/24711/quant-developer/) |
-| Community Manager Intern (Mandarin-speaking) - Web3 / DeFi / Crypto | Remote | [View →](https://www.remotejobscan.com/job/24710/community-manager-intern-mandarin-speaking-web3-defi-crypto/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

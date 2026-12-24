@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>91</strong> 家公司 · <strong>3617</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>91</strong> 家公司 · <strong>3662</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 美国中部企业客户经理（远程美国中部） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24734/enterprise-account-executive-us-central-remote-us-central/) |
 | 高级数据分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 | 高级大数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
 | 数据仓库工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
@@ -42,7 +43,6 @@
 | 高级数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24713/senior-data-engineer/) |
 | 智能合约与后端工程师 - Atlas | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24712/smart-contracts-backend-engineer-atlas/) |
 | 量化开发工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24711/quant-developer/) |
-| 社区经理实习生（普通话）- Web3 / DeFi / 加密货币 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24710/community-manager-intern-mandarin-speaking-web3-defi-crypto/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +148,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
