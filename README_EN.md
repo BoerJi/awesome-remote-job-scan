@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>91</strong> companies · <strong>3449</strong> remote jobs · Updated every 30 min
+  📊 <strong>91</strong> companies · <strong>3509</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,25 +23,26 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Lead Big Data Engineer | On-site | [View →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
+| Data Warehouse Engineer | On-site | [View →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
+| Kazakh Language Manager - Localisation & Growth Marketing | Remote | [View →](https://www.remotejobscan.com/job/24731/kazakh-language-manager-localisation-growth-marketing/) |
+| Senior Business Intelligence Manager | On-site | [View →](https://www.remotejobscan.com/job/24650/senior-business-intelligence-manager/) |
 | Senior Golang Engineer | Remote | [View →](https://www.remotejobscan.com/job/24727/senior-golang-engineer/) |
 | Frontend Developer | Remote | [View →](https://www.remotejobscan.com/job/24726/frontend-developer/) |
 | AI Agentic Trading Expert | On-site | [View →](https://www.remotejobscan.com/job/24723/ai-agentic-trading-expert/) |
+| AI/RAG engineer | Remote | [View →](https://www.remotejobscan.com/job/24721/airag-engineer/) |
+| Senior QA Engineer | Remote | [View →](https://www.remotejobscan.com/job/24720/senior-qa-engineer/) |
+| Smart Contract QA Engineer, Atlas Oracle | On-site | [View →](https://www.remotejobscan.com/job/24719/smart-contract-qa-engineer-atlas-oracle/) |
+| Business Development Manager, Atlas Oracle | On-site | [View →](https://www.remotejobscan.com/job/24718/business-development-manager-atlas-oracle/) |
+| Business Development Manager (Ads) | On-site | [View →](https://www.remotejobscan.com/job/24717/business-development-manager-ads/) |
+| Business Development Manager (API) | On-site | [View →](https://www.remotejobscan.com/job/24716/business-development-manager-api/) |
+| Developer Relations (Devrel) Manager - (Web3 / DeFi / Crypto) | Remote | [View →](https://www.remotejobscan.com/job/24715/developer-relations-devrel-manager-web3-defi-crypto/) |
+| Senior Product Manager - Social Trading | Remote | [View →](https://www.remotejobscan.com/job/24714/senior-product-manager-social-trading/) |
+| Senior Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/24713/senior-data-engineer/) |
+| Smart Contracts & Backend Engineer - Atlas | On-site | [View →](https://www.remotejobscan.com/job/24712/smart-contracts-backend-engineer-atlas/) |
+| Quant Developer | On-site | [View →](https://www.remotejobscan.com/job/24711/quant-developer/) |
 | Community Manager Intern (Mandarin-speaking) - Web3 / DeFi / Crypto | Remote | [View →](https://www.remotejobscan.com/job/24710/community-manager-intern-mandarin-speaking-web3-defi-crypto/) |
 | 资深用户运营经理 | Remote | [View →](https://www.remotejobscan.com/job/24709/job-24709/) |
-| Senior / Staff Engineer, Frontend Liquidity Platform | On-site | [View →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
-| Product Manager, Global Stocks Product Manager, Global Stocks (APAC) | Remote | [View →](https://www.remotejobscan.com/job/24515/product-manager-global-stocks-product-manager-global-stocks-apac/) |
-| Perp DEX Product Manager Perp DEX产品经理 | Remote | [View →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
-| API Product Manager API产品经理 | Remote | [View →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
-| Senior Trading Product Manager 资深交易产品 | Remote | [View →](https://www.remotejobscan.com/job/20173/senior-trading-product-manager/) |
-| Earn Product Manager 理财产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19859/earn-product-manager/) |
-| Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
-| Principal/Senior Product Manager, AI & Web3 Wallet | On-site | [View →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
-| DEX Trading System Expert DEX交易系统专家 | Remote | [View →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
-| 区块链架构师 Blockchain Architect | Remote | [View →](https://www.remotejobscan.com/job/19078/blockchain-architect/) |
-| Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
-| Contract Growth Operations 合约增长运营 | Remote | [View →](https://www.remotejobscan.com/job/19325/contract-growth-operations/) |
-| Principal Data Warehouse Engineer | On-site | [View →](https://www.remotejobscan.com/job/24605/principal-data-warehouse-engineer/) |
-| Counsel, Employment | Remote | [View →](https://www.remotejobscan.com/job/18046/counsel-employment/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -73,10 +74,10 @@
 | <img src="images/coder.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Coder"> | <a href="https://coder.com">Coder</a> | [View jobs →](https://www.remotejobscan.com/?company=coder) |
 | <img src="images/cohere.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cohere"> | <a href="https://cohere.com/">Cohere</a> | [View jobs →](https://www.remotejobscan.com/?company=cohere) |
 | <img src="images/coinbase.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Coinbase"> | <a href="https://www.coinbase.com/">Coinbase</a> | [View jobs →](https://www.remotejobscan.com/?company=coinbase) |
-| <img src="images/coinex.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CoinEx"> | <a href="https://www.coinex.com">CoinEx</a> | [View jobs →](https://www.remotejobscan.com/?company=coinex) |
 | <img src="images/coinmarketcap.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CoinMarketCap"> | <a href="https://coinmarketcap.com">CoinMarketCap</a> | [View jobs →](https://www.remotejobscan.com/?company=coinmarketcap) |
 | <img src="images/coins-ph.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="coins.ph"> | <a href="https://www.coins.ph">coins.ph</a> | [View jobs →](https://www.remotejobscan.com/?company=coins-ph) |
 | <img src="images/cresta.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cresta"> | <a href="https://cresta.com">Cresta</a> | [View jobs →](https://www.remotejobscan.com/?company=cresta) |
+| <img src="images/cribl.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cribl"> | <a href="https://cribl.io">Cribl</a> | [View jobs →](https://www.remotejobscan.com/?company=cribl) |
 | <img src="images/crypto-com.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="crypto.com"> | <a href="https://crypto.com/">crypto.com</a> | [View jobs →](https://www.remotejobscan.com/?company=crypto-com) |
 | <img src="images/databricks.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Databricks"> | <a href="https://www.databricks.com">Databricks</a> | [View jobs →](https://www.remotejobscan.com/?company=databricks) |
 | <img src="images/deepgram.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Deepgram"> | <a href="https://deepgram.com">Deepgram</a> | [View jobs →](https://www.remotejobscan.com/?company=deepgram) |
@@ -147,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

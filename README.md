@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>91</strong> 家公司 · <strong>3449</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>91</strong> 家公司 · <strong>3509</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,25 +23,26 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级大数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
+| 数据仓库工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
+| 哈萨克语经理 - 本地化与增长营销 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24731/kazakh-language-manager-localisation-growth-marketing/) |
+| 高级商业智能经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24650/senior-business-intelligence-manager/) |
 | 高级Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24727/senior-golang-engineer/) |
 | 前端开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24726/frontend-developer/) |
 | AI代理交易专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24723/ai-agentic-trading-expert/) |
+| AI/RAG工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24721/airag-engineer/) |
+| 高级质量保证工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24720/senior-qa-engineer/) |
+| 智能合约质量保证工程师，Atlas Oracle | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24719/smart-contract-qa-engineer-atlas-oracle/) |
+| 业务发展经理，Atlas Oracle | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24718/business-development-manager-atlas-oracle/) |
+| 广告业务发展经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24717/business-development-manager-ads/) |
+| API业务发展经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24716/business-development-manager-api/) |
+| 开发者关系（Devrel）经理 - （Web3 / DeFi / 加密货币） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24715/developer-relations-devrel-manager-web3-defi-crypto/) |
+| 高级产品经理 - 社交交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24714/senior-product-manager-social-trading/) |
+| 高级数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24713/senior-data-engineer/) |
+| 智能合约与后端工程师 - Atlas | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24712/smart-contracts-backend-engineer-atlas/) |
+| 量化开发工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24711/quant-developer/) |
 | 社区经理实习生（普通话）- Web3 / DeFi / 加密货币 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24710/community-manager-intern-mandarin-speaking-web3-defi-crypto/) |
 | 资深用户运营经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24709/job-24709/) |
-| 前端流动性平台高级/资深工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
-| 产品经理，全球股票产品经理，全球股票（亚太区） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24515/product-manager-global-stocks-product-manager-global-stocks-apac/) |
-| Perp DEX Product Manager Perp DEX产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
-| API Product Manager API产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
-| Senior Trading Product Manager 资深交易产品 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20173/senior-trading-product-manager/) |
-| Earn Product Manager 理财产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19859/earn-product-manager/) |
-| Derivatives Product Manager 衍生品产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
-| AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
-| DEX Trading System Expert DEX交易系统专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
-| 区块链架构师 Blockchain Architect | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19078/blockchain-architect/) |
-| Futures Content Operations 合约内容运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
-| Contract Growth Operations 合约增长运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19325/contract-growth-operations/) |
-| 高级数据仓库工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24605/principal-data-warehouse-engineer/) |
-| 雇佣法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18046/counsel-employment/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -73,10 +74,10 @@
 | <img src="images/coder.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Coder"> | <a href="https://coder.com">Coder</a> | [查看职位 →](https://www.remotejobscan.com/?company=coder) |
 | <img src="images/cohere.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cohere"> | <a href="https://cohere.com/">Cohere</a> | [查看职位 →](https://www.remotejobscan.com/?company=cohere) |
 | <img src="images/coinbase.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Coinbase"> | <a href="https://www.coinbase.com/">Coinbase</a> | [查看职位 →](https://www.remotejobscan.com/?company=coinbase) |
-| <img src="images/coinex.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CoinEx"> | <a href="https://www.coinex.com">CoinEx</a> | [查看职位 →](https://www.remotejobscan.com/?company=coinex) |
 | <img src="images/coinmarketcap.webp" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="CoinMarketCap"> | <a href="https://coinmarketcap.com">CoinMarketCap</a> | [查看职位 →](https://www.remotejobscan.com/?company=coinmarketcap) |
 | <img src="images/coins-ph.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="coins.ph"> | <a href="https://www.coins.ph">coins.ph</a> | [查看职位 →](https://www.remotejobscan.com/?company=coins-ph) |
 | <img src="images/cresta.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cresta"> | <a href="https://cresta.com">Cresta</a> | [查看职位 →](https://www.remotejobscan.com/?company=cresta) |
+| <img src="images/cribl.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Cribl"> | <a href="https://cribl.io">Cribl</a> | [查看职位 →](https://www.remotejobscan.com/?company=cribl) |
 | <img src="images/crypto-com.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="crypto.com"> | <a href="https://crypto.com/">crypto.com</a> | [查看职位 →](https://www.remotejobscan.com/?company=crypto-com) |
 | <img src="images/databricks.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Databricks"> | <a href="https://www.databricks.com">Databricks</a> | [查看职位 →](https://www.remotejobscan.com/?company=databricks) |
 | <img src="images/deepgram.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Deepgram"> | <a href="https://deepgram.com">Deepgram</a> | [查看职位 →](https://www.remotejobscan.com/?company=deepgram) |
@@ -147,6 +148,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 11:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 11:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
