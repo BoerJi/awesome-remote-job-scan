@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>93</strong> companies · <strong>3907</strong> remote jobs · Updated every 30 min
+  📊 <strong>93</strong> companies · <strong>3940</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Head of Strategic Buying Programs | Hybrid | [View →](https://www.remotejobscan.com/job/24745/head-of-strategic-buying-programs/) |
 | Senior Software Engineer, North Foundation | Hybrid | [View →](https://www.remotejobscan.com/job/24744/senior-software-engineer-north-foundation/) |
 | Talent Attraction & Experience Lead (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
 | Principal Crypto Capital Risk Engineer | On-site | [View →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
@@ -42,7 +43,6 @@
 | Senior QA Engineer | Remote | [View →](https://www.remotejobscan.com/job/24720/senior-qa-engineer/) |
 | Smart Contract QA Engineer, Atlas Oracle | On-site | [View →](https://www.remotejobscan.com/job/24719/smart-contract-qa-engineer-atlas-oracle/) |
 | Business Development Manager, Atlas Oracle | On-site | [View →](https://www.remotejobscan.com/job/24718/business-development-manager-atlas-oracle/) |
-| Business Development Manager (Ads) | On-site | [View →](https://www.remotejobscan.com/job/24717/business-development-manager-ads/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

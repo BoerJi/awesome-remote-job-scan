@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>93</strong> 家公司 · <strong>3907</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>93</strong> 家公司 · <strong>3940</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 战略采购项目总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24745/head-of-strategic-buying-programs/) |
 | 北基金资深软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24744/senior-software-engineer-north-foundation/) |
 | 人才吸引与体验负责人（合同） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
 | 首席加密资本风险工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
@@ -42,7 +43,6 @@
 | 高级质量保证工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24720/senior-qa-engineer/) |
 | 智能合约质量保证工程师，Atlas Oracle | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24719/smart-contract-qa-engineer-atlas-oracle/) |
 | 业务发展经理，Atlas Oracle | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24718/business-development-manager-atlas-oracle/) |
-| 广告业务发展经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24717/business-development-manager-ads/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +150,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
