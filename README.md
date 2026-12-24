@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 前端流动性平台高级/资深工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/22168/senior-staff-engineer-frontend-liquidity-platform/) |
 | Perp DEX Product Manager Perp DEX产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
 | API Product Manager API产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
 | Senior Trading Product Manager 资深交易产品 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20173/senior-trading-product-manager/) |
@@ -41,7 +42,6 @@
 | 高级区域市场经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24505/senior-regional-marketing-manager/) |
 | 数据技术情报分析师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24501/technical-intelligence-analyst-data/) |
 | EMEA支持工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
-| [合同] 财务系统专家/主管（Pigment） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 09:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 10:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
