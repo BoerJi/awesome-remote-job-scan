@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>92</strong> 家公司 · <strong>3818</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>92</strong> 家公司 · <strong>3840</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 人才吸引与体验负责人（合同） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
 | 首席加密资本风险工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
 | (高级)合规数据科学家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24738/senior-compliance-data-scientist/) |
 | 合规数据科学与AI总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24737/director-compliance-data-science-ai/) |
@@ -42,7 +43,6 @@
 | 业务发展经理，Atlas Oracle | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24718/business-development-manager-atlas-oracle/) |
 | 广告业务发展经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24717/business-development-manager-ads/) |
 | API业务发展经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24716/business-development-manager-api/) |
-| 开发者关系（Devrel）经理 - （Web3 / DeFi / 加密货币） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24715/developer-relations-devrel-manager-web3-defi-crypto/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -149,6 +149,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 19:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 19:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

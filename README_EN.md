@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>92</strong> companies · <strong>3818</strong> remote jobs · Updated every 30 min
+  📊 <strong>92</strong> companies · <strong>3840</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Talent Attraction & Experience Lead (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
 | Principal Crypto Capital Risk Engineer | On-site | [View →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
 | (Senior) Compliance Data Scientist | On-site | [View →](https://www.remotejobscan.com/job/24738/senior-compliance-data-scientist/) |
 | Director, Compliance Data Science & AI | On-site | [View →](https://www.remotejobscan.com/job/24737/director-compliance-data-science-ai/) |
@@ -42,7 +43,6 @@
 | Business Development Manager, Atlas Oracle | On-site | [View →](https://www.remotejobscan.com/job/24718/business-development-manager-atlas-oracle/) |
 | Business Development Manager (Ads) | On-site | [View →](https://www.remotejobscan.com/job/24717/business-development-manager-ads/) |
 | Business Development Manager (API) | On-site | [View →](https://www.remotejobscan.com/job/24716/business-development-manager-api/) |
-| Developer Relations (Devrel) Manager - (Web3 / DeFi / Crypto) | Remote | [View →](https://www.remotejobscan.com/job/24715/developer-relations-devrel-manager-web3-defi-crypto/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -149,6 +149,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
