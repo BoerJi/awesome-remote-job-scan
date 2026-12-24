@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>91</strong> companies · <strong>3740</strong> remote jobs · Updated every 30 min
+  📊 <strong>92</strong> companies · <strong>3752</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -47,7 +47,7 @@
 
 ---
 
-## 🏢 Companies Tracked（91 companies）
+## 🏢 Companies Tracked（92 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -119,6 +119,7 @@
 | <img src="images/pinecone.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Pinecone"> | <a href="https://www.pinecone.io/">Pinecone</a> | [View jobs →](https://www.remotejobscan.com/?company=pinecone) |
 | <img src="images/polygon-labs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Polygon Labs"> | <a href="https://polygon.technology">Polygon Labs</a> | [View jobs →](https://www.remotejobscan.com/?company=polygon-labs) |
 | <img src="images/qdrant.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Qdrant"> | <a href="https://qdrant.tech">Qdrant</a> | [View jobs →](https://www.remotejobscan.com/?company=qdrant) |
+| <img src="images/reap.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Reap"> | <a href="https://www.reap.global">Reap</a> | [View jobs →](https://www.remotejobscan.com/?company=reap) |
 | <img src="images/replit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Replit"> | <a href="https://replit.com/">Replit</a> | [View jobs →](https://www.remotejobscan.com/?company=replit) |
 | <img src="images/rescale.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Rescale"> | <a href="https://rescale.com">Rescale</a> | [View jobs →](https://www.remotejobscan.com/?company=rescale) |
 | <img src="images/runpod.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Runpod"> | <a href="https://www.runpod.io">Runpod</a> | [View jobs →](https://www.remotejobscan.com/?company=runpod) |
@@ -148,6 +149,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 16:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 17:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
