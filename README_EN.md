@@ -28,6 +28,8 @@
 | Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
 | Contract Growth Operations 合约增长运营 | Remote | [View →](https://www.remotejobscan.com/job/19325/contract-growth-operations/) |
 | Counsel, Employment | Remote | [View →](https://www.remotejobscan.com/job/18046/counsel-employment/) |
+| Public Sector Strategic Account Executive, Federal Civilian | Remote | [View →](https://www.remotejobscan.com/job/24512/public-sector-strategic-account-executive-federal-civilian/) |
+| Public Sector Strategic Account Executive, FSI | Remote | [View →](https://www.remotejobscan.com/job/24511/public-sector-strategic-account-executive-fsi/) |
 | Software Engineer, Infrastructure & Tooling | Remote | [View →](https://www.remotejobscan.com/job/24509/software-engineer-infrastructure-tooling/) |
 | Global Head of AI Transformation Academy | Hybrid | [View →](https://www.remotejobscan.com/job/24507/global-head-of-ai-transformation-academy/) |
 | Senior Regional Marketing Manager | Remote | [View →](https://www.remotejobscan.com/job/24505/senior-regional-marketing-manager/) |
@@ -40,8 +42,6 @@
 | AEO and SEO Manager | On-site | [View →](https://www.remotejobscan.com/job/24489/aeo-and-seo-manager/) |
 | Site Reliability Engineer II | Hybrid | [View →](https://www.remotejobscan.com/job/24486/site-reliability-engineer-ii/) |
 | Senior Associate, Corporate Affairs Events | Hybrid | [View →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
-| Customer Service Specialist (VIP) | Remote | [View →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
-| CS Specialist - Risk and Compliance | Remote | [View →](https://www.remotejobscan.com/job/19244/cs-specialist-risk-and-compliance/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 08:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 08:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

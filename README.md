@@ -28,6 +28,8 @@
 | Futures Content Operations 合约内容运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
 | Contract Growth Operations 合约增长运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19325/contract-growth-operations/) |
 | 雇佣法律顾问 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18046/counsel-employment/) |
+| 公共部门战略客户经理，联邦文职 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24512/public-sector-strategic-account-executive-federal-civilian/) |
+| 公共部门战略客户经理，FSI | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24511/public-sector-strategic-account-executive-fsi/) |
 | 基础设施与工具软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24509/software-engineer-infrastructure-tooling/) |
 | 全球人工智能转型学院负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24507/global-head-of-ai-transformation-academy/) |
 | 高级区域市场经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24505/senior-regional-marketing-manager/) |
@@ -40,8 +42,6 @@
 | AEO和SEO经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24489/aeo-and-seo-manager/) |
 | 站点可靠性工程师 II | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24486/site-reliability-engineer-ii/) |
 | 企业事务活动高级助理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
-| 客户服务专员（VIP） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/17748/customer-service-specialist-vip/) |
-| 风险与合规客户专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19244/cs-specialist-risk-and-compliance/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 08:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 08:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
