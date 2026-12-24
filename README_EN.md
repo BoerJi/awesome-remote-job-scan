@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>91</strong> companies · <strong>3713</strong> remote jobs · Updated every 30 min
+  📊 <strong>91</strong> companies · <strong>3740</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| (Senior) Compliance Data Scientist | On-site | [View →](https://www.remotejobscan.com/job/24738/senior-compliance-data-scientist/) |
+| Director, Compliance Data Science & AI | On-site | [View →](https://www.remotejobscan.com/job/24737/director-compliance-data-science-ai/) |
 | Senior Software Engineer, Full Stack | Product Engineering | Remote | [View →](https://www.remotejobscan.com/job/24736/senior-software-engineer-full-stack-product-engineering/) |
 | Enterprise Account Executive US Central (Remote US Central) | Remote | [View →](https://www.remotejobscan.com/job/24734/enterprise-account-executive-us-central-remote-us-central/) |
 | Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
@@ -41,8 +43,6 @@
 | Business Development Manager (API) | On-site | [View →](https://www.remotejobscan.com/job/24716/business-development-manager-api/) |
 | Developer Relations (Devrel) Manager - (Web3 / DeFi / Crypto) | Remote | [View →](https://www.remotejobscan.com/job/24715/developer-relations-devrel-manager-web3-defi-crypto/) |
 | Senior Product Manager - Social Trading | Remote | [View →](https://www.remotejobscan.com/job/24714/senior-product-manager-social-trading/) |
-| Senior Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/24713/senior-data-engineer/) |
-| Smart Contracts & Backend Engineer - Atlas | On-site | [View →](https://www.remotejobscan.com/job/24712/smart-contracts-backend-engineer-atlas/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
