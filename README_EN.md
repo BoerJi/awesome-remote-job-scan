@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>92</strong> companies · <strong>3854</strong> remote jobs · Updated every 30 min
+  📊 <strong>93</strong> companies · <strong>3894</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Software Engineer, North Foundation | Hybrid | [View →](https://www.remotejobscan.com/job/24744/senior-software-engineer-north-foundation/) |
 | Talent Attraction & Experience Lead (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
 | Principal Crypto Capital Risk Engineer | On-site | [View →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
 | (Senior) Compliance Data Scientist | On-site | [View →](https://www.remotejobscan.com/job/24738/senior-compliance-data-scientist/) |
@@ -42,12 +43,11 @@
 | Smart Contract QA Engineer, Atlas Oracle | On-site | [View →](https://www.remotejobscan.com/job/24719/smart-contract-qa-engineer-atlas-oracle/) |
 | Business Development Manager, Atlas Oracle | On-site | [View →](https://www.remotejobscan.com/job/24718/business-development-manager-atlas-oracle/) |
 | Business Development Manager (Ads) | On-site | [View →](https://www.remotejobscan.com/job/24717/business-development-manager-ads/) |
-| Business Development Manager (API) | On-site | [View →](https://www.remotejobscan.com/job/24716/business-development-manager-api/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（92 companies）
+## 🏢 Companies Tracked（93 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -123,6 +123,7 @@
 | <img src="images/replit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Replit"> | <a href="https://replit.com/">Replit</a> | [View jobs →](https://www.remotejobscan.com/?company=replit) |
 | <img src="images/rescale.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Rescale"> | <a href="https://rescale.com">Rescale</a> | [View jobs →](https://www.remotejobscan.com/?company=rescale) |
 | <img src="images/runpod.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Runpod"> | <a href="https://www.runpod.io">Runpod</a> | [View jobs →](https://www.remotejobscan.com/?company=runpod) |
+| <img src="images/sambanova.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="SambaNova"> | <a href="https://sambanova.ai">SambaNova</a> | [View jobs →](https://www.remotejobscan.com/?company=sambanova) |
 | <img src="images/sardine.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Sardine"> | <a href="https://www.sardine.ai">Sardine</a> | [View jobs →](https://www.remotejobscan.com/?company=sardine) |
 | <img src="images/solana-foundation.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Solana Foundation"> | <a href="https://solana.org/">Solana Foundation</a> | [View jobs →](https://www.remotejobscan.com/?company=solana-foundation) |
 | <img src="images/sui.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Sui"> | <a href="https://www.sui.io">Sui</a> | [View jobs →](https://www.remotejobscan.com/?company=sui) |
@@ -149,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
