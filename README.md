@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>91</strong> 家公司 · <strong>3676</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>91</strong> 家公司 · <strong>3696</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级软件工程师，全栈 | 产品工程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24736/senior-software-engineer-full-stack-product-engineering/) |
 | 美国中部企业客户经理（远程美国中部） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24734/enterprise-account-executive-us-central-remote-us-central/) |
 | 高级数据分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 | 高级大数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
@@ -42,7 +43,6 @@
 | 高级产品经理 - 社交交易 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24714/senior-product-manager-social-trading/) |
 | 高级数据工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24713/senior-data-engineer/) |
 | 智能合约与后端工程师 - Atlas | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24712/smart-contracts-backend-engineer-atlas/) |
-| 量化开发工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24711/quant-developer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +148,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

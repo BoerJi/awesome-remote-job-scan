@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>91</strong> companies · <strong>3676</strong> remote jobs · Updated every 30 min
+  📊 <strong>91</strong> companies · <strong>3696</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Software Engineer, Full Stack | Product Engineering | Remote | [View →](https://www.remotejobscan.com/job/24736/senior-software-engineer-full-stack-product-engineering/) |
 | Enterprise Account Executive US Central (Remote US Central) | Remote | [View →](https://www.remotejobscan.com/job/24734/enterprise-account-executive-us-central-remote-us-central/) |
 | Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 | Lead Big Data Engineer | On-site | [View →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
@@ -42,7 +43,6 @@
 | Senior Product Manager - Social Trading | Remote | [View →](https://www.remotejobscan.com/job/24714/senior-product-manager-social-trading/) |
 | Senior Data Engineer | Remote | [View →](https://www.remotejobscan.com/job/24713/senior-data-engineer/) |
 | Smart Contracts & Backend Engineer - Atlas | On-site | [View →](https://www.remotejobscan.com/job/24712/smart-contracts-backend-engineer-atlas/) |
-| Quant Developer | On-site | [View →](https://www.remotejobscan.com/job/24711/quant-developer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
