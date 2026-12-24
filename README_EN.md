@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>3696</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>3698</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Perp DEX Product Manager Perp DEX产品经理 | Remote | [View →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
+| API Product Manager API产品经理 | Remote | [View →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
+| Senior Trading Product Manager 资深交易产品 | Remote | [View →](https://www.remotejobscan.com/job/20173/senior-trading-product-manager/) |
+| Earn Product Manager 理财产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19859/earn-product-manager/) |
+| Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
+| Principal/Senior Product Manager, AI & Web3 Wallet | On-site | [View →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | DEX Trading System Expert DEX交易系统专家 | Remote | [View →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
 | 区块链架构师 Blockchain Architect | Remote | [View →](https://www.remotejobscan.com/job/19078/blockchain-architect/) |
 | Futures Content Operations 合约内容运营 | Remote | [View →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
@@ -36,12 +42,6 @@
 | Technical Intelligence Analyst, Data | Hybrid | [View →](https://www.remotejobscan.com/job/24501/technical-intelligence-analyst-data/) |
 | Manager, Support Engineering (EMEA) | Remote | [View →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
 | [CONTRACT] Finance Systems Specialist/Lead (Pigment) | Remote | [View →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
-| Product Marketing Lead | Remote | [View →](https://www.remotejobscan.com/job/24495/product-marketing-lead/) |
-| Strategic Account Executive - Mid Atlantic | Remote | [View →](https://www.remotejobscan.com/job/24492/strategic-account-executive-mid-atlantic/) |
-| Enterprise Account Executive, Canada | Remote | [View →](https://www.remotejobscan.com/job/24491/enterprise-account-executive-canada/) |
-| AEO and SEO Manager | On-site | [View →](https://www.remotejobscan.com/job/24489/aeo-and-seo-manager/) |
-| Site Reliability Engineer II | Hybrid | [View →](https://www.remotejobscan.com/job/24486/site-reliability-engineer-ii/) |
-| Senior Associate, Corporate Affairs Events | Hybrid | [View →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-24 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

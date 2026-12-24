@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>3696</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>3698</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Perp DEX Product Manager Perp DEX产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/21249/perp-dex-product-manager-perp-dex/) |
+| API Product Manager API产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20355/api-product-manager-api/) |
+| Senior Trading Product Manager 资深交易产品 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20173/senior-trading-product-manager/) |
+| Earn Product Manager 理财产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19859/earn-product-manager/) |
+| Derivatives Product Manager 衍生品产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
+| AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | DEX Trading System Expert DEX交易系统专家 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19783/dex-trading-system-expert-dex/) |
 | 区块链架构师 Blockchain Architect | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19078/blockchain-architect/) |
 | Futures Content Operations 合约内容运营 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19538/futures-content-operations/) |
@@ -36,12 +42,6 @@
 | 数据技术情报分析师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24501/technical-intelligence-analyst-data/) |
 | EMEA支持工程经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24499/manager-support-engineering-emea/) |
 | [合同] 财务系统专家/主管（Pigment） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24494/contract-finance-systems-specialistlead-pigment/) |
-| 产品营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24495/product-marketing-lead/) |
-| 大西洋中部战略客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24492/strategic-account-executive-mid-atlantic/) |
-| 加拿大企业客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24491/enterprise-account-executive-canada/) |
-| AEO和SEO经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24489/aeo-and-seo-manager/) |
-| 站点可靠性工程师 II | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24486/site-reliability-engineer-ii/) |
-| 企业事务活动高级助理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24483/senior-associate-corporate-affairs-events/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 09:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 09:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
