@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>92</strong> 家公司 · <strong>3765</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>92</strong> 家公司 · <strong>3775</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -149,6 +149,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 17:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-24 18:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
