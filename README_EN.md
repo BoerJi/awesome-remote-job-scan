@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4529</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4564</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（15 featured jobs）
+## 🆕 Latest Updates（14 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Risk Control Development Engineer | On-site | [View →](https://www.remotejobscan.com/job/24616/risk-control-development-engineer/) |
 | Principal Risk Control Architect | On-site | [View →](https://www.remotejobscan.com/job/24615/principal-risk-control-architect/) |
 | Principal DevSecOps Engineer | On-site | [View →](https://www.remotejobscan.com/job/24642/principal-devsecops-engineer/) |
 | Backend Engineering Intern - Golang/Java | On-site | [View →](https://www.remotejobscan.com/job/24746/backend-engineering-intern-golangjava/) |
@@ -36,8 +37,6 @@
 | Senior Software Engineer, Full Stack | Product Engineering | Remote | [View →](https://www.remotejobscan.com/job/24736/senior-software-engineer-full-stack-product-engineering/) |
 | Enterprise Account Executive US Central (Remote US Central) | Remote | [View →](https://www.remotejobscan.com/job/24734/enterprise-account-executive-us-central-remote-us-central/) |
 | Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
-| Lead Big Data Engineer | On-site | [View →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
-| Data Warehouse Engineer | On-site | [View →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +147,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4529</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4564</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（15 个精选职位）
+## 🆕 今日更新（14 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 风险控制开发工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24616/risk-control-development-engineer/) |
 | 首席风险控制架构师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24615/principal-risk-control-architect/) |
 | 首席DevSecOps工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24642/principal-devsecops-engineer/) |
 | 后端工程实习生 - Golang/Java | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24746/backend-engineering-intern-golangjava/) |
@@ -36,8 +37,6 @@
 | 高级软件工程师，全栈 | 产品工程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24736/senior-software-engineer-full-stack-product-engineering/) |
 | 美国中部企业客户经理（远程美国中部） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24734/enterprise-account-executive-us-central-remote-us-central/) |
 | 高级数据分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
-| 高级大数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
-| 数据仓库工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +147,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 11:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 11:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
