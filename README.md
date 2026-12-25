@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4716</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4743</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（12 个精选职位）
+## 🆕 今日更新（11 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -34,7 +34,6 @@
 | 首席加密资本风险工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
 | (高级)合规数据科学家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24738/senior-compliance-data-scientist/) |
 | 合规数据科学与AI总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24737/director-compliance-data-science-ai/) |
-| 高级软件工程师，全栈 | 产品工程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24736/senior-software-engineer-full-stack-product-engineering/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +144,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

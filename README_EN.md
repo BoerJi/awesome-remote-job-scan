@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4716</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4743</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（12 featured jobs）
+## 🆕 Latest Updates（11 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -34,7 +34,6 @@
 | Principal Crypto Capital Risk Engineer | On-site | [View →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
 | (Senior) Compliance Data Scientist | On-site | [View →](https://www.remotejobscan.com/job/24738/senior-compliance-data-scientist/) |
 | Director, Compliance Data Science & AI | On-site | [View →](https://www.remotejobscan.com/job/24737/director-compliance-data-science-ai/) |
-| Senior Software Engineer, Full Stack | Product Engineering | Remote | [View →](https://www.remotejobscan.com/job/24736/senior-software-engineer-full-stack-product-engineering/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +144,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
