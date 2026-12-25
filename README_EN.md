@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4793</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4804</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（9 featured jobs）
+## 🆕 Latest Updates（8 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -31,7 +31,6 @@
 | Senior Software Engineer, North Foundation | Hybrid | [View →](https://www.remotejobscan.com/job/24744/senior-software-engineer-north-foundation/) |
 | Talent Attraction & Experience Lead (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
 | Senior Application Security Engineer | On-site | [View →](https://www.remotejobscan.com/job/24641/senior-application-security-engineer/) |
-| Principal Crypto Capital Risk Engineer | On-site | [View →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -142,6 +141,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 16:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 17:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

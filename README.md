@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>96</strong> 家公司 · <strong>4793</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4804</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（9 个精选职位）
+## 🆕 今日更新（8 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -31,7 +31,6 @@
 | 北基金资深软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24744/senior-software-engineer-north-foundation/) |
 | 人才吸引与体验负责人（合同） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
 | 高级应用安全工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24641/senior-application-security-engineer/) |
-| 首席加密资本风险工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -142,6 +141,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 16:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 17:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
