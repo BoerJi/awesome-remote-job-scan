@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4456</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4497</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（20 featured jobs）
+## 🆕 Latest Updates（14 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -37,12 +37,6 @@
 | Data Warehouse Engineer | On-site | [View →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
 | Kazakh Language Manager - Localisation & Growth Marketing | Remote | [View →](https://www.remotejobscan.com/job/24731/kazakh-language-manager-localisation-growth-marketing/) |
 | Senior Business Intelligence Manager | On-site | [View →](https://www.remotejobscan.com/job/24650/senior-business-intelligence-manager/) |
-| Senior Golang Engineer | Remote | [View →](https://www.remotejobscan.com/job/24727/senior-golang-engineer/) |
-| Frontend Developer | Remote | [View →](https://www.remotejobscan.com/job/24726/frontend-developer/) |
-| AI Agentic Trading Expert | On-site | [View →](https://www.remotejobscan.com/job/24723/ai-agentic-trading-expert/) |
-| AI/RAG engineer | Remote | [View →](https://www.remotejobscan.com/job/24721/airag-engineer/) |
-| Senior QA Engineer | Remote | [View →](https://www.remotejobscan.com/job/24720/senior-qa-engineer/) |
-| Smart Contract QA Engineer, Atlas Oracle | On-site | [View →](https://www.remotejobscan.com/job/24719/smart-contract-qa-engineer-atlas-oracle/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +146,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

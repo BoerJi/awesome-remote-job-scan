@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4456</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>95</strong> 家公司 · <strong>4497</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（20 个精选职位）
+## 🆕 今日更新（14 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -37,12 +37,6 @@
 | 数据仓库工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
 | 哈萨克语经理 - 本地化与增长营销 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24731/kazakh-language-manager-localisation-growth-marketing/) |
 | 高级商业智能经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24650/senior-business-intelligence-manager/) |
-| 高级Go语言工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24727/senior-golang-engineer/) |
-| 前端开发工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24726/frontend-developer/) |
-| AI代理交易专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24723/ai-agentic-trading-expert/) |
-| AI/RAG工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24721/airag-engineer/) |
-| 高级质量保证工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24720/senior-qa-engineer/) |
-| 智能合约质量保证工程师，Atlas Oracle | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24719/smart-contract-qa-engineer-atlas-oracle/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +146,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 10:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 10:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
