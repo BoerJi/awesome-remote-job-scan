@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>4925</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>4968</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（7 featured jobs）
+## 🆕 Latest Updates（6 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -29,7 +29,6 @@
 | Backend Engineering Intern - Golang/Java | On-site | [View →](https://www.remotejobscan.com/job/24746/backend-engineering-intern-golangjava/) |
 | Head of Strategic Buying Programs | Hybrid | [View →](https://www.remotejobscan.com/job/24745/head-of-strategic-buying-programs/) |
 | Senior Software Engineer, North Foundation | Hybrid | [View →](https://www.remotejobscan.com/job/24744/senior-software-engineer-north-foundation/) |
-| Talent Attraction & Experience Lead (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -141,6 +140,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 18:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 19:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
