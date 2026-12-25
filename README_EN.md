@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（5 featured jobs）
+## 🆕 Latest Updates（4 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -27,7 +27,6 @@
 | Principal Risk Control Architect | On-site | [View →](https://www.remotejobscan.com/job/24615/principal-risk-control-architect/) |
 | Principal DevSecOps Engineer | On-site | [View →](https://www.remotejobscan.com/job/24642/principal-devsecops-engineer/) |
 | Backend Engineering Intern - Golang/Java | On-site | [View →](https://www.remotejobscan.com/job/24746/backend-engineering-intern-golangjava/) |
-| Head of Strategic Buying Programs | Hybrid | [View →](https://www.remotejobscan.com/job/24745/head-of-strategic-buying-programs/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -139,6 +138,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 20:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 21:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
