@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>94</strong> companies · <strong>4387</strong> remote jobs · Updated every 30 min
+  📊 <strong>95</strong> companies · <strong>4403</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -47,7 +47,7 @@
 
 ---
 
-## 🏢 Companies Tracked（94 companies）
+## 🏢 Companies Tracked（95 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -124,6 +124,7 @@
 | <img src="images/replit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Replit"> | <a href="https://replit.com/">Replit</a> | [View jobs →](https://www.remotejobscan.com/?company=replit) |
 | <img src="images/rescale.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Rescale"> | <a href="https://rescale.com">Rescale</a> | [View jobs →](https://www.remotejobscan.com/?company=rescale) |
 | <img src="images/runpod.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Runpod"> | <a href="https://www.runpod.io">Runpod</a> | [View jobs →](https://www.remotejobscan.com/?company=runpod) |
+| <img src="images/runway.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Runway"> | <a href="https://runwayml.com/">Runway</a> | [View jobs →](https://www.remotejobscan.com/?company=runway) |
 | <img src="images/sambanova.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="SambaNova"> | <a href="https://sambanova.ai">SambaNova</a> | [View jobs →](https://www.remotejobscan.com/?company=sambanova) |
 | <img src="images/sardine.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Sardine"> | <a href="https://www.sardine.ai">Sardine</a> | [View jobs →](https://www.remotejobscan.com/?company=sardine) |
 | <img src="images/solana-foundation.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Solana Foundation"> | <a href="https://solana.org/">Solana Foundation</a> | [View jobs →](https://www.remotejobscan.com/?company=solana-foundation) |
@@ -151,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 08:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 09:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
