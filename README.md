@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>93</strong> 家公司 · <strong>4061</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>94</strong> 家公司 · <strong>4107</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -47,10 +47,11 @@
 
 ---
 
-## 🏢 已收录公司（93 家）
+## 🏢 已收录公司（94 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
+| <img src="images/1inch.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="1inch"> | <a href="https://1inch.com/">1inch</a> | [查看职位 →](https://www.remotejobscan.com/?company=1inch) |
 | <img src="images/1password.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="1Password"> | <a href="https://1password.com">1Password</a> | [查看职位 →](https://www.remotejobscan.com/?company=1password) |
 | <img src="images/aave.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Aave"> | <a href="https://aave.com/">Aave</a> | [查看职位 →](https://www.remotejobscan.com/?company=aave) |
 | <img src="images/affirm.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Affirm"> | <a href="https://www.affirm.com">Affirm</a> | [查看职位 →](https://www.remotejobscan.com/?company=affirm) |
@@ -150,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 00:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 00:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
