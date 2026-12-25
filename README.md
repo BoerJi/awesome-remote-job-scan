@@ -14,19 +14,22 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>95</strong> 家公司 · <strong>4497</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>96</strong> 家公司 · <strong>4529</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（14 个精选职位）
+## 🆕 今日更新（15 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 首席风险控制架构师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24615/principal-risk-control-architect/) |
+| 首席DevSecOps工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24642/principal-devsecops-engineer/) |
 | 后端工程实习生 - Golang/Java | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24746/backend-engineering-intern-golangjava/) |
 | 战略采购项目总监 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24745/head-of-strategic-buying-programs/) |
 | 北基金资深软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24744/senior-software-engineer-north-foundation/) |
 | 人才吸引与体验负责人（合同） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
+| 高级应用安全工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24641/senior-application-security-engineer/) |
 | 首席加密资本风险工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
 | (高级)合规数据科学家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24738/senior-compliance-data-scientist/) |
 | 合规数据科学与AI总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24737/director-compliance-data-science-ai/) |
@@ -35,13 +38,11 @@
 | 高级数据分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 | 高级大数据工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
 | 数据仓库工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
-| 哈萨克语经理 - 本地化与增长营销 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24731/kazakh-language-manager-localisation-growth-marketing/) |
-| 高级商业智能经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24650/senior-business-intelligence-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 已收录公司（95 家）
+## 🏢 已收录公司（96 家）
 
 | 公司 | 官网 | 职位 |
 |---|---|---|
@@ -113,6 +114,7 @@
 | <img src="images/phantom.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Phantom"> | <a href="https://phantom.com/">Phantom</a> | [查看职位 →](https://www.remotejobscan.com/?company=phantom) |
 | <img src="images/pinecone.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Pinecone"> | <a href="https://www.pinecone.io/">Pinecone</a> | [查看职位 →](https://www.remotejobscan.com/?company=pinecone) |
 | <img src="images/polygon-labs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Polygon Labs"> | <a href="https://polygon.technology">Polygon Labs</a> | [查看职位 →](https://www.remotejobscan.com/?company=polygon-labs) |
+| <img src="images/predict.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Predict"> | <a href="https://predict.fun">Predict</a> | [查看职位 →](https://www.remotejobscan.com/?company=predict) |
 | <img src="images/qdrant.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Qdrant"> | <a href="https://qdrant.tech">Qdrant</a> | [查看职位 →](https://www.remotejobscan.com/?company=qdrant) |
 | <img src="images/reap.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Reap"> | <a href="https://www.reap.global">Reap</a> | [查看职位 →](https://www.remotejobscan.com/?company=reap) |
 | <img src="images/replit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Replit"> | <a href="https://replit.com/">Replit</a> | [查看职位 →](https://www.remotejobscan.com/?company=replit) |
@@ -146,6 +148,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 10:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-25 11:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

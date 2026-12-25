@@ -14,19 +14,22 @@
 </p>
 
 <p align="center">
-  📊 <strong>95</strong> companies · <strong>4497</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4529</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（14 featured jobs）
+## 🆕 Latest Updates（15 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Principal Risk Control Architect | On-site | [View →](https://www.remotejobscan.com/job/24615/principal-risk-control-architect/) |
+| Principal DevSecOps Engineer | On-site | [View →](https://www.remotejobscan.com/job/24642/principal-devsecops-engineer/) |
 | Backend Engineering Intern - Golang/Java | On-site | [View →](https://www.remotejobscan.com/job/24746/backend-engineering-intern-golangjava/) |
 | Head of Strategic Buying Programs | Hybrid | [View →](https://www.remotejobscan.com/job/24745/head-of-strategic-buying-programs/) |
 | Senior Software Engineer, North Foundation | Hybrid | [View →](https://www.remotejobscan.com/job/24744/senior-software-engineer-north-foundation/) |
 | Talent Attraction & Experience Lead (Contract) | Remote | [View →](https://www.remotejobscan.com/job/24743/talent-attraction-experience-lead-contract/) |
+| Senior Application Security Engineer | On-site | [View →](https://www.remotejobscan.com/job/24641/senior-application-security-engineer/) |
 | Principal Crypto Capital Risk Engineer | On-site | [View →](https://www.remotejobscan.com/job/24739/principal-crypto-capital-risk-engineer/) |
 | (Senior) Compliance Data Scientist | On-site | [View →](https://www.remotejobscan.com/job/24738/senior-compliance-data-scientist/) |
 | Director, Compliance Data Science & AI | On-site | [View →](https://www.remotejobscan.com/job/24737/director-compliance-data-science-ai/) |
@@ -35,13 +38,11 @@
 | Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 | Lead Big Data Engineer | On-site | [View →](https://www.remotejobscan.com/job/24575/lead-big-data-engineer/) |
 | Data Warehouse Engineer | On-site | [View →](https://www.remotejobscan.com/job/24544/data-warehouse-engineer/) |
-| Kazakh Language Manager - Localisation & Growth Marketing | Remote | [View →](https://www.remotejobscan.com/job/24731/kazakh-language-manager-localisation-growth-marketing/) |
-| Senior Business Intelligence Manager | On-site | [View →](https://www.remotejobscan.com/job/24650/senior-business-intelligence-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
-## 🏢 Companies Tracked（95 companies）
+## 🏢 Companies Tracked（96 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -113,6 +114,7 @@
 | <img src="images/phantom.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Phantom"> | <a href="https://phantom.com/">Phantom</a> | [View jobs →](https://www.remotejobscan.com/?company=phantom) |
 | <img src="images/pinecone.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Pinecone"> | <a href="https://www.pinecone.io/">Pinecone</a> | [View jobs →](https://www.remotejobscan.com/?company=pinecone) |
 | <img src="images/polygon-labs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Polygon Labs"> | <a href="https://polygon.technology">Polygon Labs</a> | [View jobs →](https://www.remotejobscan.com/?company=polygon-labs) |
+| <img src="images/predict.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Predict"> | <a href="https://predict.fun">Predict</a> | [View jobs →](https://www.remotejobscan.com/?company=predict) |
 | <img src="images/qdrant.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Qdrant"> | <a href="https://qdrant.tech">Qdrant</a> | [View jobs →](https://www.remotejobscan.com/?company=qdrant) |
 | <img src="images/reap.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Reap"> | <a href="https://www.reap.global">Reap</a> | [View jobs →](https://www.remotejobscan.com/?company=reap) |
 | <img src="images/replit.jpg" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Replit"> | <a href="https://replit.com/">Replit</a> | [View jobs →](https://www.remotejobscan.com/?company=replit) |
@@ -146,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 10:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 11:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
