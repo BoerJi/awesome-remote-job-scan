@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>96</strong> companies · <strong>4564</strong> remote jobs · Updated every 30 min
+  📊 <strong>96</strong> companies · <strong>4582</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（14 featured jobs）
+## 🆕 Latest Updates（13 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -36,7 +36,6 @@
 | Director, Compliance Data Science & AI | On-site | [View →](https://www.remotejobscan.com/job/24737/director-compliance-data-science-ai/) |
 | Senior Software Engineer, Full Stack | Product Engineering | Remote | [View →](https://www.remotejobscan.com/job/24736/senior-software-engineer-full-stack-product-engineering/) |
 | Enterprise Account Executive US Central (Remote US Central) | Remote | [View →](https://www.remotejobscan.com/job/24734/enterprise-account-executive-us-central-remote-us-central/) |
-| Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -147,6 +146,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 11:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-25 12:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
