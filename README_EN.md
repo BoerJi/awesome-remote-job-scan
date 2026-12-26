@@ -14,17 +14,14 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>5142</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>5144</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（1 featured jobs）
+## 🆕 Latest Updates（0 featured jobs）
 
-| Position | Location | Details |
-|---|---|---|
-| Risk Control Development Engineer | On-site | [View →](https://www.remotejobscan.com/job/24616/risk-control-development-engineer/) |
-[📋 Browse all jobs →](https://www.remotejobscan.com)
+> No new jobs in the past 24 hours. [Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
@@ -135,6 +132,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-26 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-26 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
