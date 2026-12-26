@@ -14,19 +14,18 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>5130</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>5132</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（4 个精选职位）
+## 🆕 今日更新（3 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
 | 风险控制开发工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24616/risk-control-development-engineer/) |
 | 首席风险控制架构师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24615/principal-risk-control-architect/) |
 | 首席DevSecOps工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24642/principal-devsecops-engineer/) |
-| 后端工程实习生 - Golang/Java | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24746/backend-engineering-intern-golangjava/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -138,6 +137,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-26 08:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-26 08:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
