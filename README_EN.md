@@ -14,18 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>5133</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>5141</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（3 featured jobs）
+## 🆕 Latest Updates（1 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
 | Risk Control Development Engineer | On-site | [View →](https://www.remotejobscan.com/job/24616/risk-control-development-engineer/) |
-| Principal Risk Control Architect | On-site | [View →](https://www.remotejobscan.com/job/24615/principal-risk-control-architect/) |
-| Principal DevSecOps Engineer | On-site | [View →](https://www.remotejobscan.com/job/24642/principal-devsecops-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -137,6 +135,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-26 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-26 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
