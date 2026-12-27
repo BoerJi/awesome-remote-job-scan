@@ -19,10 +19,12 @@
 
 ---
 
-## 🆕 Latest Updates（1 featured jobs）
+## 🆕 Latest Updates（3 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Cloud Security Engineer | On-site | [View →](https://www.remotejobscan.com/job/24532/cloud-security-engineer/) |
+| Risk Control Operation Engineer | On-site | [View →](https://www.remotejobscan.com/job/24635/risk-control-operation-engineer/) |
 | AI Insights Lead | Hybrid | [View →](https://www.remotejobscan.com/job/24747/ai-insights-lead/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
@@ -135,6 +137,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

@@ -19,10 +19,12 @@
 
 ---
 
-## 🆕 今日更新（1 个精选职位）
+## 🆕 今日更新（3 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 云安全工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24532/cloud-security-engineer/) |
+| 风险控制运营工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24635/risk-control-operation-engineer/) |
 | AI洞察负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24747/ai-insights-lead/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
@@ -135,6 +137,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-27 11:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-27 11:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
