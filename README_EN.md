@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>5161</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5162</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（6 featured jobs）
+## 🆕 Latest Updates（7 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Blockchain Developer | On-site | [View →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
 | KOL Lead, APAC | Remote | [View →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
 | Senior Cloud Platform Engineer - Control Plane | Remote | [View →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
 | Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
@@ -33,7 +34,7 @@
 
 ---
 
-## 🏢 Companies Tracked（97 companies）
+## 🏢 Companies Tracked（98 companies）
 
 | Company | Website | Jobs |
 |---|---|---|
@@ -94,6 +95,7 @@
 | <img src="images/moonshot.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Moonshot"> | <a href="https://moonshot.com">Moonshot</a> | [View jobs →](https://www.remotejobscan.com/?company=moonshot) |
 | <img src="images/morpho.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Morpho"> | <a href="https://morpho.org">Morpho</a> | [View jobs →](https://www.remotejobscan.com/?company=morpho) |
 | <img src="images/n8n.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="n8n"> | <a href="https://n8n.io">n8n</a> | [View jobs →](https://www.remotejobscan.com/?company=n8n) |
+| <img src="images/nodereal.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="NodeReal"> | <a href="https://nodereal.io">NodeReal</a> | [View jobs →](https://www.remotejobscan.com/?company=nodereal) |
 | <img src="images/offchainlabs.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OffchainLabs"> | <a href="https://www.offchainlabs.com/">OffchainLabs</a> | [View jobs →](https://www.remotejobscan.com/?company=offchainlabs) |
 | <img src="images/okx.png" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="OKX"> | <a href="http://okx.com/">OKX</a> | [View jobs →](https://www.remotejobscan.com/?company=okx) |
 | <img src="images/ondo-finance.ico" width="32" height="32" style="border-radius:4px;object-fit:contain" alt="Ondo Finance"> | <a href="https://ondo.finance">Ondo Finance</a> | [View jobs →](https://www.remotejobscan.com/?company=ondo-finance) |
@@ -140,6 +142,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
