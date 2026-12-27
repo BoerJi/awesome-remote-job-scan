@@ -14,14 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>5157</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>5159</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（0 featured jobs）
+## 🆕 Latest Updates（1 featured jobs）
 
-> No new jobs in the past 24 hours. [Browse all jobs →](https://www.remotejobscan.com)
+| Position | Location | Details |
+|---|---|---|
+| AI Insights Lead | Hybrid | [View →](https://www.remotejobscan.com/job/24747/ai-insights-lead/) |
+[📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
@@ -132,6 +135,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
