@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>5160</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>5161</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（4 featured jobs）
+## 🆕 Latest Updates（6 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| KOL Lead, APAC | Remote | [View →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
+| Senior Cloud Platform Engineer - Control Plane | Remote | [View →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
 | Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 | Cloud Security Engineer | On-site | [View →](https://www.remotejobscan.com/job/24532/cloud-security-engineer/) |
 | Risk Control Operation Engineer | On-site | [View →](https://www.remotejobscan.com/job/24635/risk-control-operation-engineer/) |
@@ -138,6 +140,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
