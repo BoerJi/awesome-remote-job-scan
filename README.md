@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5162</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5163</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（7 个精选职位）
+## 🆕 今日更新（8 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级软件工程师，数据库查询性能（SmithDB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24752/senior-software-engineer-database-query-performance-smithdb/) |
 | 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
 | 亚太区KOL负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
 | 高级云平台工程师 - 控制平面 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
@@ -142,6 +143,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-27 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-27 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

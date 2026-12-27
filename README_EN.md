@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5162</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5163</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（7 featured jobs）
+## 🆕 Latest Updates（8 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Software Engineer, Database Query Performance (SmithDB) | Remote | [View →](https://www.remotejobscan.com/job/24752/senior-software-engineer-database-query-performance-smithdb/) |
 | Blockchain Developer | On-site | [View →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
 | KOL Lead, APAC | Remote | [View →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
 | Senior Cloud Platform Engineer - Control Plane | Remote | [View →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
@@ -142,6 +143,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
