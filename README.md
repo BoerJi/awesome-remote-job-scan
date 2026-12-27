@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>97</strong> 家公司 · <strong>5159</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>97</strong> 家公司 · <strong>5160</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（3 个精选职位）
+## 🆕 今日更新（4 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 安全运维工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 | 云安全工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24532/cloud-security-engineer/) |
 | 风险控制运营工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24635/risk-control-operation-engineer/) |
 | AI洞察负责人 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24747/ai-insights-lead/) |
@@ -137,6 +138,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-27 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-27 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

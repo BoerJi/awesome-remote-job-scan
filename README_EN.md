@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>97</strong> companies · <strong>5159</strong> remote jobs · Updated every 30 min
+  📊 <strong>97</strong> companies · <strong>5160</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（3 featured jobs）
+## 🆕 Latest Updates（4 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 | Cloud Security Engineer | On-site | [View →](https://www.remotejobscan.com/job/24532/cloud-security-engineer/) |
 | Risk Control Operation Engineer | On-site | [View →](https://www.remotejobscan.com/job/24635/risk-control-operation-engineer/) |
 | AI Insights Lead | Hybrid | [View →](https://www.remotejobscan.com/job/24747/ai-insights-lead/) |
@@ -137,6 +138,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 12:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-27 12:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
