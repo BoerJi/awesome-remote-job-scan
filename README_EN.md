@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5160</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5157</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（17 featured jobs）
+## 🆕 Latest Updates（19 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Business Data Analyst - Finance | On-site | [View →](https://www.remotejobscan.com/job/24649/senior-business-data-analyst-finance/) |
+| Procurement Manager/ Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/procurement-manager-senior-procurement-specialist/) |
 | Staff/Senior Staff Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/24759/staffsenior-staff-engineer-offensive-security/) |
 | Financial Risk Product Manager 金融风控产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
 | Senior Trading Product Manager 资深交易产品 | Remote | [View →](https://www.remotejobscan.com/job/20173/senior-trading-product-manager/) |
@@ -152,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
