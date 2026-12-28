@@ -19,10 +19,13 @@
 
 ---
 
-## 🆕 Latest Updates（7 featured jobs）
+## 🆕 Latest Updates（10 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Assistant Manager, Financial and Management Reporting | Hybrid | [View →](https://www.remotejobscan.com/job/24753/assistant-manager-financial-and-management-reporting/) |
+| Product Intern 行情资讯产品实习生 | Remote | [View →](https://www.remotejobscan.com/job/24754/product-intern/) |
+| Product Designer 产品设计师 | Remote | [View →](https://www.remotejobscan.com/job/24755/product-designer/) |
 | Senior Software Engineer, Database Query Performance (SmithDB) | Remote | [View →](https://www.remotejobscan.com/job/24752/senior-software-engineer-database-query-performance-smithdb/) |
 | Blockchain Developer | On-site | [View →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
 | KOL Lead, APAC | Remote | [View →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
@@ -142,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 02:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 02:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

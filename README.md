@@ -19,10 +19,13 @@
 
 ---
 
-## 🆕 今日更新（7 个精选职位）
+## 🆕 今日更新（10 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 财务与管理报告助理经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24753/assistant-manager-financial-and-management-reporting/) |
+| 行情资讯产品实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24754/product-intern/) |
+| Product Designer 产品设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24755/product-designer/) |
 | 高级软件工程师，数据库查询性能（SmithDB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24752/senior-software-engineer-database-query-performance-smithdb/) |
 | 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
 | 亚太区KOL负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
@@ -142,6 +145,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 02:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 02:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
