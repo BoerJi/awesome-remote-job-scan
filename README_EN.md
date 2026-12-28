@@ -24,6 +24,8 @@
 | Position | Location | Details |
 |---|---|---|
 | Deployed Engineer (Early Career- SF) | On-site | [View →](https://www.remotejobscan.com/job/11693/deployed-engineer-early-career-sf/) |
+| Blockchain Risk Control Analyst | On-site | [View →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
+| Head of Pricing (East Coast Based) | Remote | [View →](https://www.remotejobscan.com/job/24765/head-of-pricing-east-coast-based/) |
 | Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 | Senior Product Manager | Remote | [View →](https://www.remotejobscan.com/job/24764/senior-product-manager/) |
 | Risk Analyst | Remote | [View →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
@@ -41,8 +43,6 @@
 | Senior AI Application Development Engineer/Agent Architect 高级 AI 应用开发工程师/Agent 架构师 | Remote | [View →](https://www.remotejobscan.com/job/19799/senior-ai-application-development-engineeragent-architect-ai-agent/) |
 | On-Chain Risk Control Strategy Analyst 链上风控策略分析师 | Remote | [View →](https://www.remotejobscan.com/job/24757/on-chain-risk-control-strategy-analyst/) |
 | Senior Compliance Analyst, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/24756/senior-compliance-analyst-financial-crime-compliance-qa/) |
-| Assistant Manager, Financial and Management Reporting | Hybrid | [View →](https://www.remotejobscan.com/job/24753/assistant-manager-financial-and-management-reporting/) |
-| Product Intern 行情资讯产品实习生 | Remote | [View →](https://www.remotejobscan.com/job/24754/product-intern/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
