@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5158</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5156</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -24,6 +24,7 @@
 | 职位 | 地点 | 详情 |
 |---|---|---|
 | Senior Backend Engineer (Derivatives Trading) 高级后端工程师（衍生品交易方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24331/senior-backend-engineer-derivatives-trading/) |
+| Senior Backend Engineer (Unified Trading Account) 高级后端工程师（统一交易账户方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24332/senior-backend-engineer-unified-trading-account/) |
 | 高级客户成功经理 - 法语（远程） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24760/senior-customer-success-manager-french-speaking-remote/) |
 | 高级商业数据分析师 - 金融 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24649/senior-business-data-analyst-finance/) |
 | 采购经理/高级采购专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/procurement-manager-senior-procurement-specialist/) |
@@ -41,7 +42,6 @@
 | 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
 | 亚太区KOL负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
 | 高级云平台工程师 - 控制平面 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
-| 安全运维工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 11:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 11:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

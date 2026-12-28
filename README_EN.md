@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5158</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5156</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -24,6 +24,7 @@
 | Position | Location | Details |
 |---|---|---|
 | Senior Backend Engineer (Derivatives Trading) 高级后端工程师（衍生品交易方向） | Remote | [View →](https://www.remotejobscan.com/job/24331/senior-backend-engineer-derivatives-trading/) |
+| Senior Backend Engineer (Unified Trading Account) 高级后端工程师（统一交易账户方向） | Remote | [View →](https://www.remotejobscan.com/job/24332/senior-backend-engineer-unified-trading-account/) |
 | Senior Customer Success Manager - French speaking (Remote) | Remote | [View →](https://www.remotejobscan.com/job/24760/senior-customer-success-manager-french-speaking-remote/) |
 | Senior Business Data Analyst - Finance | On-site | [View →](https://www.remotejobscan.com/job/24649/senior-business-data-analyst-finance/) |
 | Procurement Manager/ Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/procurement-manager-senior-procurement-specialist/) |
@@ -41,7 +42,6 @@
 | Blockchain Developer | On-site | [View →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
 | KOL Lead, APAC | Remote | [View →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
 | Senior Cloud Platform Engineer - Control Plane | Remote | [View →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
-| Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
