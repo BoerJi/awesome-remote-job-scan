@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（20 featured jobs）
+## 🆕 Latest Updates（19 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -42,7 +42,6 @@
 | KOL Lead, APAC | Remote | [View →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
 | Senior Cloud Platform Engineer - Control Plane | Remote | [View →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
 | Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
-| Cloud Security Engineer | On-site | [View →](https://www.remotejobscan.com/job/24532/cloud-security-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 10:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 11:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
