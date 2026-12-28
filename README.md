@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5134</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5138</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,7 +23,11 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 可观测性工程经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
 | 安全智能研究所技术专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
+| 技术团队成员（软件工程师，AI政策与战略倡议） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24767/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
+| 平台安全高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/11375/senior-manager-platform-security/) |
+| 高级欺诈运营助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19226/senior-associate-fraud-operations/) |
 | 部署工程师（早期职业-旧金山） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11693/deployed-engineer-early-career-sf/) |
 | 区块链风险控制分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
 | 定价主管（美国东海岸驻地） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24765/head-of-pricing-east-coast-based/) |
@@ -39,10 +43,6 @@
 | 采购经理/高级采购专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/procurement-manager-senior-procurement-specialist/) |
 | 高级/资深安全工程师，主动防御 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24759/staffsenior-staff-engineer-offensive-security/) |
 | Financial Risk Product Manager 金融风控产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
-| Senior Trading Product Manager 资深交易产品 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20173/senior-trading-product-manager/) |
-| Derivatives Product Manager 衍生品产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
-| Senior AI Application Development Engineer/Agent Architect 高级 AI 应用开发工程师/Agent 架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19799/senior-ai-application-development-engineeragent-architect-ai-agent/) |
-| On-Chain Risk Control Strategy Analyst 链上风控策略分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24757/on-chain-risk-control-strategy-analyst/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 20:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 20:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

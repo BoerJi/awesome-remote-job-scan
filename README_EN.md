@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5134</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5138</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,7 +23,11 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Engineering Manager, Observability | On-site | [View →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
 | Member of Technical Staff (Secure Intelligence Institute) | On-site | [View →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
+| Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | On-site | [View →](https://www.remotejobscan.com/job/24767/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
+| Senior Manager, Platform Security | Remote | [View →](https://www.remotejobscan.com/job/11375/senior-manager-platform-security/) |
+| Senior Associate, Fraud Operations | Remote | [View →](https://www.remotejobscan.com/job/19226/senior-associate-fraud-operations/) |
 | Deployed Engineer (Early Career- SF) | On-site | [View →](https://www.remotejobscan.com/job/11693/deployed-engineer-early-career-sf/) |
 | Blockchain Risk Control Analyst | On-site | [View →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
 | Head of Pricing (East Coast Based) | Remote | [View →](https://www.remotejobscan.com/job/24765/head-of-pricing-east-coast-based/) |
@@ -39,10 +43,6 @@
 | Procurement Manager/ Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/procurement-manager-senior-procurement-specialist/) |
 | Staff/Senior Staff Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/24759/staffsenior-staff-engineer-offensive-security/) |
 | Financial Risk Product Manager 金融风控产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
-| Senior Trading Product Manager 资深交易产品 | Remote | [View →](https://www.remotejobscan.com/job/20173/senior-trading-product-manager/) |
-| Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
-| Senior AI Application Development Engineer/Agent Architect 高级 AI 应用开发工程师/Agent 架构师 | Remote | [View →](https://www.remotejobscan.com/job/19799/senior-ai-application-development-engineeragent-architect-ai-agent/) |
-| On-Chain Risk Control Strategy Analyst 链上风控策略分析师 | Remote | [View →](https://www.remotejobscan.com/job/24757/on-chain-risk-control-strategy-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
