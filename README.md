@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24764/senior-product-manager/) |
 | 风险分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
 | GTM战略与运营经理，欧洲、中东、非洲及亚洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
 | Senior Backend Engineer (Derivatives Trading) 高级后端工程师（衍生品交易方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24331/senior-backend-engineer-derivatives-trading/) |
@@ -42,7 +43,6 @@
 | 行情资讯产品实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24754/product-intern/) |
 | Product Designer 产品设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24755/product-designer/) |
 | 高级软件工程师，数据库查询性能（SmithDB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24752/senior-software-engineer-database-query-performance-smithdb/) |
-| 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
