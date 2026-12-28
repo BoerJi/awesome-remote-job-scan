@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5149</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5144</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,8 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 部署工程师（早期职业-旧金山） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11693/deployed-engineer-early-career-sf/) |
 | 安全运维工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
-| 区块链风险控制分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
 | 高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24764/senior-product-manager/) |
 | 风险分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
 | GTM战略与运营经理，欧洲、中东、非洲及亚洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 17:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 17:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

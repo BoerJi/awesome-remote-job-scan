@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5149</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5144</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,8 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Deployed Engineer (Early Career- SF) | On-site | [View →](https://www.remotejobscan.com/job/11693/deployed-engineer-early-career-sf/) |
 | Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
-| Blockchain Risk Control Analyst | On-site | [View →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
 | Senior Product Manager | Remote | [View →](https://www.remotejobscan.com/job/24764/senior-product-manager/) |
 | Risk Analyst | Remote | [View →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
 | GTM Strategy & Operations Manager, EMEA | Remote | [View →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
