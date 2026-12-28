@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（15 featured jobs）
+## 🆕 Latest Updates（16 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -28,6 +28,7 @@
 | Derivatives Product Manager 衍生品产品经理 | Remote | [View →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
 | Senior AI Application Development Engineer/Agent Architect 高级 AI 应用开发工程师/Agent 架构师 | Remote | [View →](https://www.remotejobscan.com/job/19799/senior-ai-application-development-engineeragent-architect-ai-agent/) |
 | On-Chain Risk Control Strategy Analyst 链上风控策略分析师 | Remote | [View →](https://www.remotejobscan.com/job/24757/on-chain-risk-control-strategy-analyst/) |
+| Senior Compliance Analyst, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/24756/senior-compliance-analyst-financial-crime-compliance-qa/) |
 | Assistant Manager, Financial and Management Reporting | Hybrid | [View →](https://www.remotejobscan.com/job/24753/assistant-manager-financial-and-management-reporting/) |
 | Product Intern 行情资讯产品实习生 | Remote | [View →](https://www.remotejobscan.com/job/24754/product-intern/) |
 | Product Designer 产品设计师 | Remote | [View →](https://www.remotejobscan.com/job/24755/product-designer/) |
@@ -150,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 05:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 05:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

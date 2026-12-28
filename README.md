@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（15 个精选职位）
+## 🆕 今日更新（16 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -28,6 +28,7 @@
 | Derivatives Product Manager 衍生品产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19599/derivatives-product-manager/) |
 | Senior AI Application Development Engineer/Agent Architect 高级 AI 应用开发工程师/Agent 架构师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19799/senior-ai-application-development-engineeragent-architect-ai-agent/) |
 | On-Chain Risk Control Strategy Analyst 链上风控策略分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24757/on-chain-risk-control-strategy-analyst/) |
+| 高级合规分析师，金融犯罪合规质量保证 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24756/senior-compliance-analyst-financial-crime-compliance-qa/) |
 | 财务与管理报告助理经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24753/assistant-manager-financial-and-management-reporting/) |
 | 行情资讯产品实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24754/product-intern/) |
 | Product Designer 产品设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24755/product-designer/) |
@@ -150,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 05:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 05:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
