@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
+| Growth Marketing Manager, Programs | Remote | [View →](https://www.remotejobscan.com/job/24769/growth-marketing-manager-programs/) |
 | Engineering Manager, Observability | On-site | [View →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
 | Member of Technical Staff (Secure Intelligence Institute) | On-site | [View →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
 | Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | On-site | [View →](https://www.remotejobscan.com/job/24767/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
@@ -41,8 +43,6 @@
 | Senior Customer Success Manager - French speaking (Remote) | Remote | [View →](https://www.remotejobscan.com/job/24760/senior-customer-success-manager-french-speaking-remote/) |
 | Senior Business Data Analyst - Finance | On-site | [View →](https://www.remotejobscan.com/job/24649/senior-business-data-analyst-finance/) |
 | Procurement Manager/ Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/procurement-manager-senior-procurement-specialist/) |
-| Staff/Senior Staff Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/24759/staffsenior-staff-engineer-offensive-security/) |
-| Financial Risk Product Manager 金融风控产品经理 | Remote | [View →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

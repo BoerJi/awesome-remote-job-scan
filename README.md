@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
+| 增长营销经理，项目 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24769/growth-marketing-manager-programs/) |
 | 可观测性工程经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
 | 安全智能研究所技术专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
 | 技术团队成员（软件工程师，AI政策与战略倡议） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24767/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
@@ -41,8 +43,6 @@
 | 高级客户成功经理 - 法语（远程） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24760/senior-customer-success-manager-french-speaking-remote/) |
 | 高级商业数据分析师 - 金融 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24649/senior-business-data-analyst-finance/) |
 | 采购经理/高级采购专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/procurement-manager-senior-procurement-specialist/) |
-| 高级/资深安全工程师，主动防御 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24759/staffsenior-staff-engineer-offensive-security/) |
-| Financial Risk Product Manager 金融风控产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/18807/financial-risk-product-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
