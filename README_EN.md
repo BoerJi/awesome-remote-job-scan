@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（18 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -41,7 +41,6 @@
 | Senior Cloud Platform Engineer - Control Plane | Remote | [View →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
 | Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 | Cloud Security Engineer | On-site | [View →](https://www.remotejobscan.com/job/24532/cloud-security-engineer/) |
-| Risk Control Operation Engineer | On-site | [View →](https://www.remotejobscan.com/job/24635/risk-control-operation-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 09:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 10:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
