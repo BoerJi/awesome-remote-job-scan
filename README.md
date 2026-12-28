@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5154</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5149</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 区块链风险控制分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
 | 高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24764/senior-product-manager/) |
 | 风险分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
 | GTM战略与运营经理，欧洲、中东、非洲及亚洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
@@ -42,7 +43,6 @@
 | 财务与管理报告助理经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24753/assistant-manager-financial-and-management-reporting/) |
 | 行情资讯产品实习生 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24754/product-intern/) |
 | Product Designer 产品设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24755/product-designer/) |
-| 高级软件工程师，数据库查询性能（SmithDB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24752/senior-software-engineer-database-query-performance-smithdb/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 16:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 16:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
