@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5157</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5158</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 风险分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
+| GTM战略与运营经理，欧洲、中东、非洲及亚洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
 | Senior Backend Engineer (Derivatives Trading) 高级后端工程师（衍生品交易方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24331/senior-backend-engineer-derivatives-trading/) |
 | Senior Backend Engineer (Unified Trading Account) 高级后端工程师（统一交易账户方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24332/senior-backend-engineer-unified-trading-account/) |
 | Compliance Test Engineer 合规测试工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
@@ -41,8 +43,6 @@
 | Product Designer 产品设计师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24755/product-designer/) |
 | 高级软件工程师，数据库查询性能（SmithDB） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24752/senior-software-engineer-database-query-performance-smithdb/) |
 | 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
-| 亚太区KOL负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
-| 高级云平台工程师 - 控制平面 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 13:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 13:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

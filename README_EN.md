@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5157</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5158</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Risk Analyst | Remote | [View →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
+| GTM Strategy & Operations Manager, EMEA | Remote | [View →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
 | Senior Backend Engineer (Derivatives Trading) 高级后端工程师（衍生品交易方向） | Remote | [View →](https://www.remotejobscan.com/job/24331/senior-backend-engineer-derivatives-trading/) |
 | Senior Backend Engineer (Unified Trading Account) 高级后端工程师（统一交易账户方向） | Remote | [View →](https://www.remotejobscan.com/job/24332/senior-backend-engineer-unified-trading-account/) |
 | Compliance Test Engineer 合规测试工程师 | Remote | [View →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
@@ -41,8 +43,6 @@
 | Product Designer 产品设计师 | Remote | [View →](https://www.remotejobscan.com/job/24755/product-designer/) |
 | Senior Software Engineer, Database Query Performance (SmithDB) | Remote | [View →](https://www.remotejobscan.com/job/24752/senior-software-engineer-database-query-performance-smithdb/) |
 | Blockchain Developer | On-site | [View →](https://www.remotejobscan.com/job/24751/blockchain-developer/) |
-| KOL Lead, APAC | Remote | [View →](https://www.remotejobscan.com/job/24749/kol-lead-apac/) |
-| Senior Cloud Platform Engineer - Control Plane | Remote | [View →](https://www.remotejobscan.com/job/24748/senior-cloud-platform-engineer-control-plane/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
