@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 | Blockchain Risk Control Analyst | On-site | [View →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
 | Senior Product Manager | Remote | [View →](https://www.remotejobscan.com/job/24764/senior-product-manager/) |
 | Risk Analyst | Remote | [View →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
@@ -42,7 +43,6 @@
 | Senior Compliance Analyst, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/24756/senior-compliance-analyst-financial-crime-compliance-qa/) |
 | Assistant Manager, Financial and Management Reporting | Hybrid | [View →](https://www.remotejobscan.com/job/24753/assistant-manager-financial-and-management-reporting/) |
 | Product Intern 行情资讯产品实习生 | Remote | [View →](https://www.remotejobscan.com/job/24754/product-intern/) |
-| Product Designer 产品设计师 | Remote | [View →](https://www.remotejobscan.com/job/24755/product-designer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 16:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 17:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
