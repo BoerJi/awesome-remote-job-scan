@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5138</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5142</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,7 +23,12 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Premier Sales — Prediction Markets | Hybrid | [View →](https://www.remotejobscan.com/job/24774/premier-sales-prediction-markets/) |
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
+| Full-Stack Engineer (Backend Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/24771/full-stack-engineer-backend-leaning-poland/) |
+| Full-Stack Engineer (Front-End Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/24772/full-stack-engineer-front-end-leaning-poland/) |
+| Sr. Software Engineer - Console Core API | Remote | [View →](https://www.remotejobscan.com/job/24773/sr-software-engineer-console-core-api/) |
+| Sales Strategy & Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24770/sales-strategy-operations-analyst/) |
 | Growth Marketing Manager, Programs | Remote | [View →](https://www.remotejobscan.com/job/24769/growth-marketing-manager-programs/) |
 | Engineering Manager, Observability | On-site | [View →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
 | Member of Technical Staff (Secure Intelligence Institute) | On-site | [View →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
@@ -38,11 +43,6 @@
 | Risk Analyst | Remote | [View →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
 | GTM Strategy & Operations Manager, EMEA | Remote | [View →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
 | Senior Backend Engineer (Derivatives Trading) 高级后端工程师（衍生品交易方向） | Remote | [View →](https://www.remotejobscan.com/job/24331/senior-backend-engineer-derivatives-trading/) |
-| Senior Backend Engineer (Unified Trading Account) 高级后端工程师（统一交易账户方向） | Remote | [View →](https://www.remotejobscan.com/job/24332/senior-backend-engineer-unified-trading-account/) |
-| Compliance Test Engineer 合规测试工程师 | Remote | [View →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
-| Senior Customer Success Manager - French speaking (Remote) | Remote | [View →](https://www.remotejobscan.com/job/24760/senior-customer-success-manager-french-speaking-remote/) |
-| Senior Business Data Analyst - Finance | On-site | [View →](https://www.remotejobscan.com/job/24649/senior-business-data-analyst-finance/) |
-| Procurement Manager/ Senior Procurement Specialist | Remote | [View →](https://www.remotejobscan.com/job/19993/procurement-manager-senior-procurement-specialist/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-28 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

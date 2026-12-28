@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5138</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5142</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,7 +23,12 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 顶级销售 — 预测市场 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24774/premier-sales-prediction-markets/) |
 | 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
+| 全栈工程师（后端倾向）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24771/full-stack-engineer-backend-leaning-poland/) |
+| 全栈工程师（偏前端）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24772/full-stack-engineer-front-end-leaning-poland/) |
+| 高级软件工程师 - 控制台核心API | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24773/sr-software-engineer-console-core-api/) |
+| 销售策略与运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24770/sales-strategy-operations-analyst/) |
 | 增长营销经理，项目 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24769/growth-marketing-manager-programs/) |
 | 可观测性工程经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
 | 安全智能研究所技术专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
@@ -38,11 +43,6 @@
 | 风险分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
 | GTM战略与运营经理，欧洲、中东、非洲及亚洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
 | Senior Backend Engineer (Derivatives Trading) 高级后端工程师（衍生品交易方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24331/senior-backend-engineer-derivatives-trading/) |
-| Senior Backend Engineer (Unified Trading Account) 高级后端工程师（统一交易账户方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24332/senior-backend-engineer-unified-trading-account/) |
-| Compliance Test Engineer 合规测试工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
-| 高级客户成功经理 - 法语（远程） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24760/senior-customer-success-manager-french-speaking-remote/) |
-| 高级商业数据分析师 - 金融 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24649/senior-business-data-analyst-finance/) |
-| 采购经理/高级采购专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/19993/procurement-manager-senior-procurement-specialist/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-28 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
