@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5126</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5124</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -35,13 +35,13 @@
 | Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | Senior HR Systems Manager | On-site | [View →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
 | Senior India GSI Partner Manager - West | Remote | [View →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
-| Senior GSI Partner Manager - India | Remote | [View →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
 | Senior GSI Partner Manager - AMER | Remote | [View →](https://www.remotejobscan.com/job/24777/senior-gsi-partner-manager-amer/) |
 | Premier Sales — Prediction Markets | Hybrid | [View →](https://www.remotejobscan.com/job/24774/premier-sales-prediction-markets/) |
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | Full-Stack Engineer (Backend Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/24771/full-stack-engineer-backend-leaning-poland/) |
 | Full-Stack Engineer (Front-End Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/24772/full-stack-engineer-front-end-leaning-poland/) |
 | Sr. Software Engineer - Console Core API | Remote | [View →](https://www.remotejobscan.com/job/24773/sr-software-engineer-console-core-api/) |
+| Sales Strategy & Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24770/sales-strategy-operations-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
