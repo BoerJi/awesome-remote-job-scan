@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5134</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5136</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
+| Member of Technical Staff (AI Software Engineer, Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/24782/member-of-technical-staff-ai-software-engineer-agent-engine/) |
+| Engineering Manager (Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/24781/engineering-manager-agent-engine/) |
 | Team Lead, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/24780/team-lead-financial-crime-compliance-qa/) |
 | Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | Senior HR Systems Manager | On-site | [View →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
@@ -39,9 +42,6 @@
 | Engineering Manager, Observability | On-site | [View →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
 | Member of Technical Staff (Secure Intelligence Institute) | On-site | [View →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
 | Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | On-site | [View →](https://www.remotejobscan.com/job/24767/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
-| Senior Manager, Platform Security | Remote | [View →](https://www.remotejobscan.com/job/11375/senior-manager-platform-security/) |
-| Senior Associate, Fraud Operations | Remote | [View →](https://www.remotejobscan.com/job/19226/senior-associate-fraud-operations/) |
-| Deployed Engineer (Early Career- SF) | On-site | [View →](https://www.remotejobscan.com/job/11693/deployed-engineer-early-career-sf/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
