@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5128</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5130</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| [CH]产品分析专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24785/ch-product-analytics-expert/) |
+| 法币、支付与欺诈风险负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24786/fiat-payments-fraud-risk-lead/) |
 | 高级数据分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 | 技术团队成员（AI软件工程师，智能体引擎） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24782/member-of-technical-staff-ai-software-engineer-agent-engine/) |
 | 工程经理（代理引擎） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24781/engineering-manager-agent-engine/) |
@@ -40,8 +42,6 @@
 | 销售策略与运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24770/sales-strategy-operations-analyst/) |
 | 增长营销经理，项目 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24769/growth-marketing-manager-programs/) |
 | 可观测性工程经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
-| 安全智能研究所技术专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
-| 技术团队成员（软件工程师，AI政策与战略倡议） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24767/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5128</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5130</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| [CH] Product Analytics Expert | On-site | [View →](https://www.remotejobscan.com/job/24785/ch-product-analytics-expert/) |
+| Fiat, Payments & Fraud Risk Lead | On-site | [View →](https://www.remotejobscan.com/job/24786/fiat-payments-fraud-risk-lead/) |
 | Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 | Member of Technical Staff (AI Software Engineer, Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/24782/member-of-technical-staff-ai-software-engineer-agent-engine/) |
 | Engineering Manager (Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/24781/engineering-manager-agent-engine/) |
@@ -40,8 +42,6 @@
 | Sales Strategy & Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24770/sales-strategy-operations-analyst/) |
 | Growth Marketing Manager, Programs | Remote | [View →](https://www.remotejobscan.com/job/24769/growth-marketing-manager-programs/) |
 | Engineering Manager, Observability | On-site | [View →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
-| Member of Technical Staff (Secure Intelligence Institute) | On-site | [View →](https://www.remotejobscan.com/job/20986/member-of-technical-staff-secure-intelligence-institute/) |
-| Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | On-site | [View →](https://www.remotejobscan.com/job/24767/member-of-technical-staff-software-engineer-ai-policy-and-strategic-initiatives/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 12:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 12:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
