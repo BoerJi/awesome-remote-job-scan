@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5130</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5129</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -35,13 +35,13 @@
 | Institutional Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | 高级人力资源系统经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
 | 高级印度GSI合作伙伴经理 - 西部 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
+| 高级GSI合作伙伴经理 - 印度 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
 | 高级GSI合作伙伴经理 - 美洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24777/senior-gsi-partner-manager-amer/) |
 | 顶级销售 — 预测市场 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24774/premier-sales-prediction-markets/) |
 | 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | 全栈工程师（后端倾向）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24771/full-stack-engineer-backend-leaning-poland/) |
 | 全栈工程师（偏前端）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24772/full-stack-engineer-front-end-leaning-poland/) |
 | 高级软件工程师 - 控制台核心API | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24773/sr-software-engineer-console-core-api/) |
-| 销售策略与运营分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24770/sales-strategy-operations-analyst/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 17:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 17:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
