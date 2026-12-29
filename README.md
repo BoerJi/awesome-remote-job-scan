@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级人力资源系统经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
 | 高级印度GSI合作伙伴经理 - 西部 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
 | 高级GSI合作伙伴经理 - 印度 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
 | 高级GSI合作伙伴经理 - 美洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24777/senior-gsi-partner-manager-amer/) |
@@ -42,7 +43,6 @@
 | 区块链风险控制分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
 | 定价主管（美国东海岸驻地） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24765/head-of-pricing-east-coast-based/) |
 | 安全运维工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
-| 高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24764/senior-product-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 03:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 03:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
