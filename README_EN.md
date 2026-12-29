@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | Senior HR Systems Manager | On-site | [View →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
 | Senior India GSI Partner Manager - West | Remote | [View →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
 | Senior GSI Partner Manager - India | Remote | [View →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
@@ -42,7 +43,6 @@
 | Deployed Engineer (Early Career- SF) | On-site | [View →](https://www.remotejobscan.com/job/11693/deployed-engineer-early-career-sf/) |
 | Blockchain Risk Control Analyst | On-site | [View →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
 | Head of Pricing (East Coast Based) | Remote | [View →](https://www.remotejobscan.com/job/24765/head-of-pricing-east-coast-based/) |
-| Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 03:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 04:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
