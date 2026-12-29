@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5129</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5130</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,7 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| [EU] ICT事件经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
+| 高级研究运营经理 - 15个月合同 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24800/senior-research-operations-manager-15-month-contract/) |
 | 信任与安全软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24157/software-engineer-trust-safety/) |
+| 反滥用自动化工程师，信任与安全 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24799/anti-abuse-automation-engineer-trust-safety/) |
 | 软件工程师，应届生 (2027) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24798/software-engineer-new-grad-2027/) |
 | 高级/资深移动交易软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
 | 云基础设施高级工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18685/staff-engineer-cloud-infrastructure/) |
@@ -39,9 +42,6 @@
 | 全球医疗行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24790/global-healthcare-industry-lead/) |
 | 全球银行与金融服务行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24789/global-banking-financial-services-industry-lead/) |
 | 欧盟产品运营专家 - 资产与流动性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24787/eu-product-operations-expert-assets-liquidity/) |
-| [CH]产品分析专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24785/ch-product-analytics-expert/) |
-| 法币、支付与欺诈风险负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24786/fiat-payments-fraud-risk-lead/) |
-| 高级数据分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

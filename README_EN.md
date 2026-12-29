@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5129</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5130</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,7 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| [EU] ICT Incident Manager | On-site | [View →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
+| Senior Research Operations Manager - 15 Month Contract | Remote | [View →](https://www.remotejobscan.com/job/24800/senior-research-operations-manager-15-month-contract/) |
 | Software Engineer, Trust & Safety | Remote | [View →](https://www.remotejobscan.com/job/24157/software-engineer-trust-safety/) |
+| Anti-Abuse Automation Engineer, Trust & Safety | Hybrid | [View →](https://www.remotejobscan.com/job/24799/anti-abuse-automation-engineer-trust-safety/) |
 | Software Engineer, New Grad (2027) | On-site | [View →](https://www.remotejobscan.com/job/24798/software-engineer-new-grad-2027/) |
 | Senior/Staff Software Engineer, Mobile Trading | On-site | [View →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
 | Staff Engineer, Cloud Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/18685/staff-engineer-cloud-infrastructure/) |
@@ -38,9 +41,6 @@
 | Global Healthcare Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/24790/global-healthcare-industry-lead/) |
 | Global Banking & Financial Services Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/24789/global-banking-financial-services-industry-lead/) |
 | EU Product Operations Expert - Assets & Liquidity | Remote | [View →](https://www.remotejobscan.com/job/24787/eu-product-operations-expert-assets-liquidity/) |
-| [CH] Product Analytics Expert | On-site | [View →](https://www.remotejobscan.com/job/24785/ch-product-analytics-expert/) |
-| Fiat, Payments & Fraud Risk Lead | On-site | [View →](https://www.remotejobscan.com/job/24786/fiat-payments-fraud-risk-lead/) |
-| Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
