@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5129</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5130</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| EU Product Operations Expert - Assets & Liquidity | Remote | [View →](https://www.remotejobscan.com/job/24787/eu-product-operations-expert-assets-liquidity/) |
 | [CH] Product Analytics Expert | On-site | [View →](https://www.remotejobscan.com/job/24785/ch-product-analytics-expert/) |
 | Fiat, Payments & Fraud Risk Lead | On-site | [View →](https://www.remotejobscan.com/job/24786/fiat-payments-fraud-risk-lead/) |
 | Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
@@ -41,7 +42,6 @@
 | Sr. Software Engineer - Console Core API | Remote | [View →](https://www.remotejobscan.com/job/24773/sr-software-engineer-console-core-api/) |
 | Sales Strategy & Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24770/sales-strategy-operations-analyst/) |
 | Growth Marketing Manager, Programs | Remote | [View →](https://www.remotejobscan.com/job/24769/growth-marketing-manager-programs/) |
-| Engineering Manager, Observability | On-site | [View →](https://www.remotejobscan.com/job/24768/engineering-manager-observability/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
