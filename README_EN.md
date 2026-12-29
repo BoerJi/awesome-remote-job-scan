@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5136</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5138</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Team Lead, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/24780/team-lead-financial-crime-compliance-qa/) |
 | Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | Senior HR Systems Manager | On-site | [View →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
 | Senior India GSI Partner Manager - West | Remote | [View →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
@@ -41,8 +42,6 @@
 | Senior Manager, Platform Security | Remote | [View →](https://www.remotejobscan.com/job/11375/senior-manager-platform-security/) |
 | Senior Associate, Fraud Operations | Remote | [View →](https://www.remotejobscan.com/job/19226/senior-associate-fraud-operations/) |
 | Deployed Engineer (Early Career- SF) | On-site | [View →](https://www.remotejobscan.com/job/11693/deployed-engineer-early-career-sf/) |
-| Blockchain Risk Control Analyst | On-site | [View →](https://www.remotejobscan.com/job/24523/blockchain-risk-control-analyst/) |
-| Head of Pricing (East Coast Based) | Remote | [View →](https://www.remotejobscan.com/job/24765/head-of-pricing-east-coast-based/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 07:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 07:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
