@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5122</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5129</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,14 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Software Engineer, Trust & Safety | Remote | [View →](https://www.remotejobscan.com/job/24157/software-engineer-trust-safety/) |
+| Software Engineer, New Grad (2027) | On-site | [View →](https://www.remotejobscan.com/job/24798/software-engineer-new-grad-2027/) |
+| Senior/Staff Software Engineer, Mobile Trading | On-site | [View →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
+| Staff Engineer, Cloud Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/18685/staff-engineer-cloud-infrastructure/) |
+| Staff Machine Learning Engineer, Risk & AI | On-site | [View →](https://www.remotejobscan.com/job/19672/staff-machine-learning-engineer-risk-ai/) |
+| Staff Engineer, Payment | On-site | [View →](https://www.remotejobscan.com/job/20095/staff-engineer-payment/) |
+| Staff Machine Learning Engineer, Data Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/19324/staff-machine-learning-engineer-data-infrastructure/) |
+| Sr Machine Learning Engineer, Data Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/19848/sr-machine-learning-engineer-data-infrastructure/) |
 | Strategic Channel Manager | France | Remote | Remote | [View →](https://www.remotejobscan.com/job/24797/strategic-channel-manager-france-remote/) |
 | Senior Manager, Operations Enablement | Remote | [View →](https://www.remotejobscan.com/job/24795/senior-manager-operations-enablement/) |
 | Manager, Strategic Implementations - Americas | Remote | [View →](https://www.remotejobscan.com/job/24793/manager-strategic-implementations-americas/) |
@@ -33,14 +41,6 @@
 | [CH] Product Analytics Expert | On-site | [View →](https://www.remotejobscan.com/job/24785/ch-product-analytics-expert/) |
 | Fiat, Payments & Fraud Risk Lead | On-site | [View →](https://www.remotejobscan.com/job/24786/fiat-payments-fraud-risk-lead/) |
 | Senior Data Analyst | On-site | [View →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
-| Member of Technical Staff (AI Software Engineer, Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/24782/member-of-technical-staff-ai-software-engineer-agent-engine/) |
-| Engineering Manager (Agent Engine) | On-site | [View →](https://www.remotejobscan.com/job/24781/engineering-manager-agent-engine/) |
-| Team Lead, Financial Crime Compliance QA | On-site | [View →](https://www.remotejobscan.com/job/24780/team-lead-financial-crime-compliance-qa/) |
-| Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
-| Senior HR Systems Manager | On-site | [View →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
-| Senior India GSI Partner Manager - West | Remote | [View →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
-| Senior GSI Partner Manager - India | Remote | [View →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
-| Senior GSI Partner Manager - AMER | Remote | [View →](https://www.remotejobscan.com/job/24777/senior-gsi-partner-manager-amer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

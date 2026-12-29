@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5122</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5129</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,14 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 信任与安全软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24157/software-engineer-trust-safety/) |
+| 软件工程师，应届生 (2027) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24798/software-engineer-new-grad-2027/) |
+| 高级/资深移动交易软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
+| 云基础设施高级工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18685/staff-engineer-cloud-infrastructure/) |
+| 风险与AI团队机器学习工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19672/staff-machine-learning-engineer-risk-ai/) |
+| 支付高级工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20095/staff-engineer-payment/) |
+| 数据基础设施机器学习工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19324/staff-machine-learning-engineer-data-infrastructure/) |
+| 高级机器学习工程师，数据基础设施 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19848/sr-machine-learning-engineer-data-infrastructure/) |
 | 战略渠道经理 | 法国 | 远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24797/strategic-channel-manager-france-remote/) |
 | 运营赋能高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24795/senior-manager-operations-enablement/) |
 | 高级运营赋能经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24794/senior-manager-operations-enablement/) |
@@ -34,14 +42,6 @@
 | [CH]产品分析专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24785/ch-product-analytics-expert/) |
 | 法币、支付与欺诈风险负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24786/fiat-payments-fraud-risk-lead/) |
 | 高级数据分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24654/senior-data-analyst/) |
-| 技术团队成员（AI软件工程师，智能体引擎） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24782/member-of-technical-staff-ai-software-engineer-agent-engine/) |
-| 工程经理（代理引擎） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24781/engineering-manager-agent-engine/) |
-| 金融犯罪合规质量保证团队负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24780/team-lead-financial-crime-compliance-qa/) |
-| Institutional Relationship Management | 远程 | [查看详情 →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
-| 高级人力资源系统经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
-| 西印度GSI合作伙伴经理 - 高级 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
-| 高级GSI合作伙伴经理 - 印度 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
-| 高级GSI合作伙伴经理 - 美洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24777/senior-gsi-partner-manager-amer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 21:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 21:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
