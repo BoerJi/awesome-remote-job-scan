@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5136</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5139</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级印度GSI合作伙伴经理 - 西部 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
+| 高级GSI合作伙伴经理 - 印度 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
+| 高级GSI合作伙伴经理 - 美洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24777/senior-gsi-partner-manager-amer/) |
 | 顶级销售 — 预测市场 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24774/premier-sales-prediction-markets/) |
 | 高级合规经理（金融犯罪合规风险评估、RCSA与合规控制清单） | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | 全栈工程师（后端倾向）- 波兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24771/full-stack-engineer-backend-leaning-poland/) |
@@ -40,9 +43,6 @@
 | 定价主管（美国东海岸驻地） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24765/head-of-pricing-east-coast-based/) |
 | 安全运维工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 | 高级产品经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24764/senior-product-manager/) |
-| 风险分析师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
-| GTM战略与运营经理，欧洲、中东、非洲及亚洲 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
-| Senior Backend Engineer (Derivatives Trading) 高级后端工程师（衍生品交易方向） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24331/senior-backend-engineer-derivatives-trading/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 02:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-29 02:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

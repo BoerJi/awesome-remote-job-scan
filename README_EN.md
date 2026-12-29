@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5136</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5139</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior India GSI Partner Manager - West | Remote | [View →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
+| Senior GSI Partner Manager - India | Remote | [View →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
+| Senior GSI Partner Manager - AMER | Remote | [View →](https://www.remotejobscan.com/job/24777/senior-gsi-partner-manager-amer/) |
 | Premier Sales — Prediction Markets | Hybrid | [View →](https://www.remotejobscan.com/job/24774/premier-sales-prediction-markets/) |
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
 | Full-Stack Engineer (Backend Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/24771/full-stack-engineer-backend-leaning-poland/) |
@@ -40,9 +43,6 @@
 | Head of Pricing (East Coast Based) | Remote | [View →](https://www.remotejobscan.com/job/24765/head-of-pricing-east-coast-based/) |
 | Security Operations Engineer | On-site | [View →](https://www.remotejobscan.com/job/24640/security-operations-engineer/) |
 | Senior Product Manager | Remote | [View →](https://www.remotejobscan.com/job/24764/senior-product-manager/) |
-| Risk Analyst | Remote | [View →](https://www.remotejobscan.com/job/24763/risk-analyst/) |
-| GTM Strategy & Operations Manager, EMEA | Remote | [View →](https://www.remotejobscan.com/job/24762/gtm-strategy-operations-manager-emea/) |
-| Senior Backend Engineer (Derivatives Trading) 高级后端工程师（衍生品交易方向） | Remote | [View →](https://www.remotejobscan.com/job/24331/senior-backend-engineer-derivatives-trading/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -155,6 +155,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 02:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 02:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
