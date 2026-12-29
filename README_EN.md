@@ -23,6 +23,8 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Global Healthcare Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/24790/global-healthcare-industry-lead/) |
+| Global Banking & Financial Services Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/24789/global-banking-financial-services-industry-lead/) |
 | EU Product Operations Expert - Assets & Liquidity | Remote | [View →](https://www.remotejobscan.com/job/24787/eu-product-operations-expert-assets-liquidity/) |
 | [CH] Product Analytics Expert | On-site | [View →](https://www.remotejobscan.com/job/24785/ch-product-analytics-expert/) |
 | Fiat, Payments & Fraud Risk Lead | On-site | [View →](https://www.remotejobscan.com/job/24786/fiat-payments-fraud-risk-lead/) |
@@ -33,7 +35,6 @@
 | Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | Senior HR Systems Manager | On-site | [View →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
 | Senior India GSI Partner Manager - West | Remote | [View →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
-| Senior GSI Partner Manager - India | Remote | [View →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
 | Senior GSI Partner Manager - AMER | Remote | [View →](https://www.remotejobscan.com/job/24777/senior-gsi-partner-manager-amer/) |
 | Premier Sales — Prediction Markets | Hybrid | [View →](https://www.remotejobscan.com/job/24774/premier-sales-prediction-markets/) |
 | Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
@@ -41,7 +42,6 @@
 | Full-Stack Engineer (Front-End Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/24772/full-stack-engineer-front-end-leaning-poland/) |
 | Sr. Software Engineer - Console Core API | Remote | [View →](https://www.remotejobscan.com/job/24773/sr-software-engineer-console-core-api/) |
 | Sales Strategy & Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24770/sales-strategy-operations-analyst/) |
-| Growth Marketing Manager, Programs | Remote | [View →](https://www.remotejobscan.com/job/24769/growth-marketing-manager-programs/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
