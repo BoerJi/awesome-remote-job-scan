@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5124</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5122</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Strategic Channel Manager | France | Remote | Remote | [View →](https://www.remotejobscan.com/job/24797/strategic-channel-manager-france-remote/) |
+| Senior Manager, Operations Enablement | Remote | [View →](https://www.remotejobscan.com/job/24795/senior-manager-operations-enablement/) |
+| Manager, Strategic Implementations - Americas | Remote | [View →](https://www.remotejobscan.com/job/24793/manager-strategic-implementations-americas/) |
+| Procurement Manager | Remote | [View →](https://www.remotejobscan.com/job/24796/procurement-manager/) |
 | Global Healthcare Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/24790/global-healthcare-industry-lead/) |
 | Global Banking & Financial Services Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/24789/global-banking-financial-services-industry-lead/) |
 | EU Product Operations Expert - Assets & Liquidity | Remote | [View →](https://www.remotejobscan.com/job/24787/eu-product-operations-expert-assets-liquidity/) |
@@ -35,13 +39,8 @@
 | Institutional Relationship Management | Remote | [View →](https://www.remotejobscan.com/job/7446/institutional-relationship-management/) |
 | Senior HR Systems Manager | On-site | [View →](https://www.remotejobscan.com/job/24661/senior-hr-systems-manager/) |
 | Senior India GSI Partner Manager - West | Remote | [View →](https://www.remotejobscan.com/job/24779/senior-india-gsi-partner-manager-west/) |
+| Senior GSI Partner Manager - India | Remote | [View →](https://www.remotejobscan.com/job/24778/senior-gsi-partner-manager-india/) |
 | Senior GSI Partner Manager - AMER | Remote | [View →](https://www.remotejobscan.com/job/24777/senior-gsi-partner-manager-amer/) |
-| Premier Sales — Prediction Markets | Hybrid | [View →](https://www.remotejobscan.com/job/24774/premier-sales-prediction-markets/) |
-| Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory) | On-site | [View →](https://www.remotejobscan.com/job/24304/senior-compliance-manager-fcc-risk-assessment-rcsa-compliance-control-inventory/) |
-| Full-Stack Engineer (Backend Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/24771/full-stack-engineer-backend-leaning-poland/) |
-| Full-Stack Engineer (Front-End Leaning) - Poland | Remote | [View →](https://www.remotejobscan.com/job/24772/full-stack-engineer-front-end-leaning-poland/) |
-| Sr. Software Engineer - Console Core API | Remote | [View →](https://www.remotejobscan.com/job/24773/sr-software-engineer-console-core-api/) |
-| Sales Strategy & Operations Analyst | Remote | [View →](https://www.remotejobscan.com/job/24770/sales-strategy-operations-analyst/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-29 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
