@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5126</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5124</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 安全IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
 | 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24802/blockchain-developer/) |
 | 美洲交易运营 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24801/deal-operations-amer/) |
 | [EU] ICT事件经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
@@ -41,7 +42,6 @@
 | 高级运营赋能经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24794/senior-manager-operations-enablement/) |
 | 美洲战略实施经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24793/manager-strategic-implementations-americas/) |
 | 采购经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24796/procurement-manager/) |
-| 全球医疗行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24790/global-healthcare-industry-lead/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 03:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 03:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
