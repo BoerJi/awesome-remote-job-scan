@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5108</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5106</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 产品安全工程师，攻击性安全 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | 监管合规总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24815/regulatory-compliance-director/) |
 | 特权访问销售专家，企业版（Apono） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24813/privilege-access-sales-specialist-enterprise-apono/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24809/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
@@ -41,7 +42,6 @@
 | 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24802/blockchain-developer/) |
 | 美洲交易运营 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24801/deal-operations-amer/) |
 | [EU] ICT事件经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
-| 高级研究运营经理 - 15个月合同 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24800/senior-research-operations-manager-15-month-contract/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 19:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 19:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

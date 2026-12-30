@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5108</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5106</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | Regulatory Compliance Director | On-site | [View →](https://www.remotejobscan.com/job/24815/regulatory-compliance-director/) |
 | Privilege Access Sales Specialist, Enterprise (Apono) | Remote | [View →](https://www.remotejobscan.com/job/24813/privilege-access-sales-specialist-enterprise-apono/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/24809/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
@@ -41,7 +42,6 @@
 | Blockchain Developer | On-site | [View →](https://www.remotejobscan.com/job/24802/blockchain-developer/) |
 | Deal Operations, AMER | Hybrid | [View →](https://www.remotejobscan.com/job/24801/deal-operations-amer/) |
 | [EU] ICT Incident Manager | On-site | [View →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
-| Senior Research Operations Manager - 15 Month Contract | Remote | [View →](https://www.remotejobscan.com/job/24800/senior-research-operations-manager-15-month-contract/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
