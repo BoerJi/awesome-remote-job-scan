@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5121</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5119</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Forward-Deployed Engineer - EMEA (France) | Remote | [View →](https://www.remotejobscan.com/job/24805/senior-forward-deployed-engineer-emea-france/) |
 | Principal/Senior Product Manager, AI & Web3 Wallet | On-site | [View →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | Senior/Staff Engineer - Trading Exchange Middle Platform | On-site | [View →](https://www.remotejobscan.com/job/12174/seniorstaff-engineer-trading-exchange-middle-platform/) |
 | Compliance Test Engineer 合规测试工程师 | Remote | [View →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
@@ -40,7 +41,6 @@
 | Staff Machine Learning Engineer, Risk & AI | On-site | [View →](https://www.remotejobscan.com/job/19672/staff-machine-learning-engineer-risk-ai/) |
 | Staff Engineer, Payment | On-site | [View →](https://www.remotejobscan.com/job/20095/staff-engineer-payment/) |
 | Staff Machine Learning Engineer, Data Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/19324/staff-machine-learning-engineer-data-infrastructure/) |
-| Sr Machine Learning Engineer, Data Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/19848/sr-machine-learning-engineer-data-infrastructure/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
