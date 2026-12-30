@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5102</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5100</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 合规分析师，市场监控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23613/compliance-analyst-market-surveillance/) |
+| 市场监控合规分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18509/compliance-analyst-market-surveillance/) |
 | (高级)税务专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24816/senior-tax-specialist/) |
 | 产品安全工程师，攻击性安全 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | 监管合规总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24815/regulatory-compliance-director/) |
@@ -40,8 +42,6 @@
 | Compliance Test Engineer 合规测试工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 | 总回报高级经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
 | 安全IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
-| 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24802/blockchain-developer/) |
-| 美洲交易运营 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24801/deal-operations-amer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 22:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 22:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

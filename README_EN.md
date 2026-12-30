@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5102</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5100</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/23613/compliance-analyst-market-surveillance/) |
 | (Senior) Tax Specialist | On-site | [View →](https://www.remotejobscan.com/job/24816/senior-tax-specialist/) |
 | Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | Regulatory Compliance Director | On-site | [View →](https://www.remotejobscan.com/job/24815/regulatory-compliance-director/) |
@@ -40,8 +41,6 @@
 | Compliance Test Engineer 合规测试工程师 | Remote | [View →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 | Total Rewards Senior Manager | On-site | [View →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
 | Security IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
-| Blockchain Developer | On-site | [View →](https://www.remotejobscan.com/job/24802/blockchain-developer/) |
-| Deal Operations, AMER | Hybrid | [View →](https://www.remotejobscan.com/job/24801/deal-operations-amer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 22:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 22:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
