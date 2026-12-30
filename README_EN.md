@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5124</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5125</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Total Rewards Senior Manager | On-site | [View →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
 | Security IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
 | Blockchain Developer | On-site | [View →](https://www.remotejobscan.com/job/24802/blockchain-developer/) |
 | Deal Operations, AMER | Hybrid | [View →](https://www.remotejobscan.com/job/24801/deal-operations-amer/) |
@@ -40,7 +41,6 @@
 | Strategic Channel Manager | France | Remote | Remote | [View →](https://www.remotejobscan.com/job/24797/strategic-channel-manager-france-remote/) |
 | Senior Manager, Operations Enablement | Remote | [View →](https://www.remotejobscan.com/job/24795/senior-manager-operations-enablement/) |
 | Manager, Strategic Implementations - Americas | Remote | [View →](https://www.remotejobscan.com/job/24793/manager-strategic-implementations-americas/) |
-| Procurement Manager | Remote | [View →](https://www.remotejobscan.com/job/24796/procurement-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 04:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 04:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
