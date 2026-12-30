@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5123</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5120</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Principal/Senior Product Manager, AI & Web3 Wallet | On-site | [View →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | Compliance Test Engineer 合规测试工程师 | Remote | [View →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 | Total Rewards Senior Manager | On-site | [View →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
 | Security IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
@@ -40,7 +41,6 @@
 | Staff Machine Learning Engineer, Data Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/19324/staff-machine-learning-engineer-data-infrastructure/) |
 | Sr Machine Learning Engineer, Data Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/19848/sr-machine-learning-engineer-data-infrastructure/) |
 | Strategic Channel Manager | France | Remote | Remote | [View →](https://www.remotejobscan.com/job/24797/strategic-channel-manager-france-remote/) |
-| Senior Manager, Operations Enablement | Remote | [View →](https://www.remotejobscan.com/job/24795/senior-manager-operations-enablement/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 08:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 08:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

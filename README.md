@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5123</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5120</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | Compliance Test Engineer 合规测试工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 | 总回报高级经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
 | 安全IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
@@ -40,8 +41,6 @@
 | 数据基础设施机器学习工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19324/staff-machine-learning-engineer-data-infrastructure/) |
 | 高级机器学习工程师，数据基础设施 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19848/sr-machine-learning-engineer-data-infrastructure/) |
 | 战略渠道经理 | 法国 | 远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24797/strategic-channel-manager-france-remote/) |
-| 运营赋能高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24795/senior-manager-operations-enablement/) |
-| 高级运营赋能经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24794/senior-manager-operations-enablement/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 08:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 08:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
