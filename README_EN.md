@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5117</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5118</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Data Analyst Lead | On-site | [View →](https://www.remotejobscan.com/job/24806/data-analyst-lead/) |
 | Lead IT Engineer | On-site | [View →](https://www.remotejobscan.com/job/24551/lead-it-engineer/) |
 | Payments Product Owner | On-site | [View →](https://www.remotejobscan.com/job/24554/payments-product-owner/) |
 | Senior Forward-Deployed Engineer - EMEA (France) | Remote | [View →](https://www.remotejobscan.com/job/24805/senior-forward-deployed-engineer-emea-france/) |
@@ -40,7 +41,6 @@
 | Software Engineer, New Grad (2027) | On-site | [View →](https://www.remotejobscan.com/job/24798/software-engineer-new-grad-2027/) |
 | Senior/Staff Software Engineer, Mobile Trading | On-site | [View →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
 | Staff Engineer, Cloud Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/18685/staff-engineer-cloud-infrastructure/) |
-| Staff Machine Learning Engineer, Risk & AI | On-site | [View →](https://www.remotejobscan.com/job/19672/staff-machine-learning-engineer-risk-ai/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

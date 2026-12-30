@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5117</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5118</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 数据分析师主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24806/data-analyst-lead/) |
 | 首席IT工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24551/lead-it-engineer/) |
 | 支付产品负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24554/payments-product-owner/) |
 | 高级前派工程师 - EMEA（法国） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24805/senior-forward-deployed-engineer-emea-france/) |
@@ -40,7 +41,6 @@
 | 软件工程师，应届生 (2027) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24798/software-engineer-new-grad-2027/) |
 | 高级/资深移动交易软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
 | 云基础设施高级工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18685/staff-engineer-cloud-infrastructure/) |
-| 风险与AI团队机器学习工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19672/staff-machine-learning-engineer-risk-ai/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 13:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 13:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
