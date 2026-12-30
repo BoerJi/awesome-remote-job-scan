@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5125</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5123</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Compliance Test Engineer 合规测试工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 | 总回报高级经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
 | 安全IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
 | 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24802/blockchain-developer/) |
@@ -41,7 +42,6 @@
 | 战略渠道经理 | 法国 | 远程 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24797/strategic-channel-manager-france-remote/) |
 | 运营赋能高级经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24795/senior-manager-operations-enablement/) |
 | 高级运营赋能经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24794/senior-manager-operations-enablement/) |
-| 美洲战略实施经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24793/manager-strategic-implementations-americas/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 06:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 06:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

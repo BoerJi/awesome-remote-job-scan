@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5125</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5123</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Compliance Test Engineer 合规测试工程师 | Remote | [View →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 | Total Rewards Senior Manager | On-site | [View →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
 | Security IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
 | Blockchain Developer | On-site | [View →](https://www.remotejobscan.com/job/24802/blockchain-developer/) |
@@ -40,7 +41,6 @@
 | Sr Machine Learning Engineer, Data Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/19848/sr-machine-learning-engineer-data-infrastructure/) |
 | Strategic Channel Manager | France | Remote | Remote | [View →](https://www.remotejobscan.com/job/24797/strategic-channel-manager-france-remote/) |
 | Senior Manager, Operations Enablement | Remote | [View →](https://www.remotejobscan.com/job/24795/senior-manager-operations-enablement/) |
-| Manager, Strategic Implementations - Americas | Remote | [View →](https://www.remotejobscan.com/job/24793/manager-strategic-implementations-americas/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 06:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 06:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
