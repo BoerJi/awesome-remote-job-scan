@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5118</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5116</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| IT Application Manager | On-site | [View →](https://www.remotejobscan.com/job/24571/it-application-manager/) |
 | Data Analyst Lead | On-site | [View →](https://www.remotejobscan.com/job/24806/data-analyst-lead/) |
 | Lead IT Engineer | On-site | [View →](https://www.remotejobscan.com/job/24551/lead-it-engineer/) |
 | Payments Product Owner | On-site | [View →](https://www.remotejobscan.com/job/24554/payments-product-owner/) |
@@ -40,7 +41,6 @@
 | Anti-Abuse Automation Engineer, Trust & Safety | Hybrid | [View →](https://www.remotejobscan.com/job/24799/anti-abuse-automation-engineer-trust-safety/) |
 | Software Engineer, New Grad (2027) | On-site | [View →](https://www.remotejobscan.com/job/24798/software-engineer-new-grad-2027/) |
 | Senior/Staff Software Engineer, Mobile Trading | On-site | [View →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
-| Staff Engineer, Cloud Infrastructure | On-site | [View →](https://www.remotejobscan.com/job/18685/staff-engineer-cloud-infrastructure/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
