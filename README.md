@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5116</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5115</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,7 +23,10 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24809/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
+| 行政主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24808/admin-lead/) |
 | IT应用经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24571/it-application-manager/) |
+| 全球员工关系合作伙伴负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24807/global-employee-relations-partner-lead/) |
 | 数据分析师主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24806/data-analyst-lead/) |
 | 首席IT工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24551/lead-it-engineer/) |
 | 支付产品负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24554/payments-product-owner/) |
@@ -38,9 +41,6 @@
 | [EU] ICT事件经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
 | 高级研究运营经理 - 15个月合同 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24800/senior-research-operations-manager-15-month-contract/) |
 | 信任与安全软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24157/software-engineer-trust-safety/) |
-| 反滥用自动化工程师，信任与安全 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24799/anti-abuse-automation-engineer-trust-safety/) |
-| 软件工程师，应届生 (2027) | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24798/software-engineer-new-grad-2027/) |
-| 高级/资深移动交易软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5116</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5115</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,7 +23,10 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/24809/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
+| Admin Lead | On-site | [View →](https://www.remotejobscan.com/job/24808/admin-lead/) |
 | IT Application Manager | On-site | [View →](https://www.remotejobscan.com/job/24571/it-application-manager/) |
+| Global Employee Relations Partner Lead | Remote | [View →](https://www.remotejobscan.com/job/24807/global-employee-relations-partner-lead/) |
 | Data Analyst Lead | On-site | [View →](https://www.remotejobscan.com/job/24806/data-analyst-lead/) |
 | Lead IT Engineer | On-site | [View →](https://www.remotejobscan.com/job/24551/lead-it-engineer/) |
 | Payments Product Owner | On-site | [View →](https://www.remotejobscan.com/job/24554/payments-product-owner/) |
@@ -38,9 +41,6 @@
 | [EU] ICT Incident Manager | On-site | [View →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
 | Senior Research Operations Manager - 15 Month Contract | Remote | [View →](https://www.remotejobscan.com/job/24800/senior-research-operations-manager-15-month-contract/) |
 | Software Engineer, Trust & Safety | Remote | [View →](https://www.remotejobscan.com/job/24157/software-engineer-trust-safety/) |
-| Anti-Abuse Automation Engineer, Trust & Safety | Hybrid | [View →](https://www.remotejobscan.com/job/24799/anti-abuse-automation-engineer-trust-safety/) |
-| Software Engineer, New Grad (2027) | On-site | [View →](https://www.remotejobscan.com/job/24798/software-engineer-new-grad-2027/) |
-| Senior/Staff Software Engineer, Mobile Trading | On-site | [View →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
