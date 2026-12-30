@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5115</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5117</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,8 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 首席IT工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24551/lead-it-engineer/) |
+| 支付产品负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24554/payments-product-owner/) |
 | 高级前派工程师 - EMEA（法国） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24805/senior-forward-deployed-engineer-emea-france/) |
 | AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | 高级/核心工程师 - 交易交换中间平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/12174/seniorstaff-engineer-trading-exchange-middle-platform/) |
@@ -39,8 +41,6 @@
 | 高级/资深移动交易软件工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/8900/seniorstaff-software-engineer-mobile-trading/) |
 | 云基础设施高级工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18685/staff-engineer-cloud-infrastructure/) |
 | 风险与AI团队机器学习工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19672/staff-machine-learning-engineer-risk-ai/) |
-| 支付高级工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/20095/staff-engineer-payment/) |
-| 数据基础设施机器学习工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19324/staff-machine-learning-engineer-data-infrastructure/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
