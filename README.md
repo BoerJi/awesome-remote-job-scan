@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5129</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5130</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 区块链开发者 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24802/blockchain-developer/) |
 | 美洲交易运营 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24801/deal-operations-amer/) |
 | [EU] ICT事件经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
 | 高级研究运营经理 - 15个月合同 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24800/senior-research-operations-manager-15-month-contract/) |
@@ -41,7 +42,6 @@
 | 美洲战略实施经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24793/manager-strategic-implementations-americas/) |
 | 采购经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24796/procurement-manager/) |
 | 全球医疗行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24790/global-healthcare-industry-lead/) |
-| 全球银行与金融服务行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24789/global-banking-financial-services-industry-lead/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 01:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 01:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
