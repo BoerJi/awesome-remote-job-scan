@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 美洲战略实施经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24817/manager-strategic-implementations-americas/) |
 | 合规分析师，市场监控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23613/compliance-analyst-market-surveillance/) |
 | 市场监控合规分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18509/compliance-analyst-market-surveillance/) |
 | (高级)税务专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24816/senior-tax-specialist/) |
@@ -41,7 +42,6 @@
 | 高级/核心工程师 - 交易交换中间平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/12174/seniorstaff-engineer-trading-exchange-middle-platform/) |
 | Compliance Test Engineer 合规测试工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 | 总回报高级经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
-| 安全IT支持工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 23:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 23:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

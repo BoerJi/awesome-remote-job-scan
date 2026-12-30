@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Manager, Strategic Implementations - Americas | Remote | [View →](https://www.remotejobscan.com/job/24817/manager-strategic-implementations-americas/) |
 | Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/23613/compliance-analyst-market-surveillance/) |
 | (Senior) Tax Specialist | On-site | [View →](https://www.remotejobscan.com/job/24816/senior-tax-specialist/) |
 | Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
@@ -40,7 +41,6 @@
 | Senior/Staff Engineer - Trading Exchange Middle Platform | On-site | [View →](https://www.remotejobscan.com/job/12174/seniorstaff-engineer-trading-exchange-middle-platform/) |
 | Compliance Test Engineer 合规测试工程师 | Remote | [View →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 | Total Rewards Senior Manager | On-site | [View →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
-| Security IT Support Engineer | On-site | [View →](https://www.remotejobscan.com/job/24803/security-it-support-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 23:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 23:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
