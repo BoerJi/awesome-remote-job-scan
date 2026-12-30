@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 美洲交易运营 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24801/deal-operations-amer/) |
 | [EU] ICT事件经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
 | 高级研究运营经理 - 15个月合同 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24800/senior-research-operations-manager-15-month-contract/) |
 | 信任与安全软件工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24157/software-engineer-trust-safety/) |
@@ -41,7 +42,6 @@
 | 采购经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24796/procurement-manager/) |
 | 全球医疗行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24790/global-healthcare-industry-lead/) |
 | 全球银行与金融服务行业负责人 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24789/global-banking-financial-services-industry-lead/) |
-| 欧盟产品运营专家 - 资产与流动性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24787/eu-product-operations-expert-assets-liquidity/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 00:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-30 00:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

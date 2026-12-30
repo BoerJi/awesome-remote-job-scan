@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Deal Operations, AMER | Hybrid | [View →](https://www.remotejobscan.com/job/24801/deal-operations-amer/) |
 | [EU] ICT Incident Manager | On-site | [View →](https://www.remotejobscan.com/job/24550/eu-ict-incident-manager/) |
 | Senior Research Operations Manager - 15 Month Contract | Remote | [View →](https://www.remotejobscan.com/job/24800/senior-research-operations-manager-15-month-contract/) |
 | Software Engineer, Trust & Safety | Remote | [View →](https://www.remotejobscan.com/job/24157/software-engineer-trust-safety/) |
@@ -40,7 +41,6 @@
 | Procurement Manager | Remote | [View →](https://www.remotejobscan.com/job/24796/procurement-manager/) |
 | Global Healthcare Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/24790/global-healthcare-industry-lead/) |
 | Global Banking & Financial Services Industry Lead | Remote | [View →](https://www.remotejobscan.com/job/24789/global-banking-financial-services-industry-lead/) |
-| EU Product Operations Expert - Assets & Liquidity | Remote | [View →](https://www.remotejobscan.com/job/24787/eu-product-operations-expert-assets-liquidity/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-30 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
