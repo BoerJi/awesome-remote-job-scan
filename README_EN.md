@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5102</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5103</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Software Engineer, Trust & Safety | Hybrid | [View →](https://www.remotejobscan.com/job/13888/software-engineer-trust-safety/) |
 | Enterprise Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24837/enterprise-account-manager/) |
 | Commercial Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24836/commercial-account-manager/) |
 | Education Content Developer | Remote | [View →](https://www.remotejobscan.com/job/24834/education-content-developer/) |
@@ -41,7 +42,6 @@
 | Performance Marketing Lead - Krak | Remote | [View →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
 | Executive Assistant | Remote | [View →](https://www.remotejobscan.com/job/24821/executive-assistant/) |
 | (Senior) Product Operations Manager, Asset listings & Trading | On-site | [View →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
-| Manager - FDE (Forward Deployed Engineering) | Remote | [View →](https://www.remotejobscan.com/job/24819/manager-fde-forward-deployed-engineering/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 20:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 20:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
