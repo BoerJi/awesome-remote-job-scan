@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5101</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5102</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（19 个精选职位）
+## 🆕 今日更新（20 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 高级网络安全顾问，网络安全弹性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
+| 美国客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
 | 高级软件工程师，数据治理（美国） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
 | 产品专家，用户通知控制 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24827/product-expert-user-notification-control/) |
 | 巴西高级办公室行政专员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24826/senior-office-administration-specialist-brazil/) |
@@ -40,7 +42,6 @@
 | 市场监控合规分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18509/compliance-analyst-market-surveillance/) |
 | (高级)税务专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24816/senior-tax-specialist/) |
 | 产品安全工程师，攻击性安全 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
-| 监管合规总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24815/regulatory-compliance-director/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 17:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 17:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

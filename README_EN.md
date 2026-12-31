@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5101</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5102</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（20 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Cyber Security Consultant, Cyber Resilience | Remote | [View →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
+| Account Executive - US | Remote | [View →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
 | Staff Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
 | Senior Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24828/senior-software-engineer-data-governance-us/) |
 | Product Expert, User Notification Control | On-site | [View →](https://www.remotejobscan.com/job/24827/product-expert-user-notification-control/) |
@@ -39,7 +41,6 @@
 | Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/23613/compliance-analyst-market-surveillance/) |
 | (Senior) Tax Specialist | On-site | [View →](https://www.remotejobscan.com/job/24816/senior-tax-specialist/) |
 | Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
-| Regulatory Compliance Director | On-site | [View →](https://www.remotejobscan.com/job/24815/regulatory-compliance-director/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 17:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 17:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
