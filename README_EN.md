@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5099</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5096</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（17 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -37,9 +37,7 @@
 | Privilege Access Sales Specialist, Enterprise (Apono) | Remote | [View →](https://www.remotejobscan.com/job/24813/privilege-access-sales-specialist-enterprise-apono/) |
 | Specialist, Legal Response | On-site | [View →](https://www.remotejobscan.com/job/24810/specialist-legal-response/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/24809/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
-| Admin Lead | On-site | [View →](https://www.remotejobscan.com/job/24808/admin-lead/) |
 | IT Application Manager | On-site | [View →](https://www.remotejobscan.com/job/24571/it-application-manager/) |
-| Global Employee Relations Partner Lead | Remote | [View →](https://www.remotejobscan.com/job/24807/global-employee-relations-partner-lead/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
