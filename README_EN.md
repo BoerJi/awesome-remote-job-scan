@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | Senior Cyber Security Consultant, Cyber Resilience | Remote | [View →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
 | Account Executive - US | Remote | [View →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
 | Staff Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
@@ -40,7 +41,6 @@
 | Manager, Strategic Implementations - Americas | Remote | [View →](https://www.remotejobscan.com/job/24817/manager-strategic-implementations-americas/) |
 | Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/23613/compliance-analyst-market-surveillance/) |
 | (Senior) Tax Specialist | On-site | [View →](https://www.remotejobscan.com/job/24816/senior-tax-specialist/) |
-| Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 17:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 18:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
