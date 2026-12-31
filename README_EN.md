@@ -14,16 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5100</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5099</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（20 featured jobs）
+## 🆕 Latest Updates（18 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
 | Global Head of Sanctions | On-site | [View →](https://www.remotejobscan.com/job/24682/global-head-of-sanctions/) |
+| Commercial Account Executive, Acquisition | Remote | Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24824/commercial-account-executive-acquisition-remote-netherlands/) |
 | Performance Marketing Lead - Krak | Remote | [View →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
 | Executive Assistant | Remote | [View →](https://www.remotejobscan.com/job/24821/executive-assistant/) |
 | (Senior) Product Operations Manager, Asset listings & Trading | On-site | [View →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
@@ -38,9 +39,6 @@
 | Admin Lead | On-site | [View →](https://www.remotejobscan.com/job/24808/admin-lead/) |
 | IT Application Manager | On-site | [View →](https://www.remotejobscan.com/job/24571/it-application-manager/) |
 | Global Employee Relations Partner Lead | Remote | [View →](https://www.remotejobscan.com/job/24807/global-employee-relations-partner-lead/) |
-| Data Analyst Lead | On-site | [View →](https://www.remotejobscan.com/job/24806/data-analyst-lead/) |
-| Lead IT Engineer | On-site | [View →](https://www.remotejobscan.com/job/24551/lead-it-engineer/) |
-| Payments Product Owner | On-site | [View →](https://www.remotejobscan.com/job/24554/payments-product-owner/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 11:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 11:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
