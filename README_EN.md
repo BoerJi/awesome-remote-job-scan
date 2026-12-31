@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5102</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5100</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -24,6 +24,7 @@
 | Position | Location | Details |
 |---|---|---|
 | Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
+| Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/24833/compliance-analyst-market-surveillance/) |
 | Senior Cyber Security Consultant, Cyber Resilience | Remote | [View →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
 | Account Executive - US | Remote | [View →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
 | Staff Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
@@ -39,8 +40,6 @@
 | (Senior) Product Operations Manager, Asset listings & Trading | On-site | [View →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
 | Manager - FDE (Forward Deployed Engineering) | Remote | [View →](https://www.remotejobscan.com/job/24819/manager-fde-forward-deployed-engineering/) |
 | Manager, Strategic Implementations - Americas | Remote | [View →](https://www.remotejobscan.com/job/24817/manager-strategic-implementations-americas/) |
-| Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/23613/compliance-analyst-market-surveillance/) |
-| (Senior) Tax Specialist | On-site | [View →](https://www.remotejobscan.com/job/24816/senior-tax-specialist/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
