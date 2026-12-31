@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5100</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5099</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（18 featured jobs）
+## 🆕 Latest Updates（17 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -39,7 +39,6 @@
 | Data Analyst Lead | On-site | [View →](https://www.remotejobscan.com/job/24806/data-analyst-lead/) |
 | Lead IT Engineer | On-site | [View →](https://www.remotejobscan.com/job/24551/lead-it-engineer/) |
 | Payments Product Owner | On-site | [View →](https://www.remotejobscan.com/job/24554/payments-product-owner/) |
-| Senior Forward-Deployed Engineer - EMEA (France) | Remote | [View →](https://www.remotejobscan.com/job/24805/senior-forward-deployed-engineer-emea-france/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

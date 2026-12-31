@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5100</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5099</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（18 个精选职位）
+## 🆕 今日更新（17 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -40,7 +40,6 @@
 | 数据分析师主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24806/data-analyst-lead/) |
 | 首席IT工程师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24551/lead-it-engineer/) |
 | 支付产品负责人 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24554/payments-product-owner/) |
-| 高级前派工程师 - EMEA（法国） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24805/senior-forward-deployed-engineer-emea-france/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +152,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 09:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 09:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
