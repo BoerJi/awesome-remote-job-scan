@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5096</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5099</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（16 个精选职位）
+## 🆕 今日更新（19 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 巴西高级办公室行政专员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24826/senior-office-administration-specialist-brazil/) |
+| 土耳其办公室行政主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24825/office-administration-lead-turkey/) |
+| 立陶宛办公室行政主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24808/office-administration-lead-lithuania/) |
 | 全球制裁主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24682/global-head-of-sanctions/) |
 | 商业客户经理，收购 | 远程 | 荷兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24824/commercial-account-executive-acquisition-remote-netherlands/) |
 | Krak性能营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
@@ -151,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

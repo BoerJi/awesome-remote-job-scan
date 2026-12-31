@@ -14,15 +14,18 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5096</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5099</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（16 featured jobs）
+## 🆕 Latest Updates（19 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Senior Office Administration Specialist, Brazil | On-site | [View →](https://www.remotejobscan.com/job/24826/senior-office-administration-specialist-brazil/) |
+| Office Administration Lead, Turkey | On-site | [View →](https://www.remotejobscan.com/job/24825/office-administration-lead-turkey/) |
+| Office Administration Lead, Lithuania | On-site | [View →](https://www.remotejobscan.com/job/24808/office-administration-lead-lithuania/) |
 | Global Head of Sanctions | On-site | [View →](https://www.remotejobscan.com/job/24682/global-head-of-sanctions/) |
 | Commercial Account Executive, Acquisition | Remote | Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24824/commercial-account-executive-acquisition-remote-netherlands/) |
 | Performance Marketing Lead - Krak | Remote | [View →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
@@ -149,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
