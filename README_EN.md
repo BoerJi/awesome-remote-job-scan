@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5100</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5102</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | Position | Location | Details |
 |---|---|---|
+| Enterprise Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24837/enterprise-account-manager/) |
+| Commercial Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24836/commercial-account-manager/) |
+| Education Content Developer | Remote | [View →](https://www.remotejobscan.com/job/24834/education-content-developer/) |
 | Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/24833/compliance-analyst-market-surveillance/) |
 | Senior Cyber Security Consultant, Cyber Resilience | Remote | [View →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
@@ -39,7 +42,6 @@
 | Executive Assistant | Remote | [View →](https://www.remotejobscan.com/job/24821/executive-assistant/) |
 | (Senior) Product Operations Manager, Asset listings & Trading | On-site | [View →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
 | Manager - FDE (Forward Deployed Engineering) | Remote | [View →](https://www.remotejobscan.com/job/24819/manager-fde-forward-deployed-engineering/) |
-| Manager, Strategic Implementations - Americas | Remote | [View →](https://www.remotejobscan.com/job/24817/manager-strategic-implementations-americas/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

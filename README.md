@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5100</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5102</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,9 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 企业客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24837/enterprise-account-manager/) |
+| 商业客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24836/commercial-account-manager/) |
+| 教育内容开发者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24834/education-content-developer/) |
 | 高级软件工程师，原生移动端 - 国际 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | 合规分析师，市场监控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24833/compliance-analyst-market-surveillance/) |
 | 高级网络安全顾问，网络安全弹性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
@@ -39,8 +42,6 @@
 | 行政助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24821/executive-assistant/) |
 | (高级)产品运营经理，资产上市与交易 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
 | FDE（前沿部署工程）经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24819/manager-fde-forward-deployed-engineering/) |
-| 美洲战略实施经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24817/manager-strategic-implementations-americas/) |
-| 市场监控合规分析师 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/18509/compliance-analyst-market-surveillance/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 19:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 19:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
