@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（18 个精选职位）
+## 🆕 今日更新（19 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -37,6 +37,7 @@
 | 产品安全工程师，攻击性安全 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | 监管合规总监 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24815/regulatory-compliance-director/) |
 | 特权访问销售专家，企业版（Apono） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24813/privilege-access-sales-specialist-enterprise-apono/) |
+| 法律响应专家 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24810/specialist-legal-response/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24809/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 | 行政主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24808/admin-lead/) |
 | IT应用经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24571/it-application-manager/) |
@@ -153,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 12:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 12:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
