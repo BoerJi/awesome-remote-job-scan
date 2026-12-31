@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（17 featured jobs）
+## 🆕 Latest Updates（16 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -37,7 +37,6 @@
 | Privilege Access Sales Specialist, Enterprise (Apono) | Remote | [View →](https://www.remotejobscan.com/job/24813/privilege-access-sales-specialist-enterprise-apono/) |
 | Specialist, Legal Response | On-site | [View →](https://www.remotejobscan.com/job/24810/specialist-legal-response/) |
 | Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/24809/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
-| IT Application Manager | On-site | [View →](https://www.remotejobscan.com/job/24571/it-application-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +149,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 13:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 14:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
