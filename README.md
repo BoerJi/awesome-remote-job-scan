@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（20 个精选职位）
+## 🆕 今日更新（19 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -41,7 +41,6 @@
 | AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | 高级/核心工程师 - 交易交换中间平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/12174/seniorstaff-engineer-trading-exchange-middle-platform/) |
 | Compliance Test Engineer 合规测试工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
-| 总回报高级经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24804/total-rewards-senior-manager/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 03:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 04:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
