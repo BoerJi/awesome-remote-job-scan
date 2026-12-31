@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（19 featured jobs）
+## 🆕 Latest Updates（17 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -38,8 +38,6 @@
 | Product Security Engineer, Offensive Security | On-site | [View →](https://www.remotejobscan.com/job/19917/product-security-engineer-offensive-security/) |
 | Regulatory Compliance Director | On-site | [View →](https://www.remotejobscan.com/job/24815/regulatory-compliance-director/) |
 | Privilege Access Sales Specialist, Enterprise (Apono) | Remote | [View →](https://www.remotejobscan.com/job/24813/privilege-access-sales-specialist-enterprise-apono/) |
-| Specialist, Legal Response | On-site | [View →](https://www.remotejobscan.com/job/24810/specialist-legal-response/) |
-| Customer Experience Specialist, Mandarin Speaking | Multiple Hiring | On-site | [View →](https://www.remotejobscan.com/job/24809/customer-experience-specialist-mandarin-speaking-multiple-hiring/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -152,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 14:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 15:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
