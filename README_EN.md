@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5098</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5097</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | Position | Location | Details |
 |---|---|---|
+| (Senior) Product Operations Manager, Asset listings & Trading | On-site | [View →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
 | Manager - FDE (Forward Deployed Engineering) | Remote | [View →](https://www.remotejobscan.com/job/24819/manager-fde-forward-deployed-engineering/) |
 | Manager, Strategic Implementations - Americas | Remote | [View →](https://www.remotejobscan.com/job/24817/manager-strategic-implementations-americas/) |
 | Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/23613/compliance-analyst-market-surveillance/) |
@@ -40,7 +41,6 @@
 | Senior Forward-Deployed Engineer - EMEA (France) | Remote | [View →](https://www.remotejobscan.com/job/24805/senior-forward-deployed-engineer-emea-france/) |
 | Principal/Senior Product Manager, AI & Web3 Wallet | On-site | [View →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | Senior/Staff Engineer - Trading Exchange Middle Platform | On-site | [View →](https://www.remotejobscan.com/job/12174/seniorstaff-engineer-trading-exchange-middle-platform/) |
-| Compliance Test Engineer 合规测试工程师 | Remote | [View →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -153,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 05:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 05:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

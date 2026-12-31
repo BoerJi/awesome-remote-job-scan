@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5098</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5097</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -23,6 +23,7 @@
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| (高级)产品运营经理，资产上市与交易 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
 | FDE（前沿部署工程）经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24819/manager-fde-forward-deployed-engineering/) |
 | 美洲战略实施经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24817/manager-strategic-implementations-americas/) |
 | 合规分析师，市场监控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/23613/compliance-analyst-market-surveillance/) |
@@ -41,7 +42,6 @@
 | 高级前派工程师 - EMEA（法国） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24805/senior-forward-deployed-engineer-emea-france/) |
 | AI与Web3钱包首席/高级产品经理 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/11454/principalsenior-product-manager-ai-web3-wallet/) |
 | 高级/核心工程师 - 交易交换中间平台 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/12174/seniorstaff-engineer-trading-exchange-middle-platform/) |
-| Compliance Test Engineer 合规测试工程师 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24761/compliance-test-engineer/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 05:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 05:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
