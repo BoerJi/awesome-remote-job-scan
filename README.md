@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5099</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5100</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
 
-## 🆕 今日更新（17 个精选职位）
+## 🆕 今日更新（18 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
+| 产品专家，用户通知控制 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24827/product-expert-user-notification-control/) |
 | 巴西高级办公室行政专员 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24826/senior-office-administration-specialist-brazil/) |
 | 土耳其办公室行政主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24825/office-administration-lead-turkey/) |
 | 立陶宛办公室行政主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24808/office-administration-lead-lithuania/) |
@@ -152,6 +153,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 15:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2026-12-31 15:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

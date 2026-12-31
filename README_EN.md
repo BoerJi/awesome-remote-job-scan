@@ -14,15 +14,16 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5099</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5100</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（17 featured jobs）
+## 🆕 Latest Updates（18 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Product Expert, User Notification Control | On-site | [View →](https://www.remotejobscan.com/job/24827/product-expert-user-notification-control/) |
 | Senior Office Administration Specialist, Brazil | On-site | [View →](https://www.remotejobscan.com/job/24826/senior-office-administration-specialist-brazil/) |
 | Office Administration Lead, Turkey | On-site | [View →](https://www.remotejobscan.com/job/24825/office-administration-lead-turkey/) |
 | Office Administration Lead, Lithuania | On-site | [View →](https://www.remotejobscan.com/job/24808/office-administration-lead-lithuania/) |
@@ -150,6 +151,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
