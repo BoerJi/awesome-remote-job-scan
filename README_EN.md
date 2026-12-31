@@ -14,15 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5098</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5100</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（17 featured jobs）
+## 🆕 Latest Updates（20 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
+| Global Head of Sanctions | On-site | [View →](https://www.remotejobscan.com/job/24682/global-head-of-sanctions/) |
+| Performance Marketing Lead - Krak | Remote | [View →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
 | Executive Assistant | Remote | [View →](https://www.remotejobscan.com/job/24821/executive-assistant/) |
 | (Senior) Product Operations Manager, Asset listings & Trading | On-site | [View →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
 | Manager - FDE (Forward Deployed Engineering) | Remote | [View →](https://www.remotejobscan.com/job/24819/manager-fde-forward-deployed-engineering/) |
@@ -151,6 +153,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 10:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2026-12-31 10:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
