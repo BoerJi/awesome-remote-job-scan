@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5103</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5102</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -30,6 +30,7 @@
 | Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/24833/compliance-analyst-market-surveillance/) |
 | Senior Cyber Security Consultant, Cyber Resilience | Remote | [View →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
+| People Programs Specialist | Remote | [View →](https://www.remotejobscan.com/job/24832/people-programs-specialist/) |
 | Account Executive - US | Remote | [View →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
 | Staff Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
 | Senior Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24828/senior-software-engineer-data-governance-us/) |
@@ -41,7 +42,6 @@
 | Commercial Account Executive, Acquisition | Remote | Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24824/commercial-account-executive-acquisition-remote-netherlands/) |
 | Performance Marketing Lead - Krak | Remote | [View →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
 | Executive Assistant | Remote | [View →](https://www.remotejobscan.com/job/24821/executive-assistant/) |
-| (Senior) Product Operations Manager, Asset listings & Trading | On-site | [View →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 00:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 00:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

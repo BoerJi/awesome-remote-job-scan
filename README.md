@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5103</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5102</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -30,6 +30,7 @@
 | 高级软件工程师，原生移动端 - 国际 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | 合规分析师，市场监控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24833/compliance-analyst-market-surveillance/) |
 | 高级网络安全顾问，网络安全弹性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
+| 员工项目专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24832/people-programs-specialist/) |
 | 美国客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
 | 高级软件工程师，数据治理（美国） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
 | 产品专家，用户通知控制 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24827/product-expert-user-notification-control/) |
@@ -41,7 +42,6 @@
 | Krak性能营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
 | Krak绩效营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24823/performance-marketing-lead-krak/) |
 | 行政助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24821/executive-assistant/) |
-| (高级)产品运营经理，资产上市与交易 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24820/senior-product-operations-manager-asset-listings-trading/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 00:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 00:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
