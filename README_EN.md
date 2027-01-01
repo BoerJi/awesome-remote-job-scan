@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5102</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5103</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
@@ -24,6 +24,7 @@
 | Position | Location | Details |
 |---|---|---|
 | Software Engineer, Trust & Safety | Hybrid | [View →](https://www.remotejobscan.com/job/13888/software-engineer-trust-safety/) |
+| Regional Sales Director, Enterprise Expansion | Hybrid | [View →](https://www.remotejobscan.com/job/24835/regional-sales-director-enterprise-expansion/) |
 | Enterprise Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24837/enterprise-account-manager/) |
 | Commercial Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24836/commercial-account-manager/) |
 | Education Content Developer | Remote | [View →](https://www.remotejobscan.com/job/24834/education-content-developer/) |
@@ -41,7 +42,6 @@
 | Global Head of Sanctions | On-site | [View →](https://www.remotejobscan.com/job/24682/global-head-of-sanctions/) |
 | Commercial Account Executive, Acquisition | Remote | Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24824/commercial-account-executive-acquisition-remote-netherlands/) |
 | Performance Marketing Lead - Krak | Remote | [View →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
-| Executive Assistant | Remote | [View →](https://www.remotejobscan.com/job/24821/executive-assistant/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 02:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 02:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

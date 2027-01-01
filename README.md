@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📊 已收录 <strong>98</strong> 家公司 · <strong>5102</strong> 个远程职位 · 每 30 分钟更新
+  📊 已收录 <strong>98</strong> 家公司 · <strong>5103</strong> 个远程职位 · 每 30 分钟更新
 </p>
 
 ---
@@ -24,6 +24,7 @@
 | 职位 | 地点 | 详情 |
 |---|---|---|
 | 信任与安全软件工程师 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/13888/software-engineer-trust-safety/) |
+| 区域销售总监，企业拓展 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24835/regional-sales-director-enterprise-expansion/) |
 | 企业客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24837/enterprise-account-manager/) |
 | 商业客户经理 | 远程/实地 | [查看详情 →](https://www.remotejobscan.com/job/24836/commercial-account-manager/) |
 | 教育内容开发者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24834/education-content-developer/) |
@@ -41,7 +42,6 @@
 | 商业客户经理，收购 | 远程 | 荷兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24824/commercial-account-executive-acquisition-remote-netherlands/) |
 | Krak性能营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
 | Krak绩效营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24823/performance-marketing-lead-krak/) |
-| 行政助理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24821/executive-assistant/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +154,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 02:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 02:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
