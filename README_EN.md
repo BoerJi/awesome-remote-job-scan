@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（10 featured jobs）
+## 🆕 Latest Updates（8 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -31,8 +31,6 @@
 | Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/24833/compliance-analyst-market-surveillance/) |
 | Senior Cyber Security Consultant, Cyber Resilience | Remote | [View →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
-| People Programs Specialist | Remote | [View →](https://www.remotejobscan.com/job/24832/people-programs-specialist/) |
-| Account Executive - US | Remote | [View →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -145,6 +143,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 16:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 16:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
