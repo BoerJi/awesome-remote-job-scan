@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（12 featured jobs）
+## 🆕 Latest Updates（10 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -33,8 +33,6 @@
 | Senior Cyber Security Consultant, Cyber Resilience | Remote | [View →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
 | People Programs Specialist | Remote | [View →](https://www.remotejobscan.com/job/24832/people-programs-specialist/) |
 | Account Executive - US | Remote | [View →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
-| Staff Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
-| Senior Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24828/senior-software-engineer-data-governance-us/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -147,6 +145,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 15:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 15:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
