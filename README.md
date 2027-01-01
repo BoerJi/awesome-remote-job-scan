@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（13 个精选职位）
+## 🆕 今日更新（12 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -34,7 +34,6 @@
 | 员工项目专员 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24832/people-programs-specialist/) |
 | 美国客户经理 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
 | 高级软件工程师，数据治理（美国） | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
-| 产品专家，用户通知控制 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24827/product-expert-user-notification-control/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -147,6 +146,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 14:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 14:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

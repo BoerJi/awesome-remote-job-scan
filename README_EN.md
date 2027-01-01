@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（13 featured jobs）
+## 🆕 Latest Updates（12 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -35,7 +35,6 @@
 | Account Executive - US | Remote | [View →](https://www.remotejobscan.com/job/24830/account-executive-us/) |
 | Staff Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
 | Senior Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24828/senior-software-engineer-data-governance-us/) |
-| Product Expert, User Notification Control | On-site | [View →](https://www.remotejobscan.com/job/24827/product-expert-user-notification-control/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -148,6 +147,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 14:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 14:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
