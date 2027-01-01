@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（8 个精选职位）
+## 🆕 今日更新（7 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -30,7 +30,6 @@
 | 教育内容开发者 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24834/education-content-developer/) |
 | 高级软件工程师，原生移动端 - 国际 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | 合规分析师，市场监控 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24833/compliance-analyst-market-surveillance/) |
-| 高级网络安全顾问，网络安全弹性 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -143,6 +142,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 16:40 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 17:00 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>

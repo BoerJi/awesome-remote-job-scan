@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（8 featured jobs）
+## 🆕 Latest Updates（7 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -30,7 +30,6 @@
 | Education Content Developer | Remote | [View →](https://www.remotejobscan.com/job/24834/education-content-developer/) |
 | Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 | Compliance Analyst, Market Surveillance | On-site | [View →](https://www.remotejobscan.com/job/24833/compliance-analyst-market-surveillance/) |
-| Senior Cyber Security Consultant, Cyber Resilience | Remote | [View →](https://www.remotejobscan.com/job/24831/senior-cyber-security-consultant-cyber-resilience/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -143,6 +142,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 16:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 17:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
