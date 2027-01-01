@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（20 featured jobs）
+## 🆕 Latest Updates（17 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -40,8 +40,6 @@
 | Office Administration Lead, Turkey | On-site | [View →](https://www.remotejobscan.com/job/24825/office-administration-lead-turkey/) |
 | Office Administration Lead, Lithuania | On-site | [View →](https://www.remotejobscan.com/job/24808/office-administration-lead-lithuania/) |
 | Global Head of Sanctions | On-site | [View →](https://www.remotejobscan.com/job/24682/global-head-of-sanctions/) |
-| Commercial Account Executive, Acquisition | Remote | Netherlands | Remote | [View →](https://www.remotejobscan.com/job/24824/commercial-account-executive-acquisition-remote-netherlands/) |
-| Performance Marketing Lead - Krak | Remote | [View →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +152,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 09:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 09:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>

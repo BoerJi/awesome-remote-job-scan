@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 今日更新（20 个精选职位）
+## 🆕 今日更新（17 个精选职位）
 
 | 职位 | 地点 | 详情 |
 |---|---|---|
@@ -39,9 +39,6 @@
 | 土耳其办公室行政主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24825/office-administration-lead-turkey/) |
 | 立陶宛办公室行政主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24808/office-administration-lead-lithuania/) |
 | 全球制裁主管 | 实地 | [查看详情 →](https://www.remotejobscan.com/job/24682/global-head-of-sanctions/) |
-| 商业客户经理，收购 | 远程 | 荷兰 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24824/commercial-account-executive-acquisition-remote-netherlands/) |
-| Krak性能营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24822/performance-marketing-lead-krak/) |
-| Krak绩效营销主管 | 远程 | [查看详情 →](https://www.remotejobscan.com/job/24823/performance-marketing-lead-krak/) |
 [📋 查看全部职位 →](https://www.remotejobscan.com)
 
 ---
@@ -154,6 +151,6 @@
 ---
 
 <p align="center">
-  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 09:00 UTC<br>
+  由 <a href="https://www.remotejobscan.com">RemoteJobScan</a> 维护 · 2027-01-01 09:40 UTC<br>
   ⭐ 如果这个仓库对你有用，欢迎 star 支持
 </p>
