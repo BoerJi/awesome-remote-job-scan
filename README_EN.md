@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（15 featured jobs）
+## 🆕 Latest Updates（13 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -36,8 +36,6 @@
 | Staff Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24829/staff-software-engineer-data-governance-us/) |
 | Senior Software Engineer, Data Governance (US) | Remote | [View →](https://www.remotejobscan.com/job/24828/senior-software-engineer-data-governance-us/) |
 | Product Expert, User Notification Control | On-site | [View →](https://www.remotejobscan.com/job/24827/product-expert-user-notification-control/) |
-| Senior Office Administration Specialist, Brazil | On-site | [View →](https://www.remotejobscan.com/job/24826/senior-office-administration-specialist-brazil/) |
-| Office Administration Lead, Turkey | On-site | [View →](https://www.remotejobscan.com/job/24825/office-administration-lead-turkey/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -150,6 +148,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 13:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 13:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
