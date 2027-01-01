@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（16 featured jobs）
+## 🆕 Latest Updates（15 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -38,7 +38,6 @@
 | Product Expert, User Notification Control | On-site | [View →](https://www.remotejobscan.com/job/24827/product-expert-user-notification-control/) |
 | Senior Office Administration Specialist, Brazil | On-site | [View →](https://www.remotejobscan.com/job/24826/senior-office-administration-specialist-brazil/) |
 | Office Administration Lead, Turkey | On-site | [View →](https://www.remotejobscan.com/job/24825/office-administration-lead-turkey/) |
-| Office Administration Lead, Lithuania | On-site | [View →](https://www.remotejobscan.com/job/24808/office-administration-lead-lithuania/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -151,6 +150,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 12:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 13:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
