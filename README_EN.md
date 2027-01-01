@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 Latest Updates（6 featured jobs）
+## 🆕 Latest Updates（4 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
@@ -27,8 +27,6 @@
 | Regional Sales Director, Enterprise Expansion | Hybrid | [View →](https://www.remotejobscan.com/job/24835/regional-sales-director-enterprise-expansion/) |
 | Enterprise Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24837/enterprise-account-manager/) |
 | Commercial Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24836/commercial-account-manager/) |
-| Education Content Developer | Remote | [View →](https://www.remotejobscan.com/job/24834/education-content-developer/) |
-| Senior Software Engineer, Native Mobile - International | Remote | [View →](https://www.remotejobscan.com/job/20036/senior-software-engineer-native-mobile-international/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -141,6 +139,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 17:40 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 18:00 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
