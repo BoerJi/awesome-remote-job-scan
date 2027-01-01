@@ -19,12 +19,9 @@
 
 ---
 
-## 🆕 Latest Updates（1 featured jobs）
+## 🆕 Latest Updates（0 featured jobs）
 
-| Position | Location | Details |
-|---|---|---|
-| Software Engineer, Trust & Safety | Hybrid | [View →](https://www.remotejobscan.com/job/13888/software-engineer-trust-safety/) |
-[📋 Browse all jobs →](https://www.remotejobscan.com)
+> No new jobs in the past 24 hours. [Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
@@ -136,6 +133,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 19:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 19:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
