@@ -19,14 +19,11 @@
 
 ---
 
-## 🆕 Latest Updates（4 featured jobs）
+## 🆕 Latest Updates（1 featured jobs）
 
 | Position | Location | Details |
 |---|---|---|
 | Software Engineer, Trust & Safety | Hybrid | [View →](https://www.remotejobscan.com/job/13888/software-engineer-trust-safety/) |
-| Regional Sales Director, Enterprise Expansion | Hybrid | [View →](https://www.remotejobscan.com/job/24835/regional-sales-director-enterprise-expansion/) |
-| Enterprise Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24837/enterprise-account-manager/) |
-| Commercial Account Manager | Hybrid | [View →](https://www.remotejobscan.com/job/24836/commercial-account-manager/) |
 [📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
@@ -139,6 +136,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 18:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 18:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
