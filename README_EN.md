@@ -14,14 +14,17 @@
 </p>
 
 <p align="center">
-  📊 <strong>98</strong> companies · <strong>5102</strong> remote jobs · Updated every 30 min
+  📊 <strong>98</strong> companies · <strong>5103</strong> remote jobs · Updated every 30 min
 </p>
 
 ---
 
-## 🆕 Latest Updates（0 featured jobs）
+## 🆕 Latest Updates（1 featured jobs）
 
-> No new jobs in the past 24 hours. [Browse all jobs →](https://www.remotejobscan.com)
+| Position | Location | Details |
+|---|---|---|
+| Staff Product Manager, Connectors | Remote | [View →](https://www.remotejobscan.com/job/24838/staff-product-manager-connectors/) |
+[📋 Browse all jobs →](https://www.remotejobscan.com)
 
 ---
 
@@ -133,6 +136,6 @@
 ---
 
 <p align="center">
-  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 21:00 UTC<br>
+  Maintained by <a href="https://www.remotejobscan.com">RemoteJobScan</a> · 2027-01-01 21:40 UTC<br>
   ⭐ Star this repo if you find it useful
 </p>
